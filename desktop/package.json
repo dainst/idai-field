@@ -52,6 +52,7 @@
       "**/node_modules/sharp/**/*",
       "**/node_modules/@img/**/*"
     ],
+    "toolsets": { "appimage": "1.0.3" },
     "mac": {
       "category": "public.app-category.productivity",
       "icon": "img/logo.icns",

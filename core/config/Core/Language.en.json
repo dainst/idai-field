@@ -134,6 +134,12 @@
     },
     "resultsIn": {
       "label": "Results in"
+    },
+    "usedAsSpatialReferenceBy": {
+      "label": "Used as spatial reference by"
+    },
+    "usedSpatialReference": {
+      "label": "Used spatial reference"
     }
   }
 }

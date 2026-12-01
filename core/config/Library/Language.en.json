@@ -1741,6 +1741,17 @@
           "label": "Notes (Organic fraction)"
         }
       }
+    },
+    "SpatialReferenceElement": {
+      "label": "Spatial reference element",
+      "fields": {
+        "hasUncertainGeometry": {
+          "label": "Uncertain geometry"
+        },
+        "spatialReferenceElementType": {
+          "label": "Type of spatial reference element"
+        }
+      }
     }
   },
   "forms": {
@@ -1800,6 +1811,65 @@
         },
         "archaeoDox:isArchaeologicallyIrrelevant": {
           "label": "Archaeologically irrelevant"
+        },
+        "archaeoDox:coloration": {
+          "label": "Coloration"
+        },
+        "archaeoDox:humusAmount": {
+          "label": "Humus content"
+        },
+        "archaeoDox:organicAmount": {
+          "label": "Organic matter content (non-humified)"
+        },
+        "archaeoDox:color": {
+          "label": "Color",
+          "subfields": {
+            "intensity": {
+              "label": "Intensity"
+            },
+            "tendency": {
+              "label": "Tendency"
+            },
+            "baseColor": {
+              "label": "Base color"
+            }
+          }
+        },
+        "archaeoDox:inclusions": {
+          "label": "Inclusions"
+        },
+        "archaeoDox:inclusionsDescription": {
+          "label": "Inclusions (Description)"
+        },
+        "archaeoDox:inclusionsPercentBricks": {
+          "label": "Percentage of area Bricks"
+        },
+        "archaeoDox:inclusionsPercentMortar": {
+          "label": "Percentage of area Mortar"
+        },
+        "archaeoDox:inclusionsPercentWood": {
+          "label": "Percentage of area Wood"
+        },
+        "archaeoDox:inclusionsPercentCharcoal": {
+          "label": "Percentage of area Charcoal"
+        },
+        "archaeoDox:inclusionsPercentBones": {
+          "label": "Percentage of area Bones"
+        },
+        "archaeoDox:inclusionsPercentCeramics": {
+          "label": "Percentage of area Ceramics"
+        },
+        "archaeoDox:inclusionsPercentMetal": {
+          "label": "Percentage of area Metal"
+        },
+        "archaeoDox:inclusionsPercentStone": {
+          "label": "Percentage of area Stone"
+        },
+        "archaeoDox:inclusionsPercentGravel": {
+          "label": "Percentage of area Gravel"
+        },
+        "archaeoDox:inclusionsPercentLeather": {
+          "label": "Percentage of area Leather"
         }
       },
       "label": "Feature"
@@ -1818,6 +1888,25 @@
         },
         "archaeoDox:soilProperties": {
           "label": "Soil properties"
+        }
+      }
+    },
+    "SpatialReferenceElement:archaeoDox": {
+      "fields": {
+        "archaeoDox:spatialReferencePointType": {
+          "label": "Type of spatial reference point"
+        },
+        "archaeoDox:spatialReferenceLineType": {
+          "label": "Type of spatial reference line"
+        },
+        "archaeoDox:paarView": {
+          "label": "ProfileAAR Viewing direction"
+        },
+        "archaeoDox:paarUpts": {
+          "label": "ProfileAAR Points used"
+        },
+        "archaeoDox:zValue": {
+          "label": "Z"
         }
       }
     }

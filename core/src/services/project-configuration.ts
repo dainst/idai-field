@@ -286,6 +286,12 @@ export class ProjectConfiguration {
     }
 
 
+    public isRelationUsable(relation: Relation): boolean {
+
+        return relation.range.some(categoryName => this.getCategory(categoryName));
+    }
+
+
     private createCategoriesMap(): Map<CategoryForm> {
 
         return Tree.flatten(this.categoryForms)
@@ -313,7 +319,8 @@ export class ProjectConfiguration {
     private filterRegularCategories(): Array<CategoryForm> {
 
         return flow(this.categoryForms,
-            removeTrees('Place', 'Project', TYPE_CATALOG, TYPE, 'StoragePlace', 'Process', 'Image', 'Operation'),
+            removeTrees('Place', 'Project', TYPE_CATALOG, TYPE, 'StoragePlace', 'Process', 'Image', 'Operation',
+                'SpatialReferenceElement'),
             Tree.flatten
         );
     }
@@ -331,7 +338,7 @@ export class ProjectConfiguration {
     private filterOverviewCategories(): Array<CategoryForm> {
 
         return flow(this.categoryForms,
-            filterTrees('Operation', 'Place'),
+            filterTrees('Operation', 'Place', 'SpatialReferenceElement'),
             Tree.flatten
         );
     }
@@ -340,7 +347,7 @@ export class ProjectConfiguration {
     private filterConcreteOverviewCategories(): Array<CategoryForm> {
 
         return flow(this.categoryForms,
-            filterTrees('Operation', 'Place'),
+            filterTrees('Operation', 'Place', 'SpatialReferenceElement'),
             Tree.flatten,
             remove(Named.onName(is('Operation')))
         ) as any;
@@ -350,9 +357,11 @@ export class ProjectConfiguration {
     private filterOverviewSupercategories(): Array<CategoryForm> {
 
         return flow(this.categoryForms,
-            filterTrees('Operation', 'Place'),
+            filterTrees('Operation', 'Place', 'SpatialReferenceElement'),
             Tree.flatten,
-            filter(Named.onName(includedIn(['Operation', 'Place']))) as any
+            filter(Named.onName(
+                includedIn(['Operation', 'Place', 'SpatialReferenceElement'])
+            )) as any
         );
     }
 

@@ -1,7 +1,7 @@
 import { Component, ElementRef, EventEmitter, Input, Output, OnChanges, OnDestroy } from '@angular/core';
 import { isArray, Map } from 'tsfun';
-import { Condition, Datastore, Document, Field, Labels, ProjectConfiguration, Relation, Valuelist, ValuelistUtil,
-    compare } from 'idai-field-core';
+import { Condition, Datastore, Document, Field, FieldResource, Labels, ProjectConfiguration, Relation, Valuelist,
+    ValuelistUtil, compare } from 'idai-field-core';
 import { Language } from '../../../services/languages';
 import { AngularUtility } from '../../../angular/angular-utility';
 import { UtilTranslations } from '../../../util/util-translations';
@@ -76,7 +76,9 @@ export class EditFormGroup extends ConfigurationInfoProvider implements OnChange
 
         return field !== undefined
             && field.editable === true
-            && Condition.isFulfilled(field.condition, this.document.resource, this.categoryFields, 'field');
+            && Condition.isFulfilled(field.condition, this.document.resource, this.categoryFields, 'field')
+            && (!Field.InputType.EDITABLE_RELATION_INPUT_TYPES.includes(field.inputType)
+                || this.projectConfiguration.isRelationUsable(field as Relation));
     }
 
 
@@ -117,29 +119,29 @@ export class EditFormGroup extends ConfigurationInfoProvider implements OnChange
         if (!this.projectConfiguration.isSubcategory(this.document.resource.category, 'Feature')) return undefined;
 
         switch (field.name) {
-            case Relation.Position.ABOVE:
-            case Relation.Position.CUTS:
-            case Relation.Position.ABUTS:
-            case Relation.Position.FILLS:
+            case Relation.Stratigraphy.ABOVE:
+            case Relation.Stratigraphy.CUTS:
+            case Relation.Stratigraphy.ABUTS:
+            case Relation.Stratigraphy.FILLS:
                 return {
                     imageName: 'above',
                     tooltip: $localize `:@@docedit.stratigraphicalRelationInfo.aboveBelow:Die Ressourcen werden in der Matrixdarstellung übereinander angezeigt.`
                 };
-            case Relation.Position.BELOW:
-            case Relation.Position.CUTBY:
-            case Relation.Position.ABUTTEDBY:
-            case Relation.Position.FILLEDBY:
+            case Relation.Stratigraphy.BELOW:
+            case Relation.Stratigraphy.CUTBY:
+            case Relation.Stratigraphy.ABUTTEDBY:
+            case Relation.Stratigraphy.FILLEDBY:
                 return {
                     imageName: 'below',
                     tooltip: $localize `:@@docedit.stratigraphicalRelationInfo.aboveBelow:Die Ressourcen werden in der Matrixdarstellung übereinander angezeigt.`
                 };
             case Relation.SAME_AS:
-            case Relation.Position.BONDSWITH:
+            case Relation.Stratigraphy.BONDSWITH:
                 return {
                     imageName: 'same',
                     tooltip: $localize `:@@docedit.stratigraphicalRelationInfo.above:Die Ressourcen werden in der Matrixdarstellung gleichgesetzt.`
                 };
-            case Relation.Position.BORDERS:
+            case Relation.Stratigraphy.BORDERS:
                 return {
                     imageName: 'none',
                     tooltip: $localize `:@@docedit.stratigraphicalRelationInfo.none:Es existiert keine direkte stratigraphische Beziehung zwischen den Ressourcen. Die Relation wird in der Matrixdarstellung nicht berücksichtigt.`
@@ -169,10 +171,18 @@ export class EditFormGroup extends ConfigurationInfoProvider implements OnChange
 
         if (field.condition.exists) {
             return $localize `:@@docedit.conditionalFieldInfo.tooltip.exists:Dieses Feld wird angezeigt, weil das Feld "${fieldLabel}" ausgefüllt ist.`;
-        } else if (isArray(field.condition.values) && (field.condition.values as string[]).length > 1) {
-            return $localize `:@@docedit.conditionalFieldInfo.tooltip.multiple:Dieses Feld wird angezeigt, weil im Feld "${fieldLabel}" einer der folgenden Werte eingetragen ist: ${conditionLabel}`;
+        } else if (field.condition.fieldName === FieldResource.GEOMETRY) {
+            if (isArray(field.condition.values) && (field.condition.values as string[]).length > 1) {
+                return $localize `:@@docedit.conditionalFieldInfo.tooltip.geometryType.multiple:Dieses Feld wird angezeigt, weil die Ressource eine Geometrie eines der folgenden Typen besitzt: ${conditionLabel}`;
+            } else {
+                return $localize `:@@docedit.conditionalFieldInfo.tooltip.geometryType.single:Dieses Feld wird angezeigt, weil die Ressource eine Geometrie des Typs "${conditionLabel}" besitzt.`;
+            }
         } else {
-            return $localize `:@@docedit.conditionalFieldInfo.tooltip.single:Dieses Feld wird angezeigt, weil im Feld "${fieldLabel}" der Wert "${conditionLabel}" eingetragen ist.`;
+            if (isArray(field.condition.values) && (field.condition.values as string[]).length > 1) {
+                return $localize `:@@docedit.conditionalFieldInfo.tooltip.multiple:Dieses Feld wird angezeigt, weil im Feld "${fieldLabel}" einer der folgenden Werte eingetragen ist: ${conditionLabel}`;
+            } else {
+                return $localize `:@@docedit.conditionalFieldInfo.tooltip.single:Dieses Feld wird angezeigt, weil im Feld "${fieldLabel}" der Wert "${conditionLabel}" eingetragen ist.`;
+            }
         }
     }
 

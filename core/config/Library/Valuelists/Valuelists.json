@@ -488,6 +488,55 @@
       "Modern History"
     ]
   },
+  "color-archaeodox-intensity": {
+    "creationDate": "",
+    "createdBy": "",
+    "values": {
+      "sehr hell": {},
+      "hell": {},
+      "mittel": {},
+      "dunkel": {},
+      "sehr dunkel": {},
+      "leuchtend": {},
+      "blass": {},
+      "fahl": {},
+      "schmutzig": {}
+    }
+  },
+  "color-archaeodox-tendency": {
+    "creationDate": "",
+    "createdBy": "",
+    "values": {
+      "blau-": {},
+      "braun-": {},
+      "gelb-": {},
+      "grün-": {},
+      "rot-": {},
+      "grau-": {},
+      "violett-": {},
+      "orange-": {},
+      "oliv-": {},
+      "türkis-": {},
+      "ocker-": {}
+    }
+  },
+  "color-archaeodox-base": {
+    "creationDate": "",
+    "createdBy": "",
+    "values": {
+      "schwarz": {},
+      "weiß": {},
+      "blau": {},
+      "braun": {},
+      "gelb": {},
+      "grün": {},
+      "rot": {},
+      "grau": {},
+      "violett": {},
+      "orange": {},
+      "ocker": {}
+    }
+  },
   "colors-default-1": {
     "creationDate": "",
     "createdBy": "IT-Referat, DAI, 2019",
@@ -2970,6 +3019,25 @@
       "Hammerschlagsprobe": {},
       "Phosphatanalyse": {},
       "Pollenanalyse": {}
+    }
+  },
+  "SpatialReferenceElement-spatialReferenceElementType-default": {
+    "createdBy": "",
+    "creationDate": "",
+    "values": {
+      "Nivellement": {},
+      "Hauptmesspunkt": {},
+      "Zeichnungsreferenzpunkt": {},
+      "Fotogrammetriepunkt": {}
+    }
+  },
+  "SpatialReferenceElement-spatialReferenceLineType-archaeoDox": {
+    "createdBy": "",
+    "creationDate": "",
+    "values": {
+      "Zeichnungsreferenzlinie": {},
+      "Topographische Referenzlinie": {},
+      "Befundreferenzlinie": {}
     }
   },
   "TypeCatalog-criterion-default": {
@@ -31039,5 +31107,49 @@
         "uri": "http://uri.gbv.de/terminology/amh_befunde/"
       }
     ]
+  },
+  "Feature-coloration-archaeoDox": {
+    "createdBy": "Archäologisches Museum Hamburg",
+    "creationDate": "",
+    "values": {
+      "marmoriert": {},
+      "gefleckt": {},
+      "gebändert": {},
+      "geadert": {}
+    }
+  },
+  "Feature-amount-archaeoDox": {
+    "createdBy": "Archäologisches Museum Hamburg",
+    "creationDate": "",
+    "values": {
+      "ausschließlich": {},
+      "hauptsächlich": {},
+      "stark": {},
+      "mittel": {},
+      "gering": {}
+    },
+    "order": [
+      "ausschließlich",
+      "hauptsächlich",
+      "stark",
+      "mittel",
+      "gering"
+    ]
+  },
+  "Feature-inclusions-archaeoDox": {
+    "createdBy": "Archäologisches Museum Hamburg",
+    "creationDate": "",
+    "values": {
+      "Ziegel": {},
+      "Mörtel": {},
+      "Holz": {},
+      "Holzkohle": {},
+      "Knochen": {},
+      "Keramik": {},
+      "Metall": {},
+      "Stein": {},
+      "Kies": {},
+      "Leder": {}
+    }
   }
 }

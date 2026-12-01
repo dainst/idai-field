@@ -5536,6 +5536,22 @@
       }
     }
   },
+  "SpatialReferenceElement-spatialReferenceElementType-default": {
+    "values": {
+      "Nivellement": {
+        "label": "Nivellement"
+      },
+      "Hauptmesspunkt": {
+        "label": "Hauptmesspunkt"
+      },
+      "Zeichnungsreferenzpunkt": {
+        "label": "Zeichnungsreferenzpunkt"
+      },
+      "Fotogrammetriepunkt": {
+        "label": "Fotogrammetriepunkt"
+      }
+    }
+  },
   "TypeCatalog-criterion-default": {
     "values": {
       "Form": {

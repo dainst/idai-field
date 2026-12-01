@@ -211,6 +211,10 @@
           "hidden": [],
           "fields": {}
         },
+        "SpatialReferenceElement:default": {
+          "hidden": [],
+          "fields": {}
+        },
         "TypeCatalog:default": {
           "hidden": [],
           "fields": {}
@@ -302,6 +306,7 @@
         "FindCollection",
         "Inscription",
         "Sample",
+        "SpatialReferenceElement",
         "Process",
         "Image",
         "Drawing",
@@ -652,6 +657,19 @@
           "identifierPrefix": "P",
           "color": "#ff0000"
         },
+        "SpatialReferenceElement:archaeoDox": {
+          "hidden": [],
+          "fields": {
+            "date": {
+              "dateConfiguration": {
+                "dataType": "date",
+                "inputMode": "single"
+              }
+            }
+          },
+          "identifierPrefix": "R",
+          "color": "#ff00ff"
+        },
         "Image:archaeoDox": {
           "hidden": [],
           "fields": {
@@ -722,6 +740,7 @@
         "FeatureSegment",
         "Find",
         "Sample",
+        "SpatialReferenceElement",
         "Image",
         "Photo",
         "PlanDrawing",

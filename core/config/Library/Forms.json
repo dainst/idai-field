@@ -27,7 +27,7 @@
         },
         {
           "name": "position",
-          "fields": ["geometry", "spatialLocation"]
+          "fields": ["geometry", "usedSpatialReference", "spatialLocation"]
         },
         {
           "name": "time",
@@ -63,7 +63,7 @@
         },
         {
           "name": "position",
-          "fields": ["geometry", "spatialLocation"]
+          "fields": ["geometry", "usedSpatialReference", "spatialLocation"]
         },
         {
           "name": "time",
@@ -99,7 +99,7 @@
         },
         {
           "name": "position",
-          "fields": ["geometry", "spatialLocation"]
+          "fields": ["geometry", "usedSpatialReference", "spatialLocation"]
         },
         {
           "name": "time",
@@ -149,7 +149,7 @@
         },
         {
           "name": "position",
-          "fields": ["geometry", "spatialLocation"]
+          "fields": ["geometry", "usedSpatialReference", "spatialLocation"]
         },
         {
           "name": "time",
@@ -185,7 +185,7 @@
         },
         {
           "name": "position",
-          "fields": ["geometry", "spatialLocation"]
+          "fields": ["geometry", "usedSpatialReference", "spatialLocation"]
         },
         {
           "name": "time",
@@ -221,7 +221,7 @@
         },
         {
           "name": "position",
-          "fields": ["geometry", "spatialLocation"]
+          "fields": ["geometry", "usedSpatialReference", "spatialLocation"]
         },
         {
           "name": "time",
@@ -271,7 +271,7 @@
         },
         {
           "name": "position",
-          "fields": ["geometry", "spatialLocation"]
+          "fields": ["geometry", "usedSpatialReference", "spatialLocation"]
         },
         {
           "name": "time",
@@ -303,7 +303,7 @@
         },
         {
           "name": "position",
-          "fields": ["geometry", "spatialLocation"]
+          "fields": ["geometry", "usedSpatialReference", "spatialLocation"]
         },
         {
           "name": "time",
@@ -541,7 +541,7 @@
         },
         {
           "name": "position",
-          "fields": ["geometry", "spatialLocation"]
+          "fields": ["geometry", "usedSpatialReference", "spatialLocation"]
         }
       ]
     },
@@ -569,7 +569,7 @@
         },
         {
           "name": "position",
-          "fields": ["geometry"]
+          "fields": ["geometry", "usedSpatialReference"]
         }
       ]
     },
@@ -599,7 +599,7 @@
         },
         {
           "name": "position",
-          "fields": ["geometry", "spatialLocation"]
+          "fields": ["geometry", "usedSpatialReference", "spatialLocation"]
         },
         {
           "name": "time",
@@ -631,7 +631,7 @@
         },
         {
           "name": "position",
-          "fields": ["geometry"]
+          "fields": ["geometry", "usedSpatialReference"]
         }
       ]
     },
@@ -684,7 +684,7 @@
         },
         {
           "name": "position",
-          "fields": ["geometry", "dimensionVerticalExtent", "isPresentIn"]
+          "fields": ["geometry", "usedSpatialReference", "dimensionVerticalExtent", "isPresentIn"]
         },
         {
           "name": "time",
@@ -703,7 +703,16 @@
         "period": "period-archaeoDox",
         "archaeoDox:distinguishingCriterium": "Layer-distinguishingCriteria-default",
         "archaeoDox:soilType": "Layer-soilType-default",
-        "archaeoDox:consistency": "Layer-consistency-default"
+        "archaeoDox:consistency": "Layer-consistency-default",
+        "archaeoDox:coloration": "Feature-coloration-archaeoDox",
+        "archaeoDox:humusAmount": "Feature-amount-archaeoDox",
+        "archaeoDox:organicAmount": "Feature-amount-archaeoDox",
+        "archaeoDox:color": {
+          "intensity": "color-archaeodox-intensity",
+          "tendency": "color-archaeodox-tendency",
+          "baseColor": "color-archaeodox-base"
+        },
+        "archaeoDox:inclusions": "Feature-inclusions-archaeoDox"
       },
       "fields": {
         "shortDescription": {
@@ -731,13 +740,119 @@
         "archaeoDox:isArchaeologicallyIrrelevant": {
           "inputType": "boolean",
           "constraintIndexed": true
+        },
+        "archaeoDox:coloration": {
+          "inputType": "dropdown",
+          "constraintIndexed": true
+        },
+        "archaeoDox:humusAmount": {
+          "inputType": "dropdown",
+          "constraintIndexed": true
+        },
+        "archaeoDox:organicAmount": {
+          "inputType": "dropdown",
+          "constraintIndexed": true
+        },
+        "archaeoDox:color": {
+          "inputType": "composite",
+          "subfields": [
+            {
+              "name": "intensity",
+              "inputType": "dropdown"
+            },
+            {
+              "name": "tendency",
+              "inputType": "dropdown"
+            },
+            {
+              "name": "baseColor",
+              "inputType": "dropdown"
+            }
+          ]
+        },
+        "archaeoDox:inclusions": {
+          "inputType": "checkboxes",
+          "constraintIndexed": true
+        },
+        "archaeoDox:inclusionsDescription": {
+          "inputType": "text"
+        },
+        "archaeoDox:inclusionsPercentBricks": {
+          "inputType": "unsignedInt",
+          "condition": {
+            "fieldName": "archaeoDox:inclusions",
+            "values": ["Ziegel"]
+          }
+        },
+        "archaeoDox:inclusionsPercentMortar": {
+          "inputType": "unsignedInt",
+          "condition": {
+            "fieldName": "archaeoDox:inclusions",
+            "values": ["Mörtel"]
+          }
+        },
+        "archaeoDox:inclusionsPercentWood": {
+          "inputType": "unsignedInt",
+          "condition": {
+            "fieldName": "archaeoDox:inclusions",
+            "values": ["Holz"]
+          }
+        },
+        "archaeoDox:inclusionsPercentCharcoal": {
+          "inputType": "unsignedInt",
+          "condition": {
+            "fieldName": "archaeoDox:inclusions",
+            "values": ["Holzkohle"]
+          }
+        },
+        "archaeoDox:inclusionsPercentBones": {
+          "inputType": "unsignedInt",
+          "condition": {
+            "fieldName": "archaeoDox:inclusions",
+            "values": ["Knochen"]
+          }
+        },
+        "archaeoDox:inclusionsPercentCeramics": {
+          "inputType": "unsignedInt",
+          "condition": {
+            "fieldName": "archaeoDox:inclusions",
+            "values": ["Keramik"]
+          }
+        },
+        "archaeoDox:inclusionsPercentMetal": {
+          "inputType": "unsignedInt",
+          "condition": {
+            "fieldName": "archaeoDox:inclusions",
+            "values": ["Metall"]
+          }
+        },
+        "archaeoDox:inclusionsPercentStone": {
+          "inputType": "unsignedInt",
+          "condition": {
+            "fieldName": "archaeoDox:inclusions",
+            "values": ["Stein"]
+          }
+        },
+        "archaeoDox:inclusionsPercentGravel": {
+          "inputType": "unsignedInt",
+          "condition": {
+            "fieldName": "archaeoDox:inclusions",
+            "values": ["Kies"]
+          }
+        },
+        "archaeoDox:inclusionsPercentLeather": {
+          "inputType": "unsignedInt",
+          "condition": {
+            "fieldName": "archaeoDox:inclusions",
+            "values": ["Leder"]
+          }
         }
       },
       "groups": [
         {
           "name": "stem",
-          "fields": ["identifier", "category", "shortDescription", "shortDescriptionAddendum", "archaeoDox:documentationUnit",
-            "processor", "date", "diary", "isSameAs"]
+          "fields": ["identifier", "category", "shortDescription", "shortDescriptionAddendum",
+            "archaeoDox:documentationUnit", "processor", "date", "diary", "isSameAs"]
         },
         {
           "name": "hierarchy",
@@ -749,8 +864,16 @@
         },
         {
           "name": "properties",
-          "fields": ["description", "featureForm", "featureBorders", "archaeoDox:distinguishingCriterium", "archaeoDox:isNatural",
-            "archaeoDox:soilType", "archaeoDox:consistency", "archaeoDox:isArchaeologicallyIrrelevant", "comparison"]
+          "fields": ["description", "featureForm", "featureBorders", "archaeoDox:distinguishingCriterium",
+            "archaeoDox:isNatural", "archaeoDox:soilType", "archaeoDox:consistency",
+            "archaeoDox:isArchaeologicallyIrrelevant", "comparison", "archaeoDox:color", "archaeoDox:coloration",
+            "archaeoDox:humusAmount", "archaeoDox:organicAmount", "archaeoDox:inclusions",
+            "archaeoDox:inclusionsPercentWood", "archaeoDox:inclusionsPercentCharcoal",
+            "archaeoDox:inclusionsPercentCeramics", "archaeoDox:inclusionsPercentGravel",
+            "archaeoDox:inclusionsPercentBones", "archaeoDox:inclusionsPercentLeather",
+            "archaeoDox:inclusionsPercentMetal", "archaeoDox:inclusionsPercentMortar",
+            "archaeoDox:inclusionsPercentStone", "archaeoDox:inclusionsPercentBricks",
+            "archaeoDox:inclusionsDescription"]
         },
         {
           "name": "stratigraphy",
@@ -763,7 +886,7 @@
         },
         {
           "name": "position",
-          "fields": ["geometry", "isPresentIn"]
+          "fields": ["geometry", "usedSpatialReference", "isPresentIn"]
         }
       ]
     },
@@ -795,7 +918,7 @@
         },
         {
           "name": "position",
-          "fields": ["geometry", "dimensionVerticalExtent", "isPresentIn"]
+          "fields": ["geometry", "usedSpatialReference", "dimensionVerticalExtent", "isPresentIn"]
         },
         {
           "name": "time",
@@ -846,7 +969,7 @@
         },
         {
           "name": "position",
-          "fields": ["geometry", "isPresentIn"]
+          "fields": ["geometry", "usedSpatialReference", "isPresentIn"]
         }
       ]
     },
@@ -874,7 +997,7 @@
         },
         {
           "name": "position",
-          "fields": ["geometry", "dimensionVerticalExtent", "isPresentIn"]
+          "fields": ["geometry", "usedSpatialReference", "dimensionVerticalExtent", "isPresentIn"]
         },
         {
           "name": "time",
@@ -917,7 +1040,7 @@
         },
         {
           "name": "position",
-          "fields": ["geometry", "isPresentIn"]
+          "fields": ["geometry", "usedSpatialReference", "isPresentIn"]
         }
       ]
     },
@@ -1102,7 +1225,7 @@
         },
         {
           "name": "position",
-          "fields": ["geometry", "dimensionVerticalExtent"]
+          "fields": ["geometry", "usedSpatialReference", "dimensionVerticalExtent"]
         },
         {
           "name": "time",
@@ -1138,7 +1261,7 @@
         },
         {
           "name": "position",
-          "fields": ["geometry", "dimensionVerticalExtent"]
+          "fields": ["geometry", "usedSpatialReference", "dimensionVerticalExtent"]
         },
         {
           "name": "time",
@@ -1213,7 +1336,7 @@
         },
         {
           "name": "position",
-          "fields": ["geometry", "spatialLocation"]
+          "fields": ["geometry", "usedSpatialReference", "spatialLocation"]
         }
       ]
     },
@@ -1283,7 +1406,7 @@
         },
         {
           "name": "position",
-          "fields": ["geometry", "spatialLocation", "dimensionVerticalExtent"]
+          "fields": ["geometry", "usedSpatialReference", "spatialLocation", "dimensionVerticalExtent"]
         },
         {
           "name": "time",
@@ -1348,7 +1471,7 @@
         },
         {
           "name": "position",
-          "fields": ["geometry"]
+          "fields": ["geometry", "usedSpatialReference"]
         }
       ]
     },
@@ -1380,7 +1503,7 @@
         },
         {
           "name": "position",
-          "fields": ["geometry"]
+          "fields": ["geometry", "usedSpatialReference"]
         },
         {
           "name": "time",
@@ -1460,7 +1583,7 @@
         },
         {
           "name": "position",
-          "fields": ["geometry"]
+          "fields": ["geometry", "usedSpatialReference"]
         }
       ]
     },
@@ -1492,7 +1615,7 @@
         },
         {
           "name": "position",
-          "fields": ["geometry", "dimensionVerticalExtent"]
+          "fields": ["geometry", "usedSpatialReference", "dimensionVerticalExtent"]
         }
       ]
     },
@@ -1543,7 +1666,7 @@
         },
         {
           "name": "position",
-          "fields": ["geometry", "spatialLocation"]
+          "fields": ["geometry", "usedSpatialReference", "spatialLocation"]
         }
       ]
     },
@@ -1593,7 +1716,81 @@
         },
         {
           "name": "position",
-          "fields": ["geometry"]
+          "fields": ["geometry", "usedSpatialReference"]
+        }
+      ]
+    },
+    "SpatialReferenceElement:default": {
+      "description": {},
+      "createdBy": "",
+      "creationDate": "",
+      "categoryName": "SpatialReferenceElement",
+      "groups": [
+        {
+          "name": "stem",
+          "fields": ["identifier", "category", "shortDescription", "spatialReferenceElementType", "processor", "date"]
+        },
+        {
+          "name": "properties",
+          "fields": ["description"]
+        },
+        {
+          "name": "position",
+          "fields": ["geometry", "hasUncertainGeometry", "usedAsSpatialReferenceBy"]
+        }
+      ]
+    },
+    "SpatialReferenceElement:archaeoDox": {
+      "description": {},
+      "createdBy": "",
+      "creationDate": "",
+      "categoryName": "SpatialReferenceElement",
+      "fields": {
+        "archaeoDox:spatialReferencePointType": {
+          "inputType": "radio",
+          "constraintIndexed": true,
+          "valuelistId": "SpatialReferenceElement-spatialReferenceElementType-default",
+          "condition": {
+            "fieldName": "geometry",
+            "values": ["Point", "MultiPoint"]
+          }
+        },
+        "archaeoDox:spatialReferenceLineType": {
+          "inputType": "radio",
+          "constraintIndexed": true,
+          "valuelistId": "SpatialReferenceElement-spatialReferenceLineType-archaeoDox",
+          "condition": {
+            "fieldName": "geometry",
+            "values": ["LineString", "MultiLineString"]
+          }
+        },
+        "archaeoDox:paarView": {
+          "inputType": "input"
+        },
+        "archaeoDox:paarUpts": {
+          "inputType": "boolean"
+        },
+        "archaeoDox:zValue": {
+          "inputType": "float"
+        },
+        "geometry": {
+          "geometryTypes": ["LineString", "MultiLineString", "Point", "MultiPoint"]
+        }
+      },
+      "groups": [
+        {
+          "name": "stem",
+          "fields": ["identifier", "category", "shortDescription", "archaeoDox:spatialReferencePointType",
+            "archaeoDox:spatialReferenceLineType", "archaeoDox:documentationUnit", "processor",
+            "date"]
+        },
+        {
+          "name": "properties",
+          "fields": ["description", "archaeoDox:paarView", "archaeoDox:paarUpts"]
+        },
+        {
+          "name": "position",
+          "fields": ["geometry", "hasUncertainGeometry", "archaeoDox:zValue", "usedAsSpatialReferenceBy"]
         }
       ]
     },
@@ -1719,7 +1916,7 @@
         },
         {
           "name": "position",
-          "fields": ["geometry", "dimensionVerticalExtent", "orientation", "includesStratigraphicalUnits"]
+          "fields": ["geometry", "usedSpatialReference", "dimensionVerticalExtent", "orientation", "includesStratigraphicalUnits"]
         },
         {
           "name": "time",
@@ -1754,7 +1951,7 @@
         },
         {
           "name": "position",
-          "fields": ["geometry", "dimensionVerticalExtent", "includesStratigraphicalUnits"]
+          "fields": ["geometry", "usedSpatialReference", "dimensionVerticalExtent", "includesStratigraphicalUnits"]
         }
       ]
     },
@@ -1782,7 +1979,7 @@
         },
         {
           "name": "position",
-          "fields": ["geometry", "dimensionVerticalExtent", "includesStratigraphicalUnits"]
+          "fields": ["geometry", "usedSpatialReference", "dimensionVerticalExtent", "includesStratigraphicalUnits"]
         },
         {
           "name": "time",
@@ -1810,7 +2007,7 @@
         },
         {
           "name": "position",
-          "fields": ["geometry", "dimensionVerticalExtent", "includesStratigraphicalUnits"]
+          "fields": ["geometry", "usedSpatialReference", "dimensionVerticalExtent", "includesStratigraphicalUnits"]
         }
       ]
     },

@@ -40,7 +40,7 @@ export namespace Relation {
     /**
      * Regarding stratigraphical units (Feature category)
      */
-    export module Position {
+    export module Stratigraphy {
 
         export const BELOW = 'isBelow';                // is read off by a user by sight
         export const ABOVE = 'isAbove';                // is read off by a user by sight
@@ -111,6 +111,14 @@ export namespace Relation {
     export const SAME_AS = 'isSameAs';
 
     export const UNIDIRECTIONAL = Hierarchy.ALL.concat([IS_PRESENT_IN]);
+
+
+    export module Position {
+
+        export const USED_AS_SPATIAL_REFERENCE_BY = 'usedAsSpatialReferenceBy';
+        export const USED_SPATIAL_REFERENCE = 'usedSpatialReference'
+        export const ALL = [USED_AS_SPATIAL_REFERENCE_BY, USED_SPATIAL_REFERENCE];
+    }
 
 
     /**

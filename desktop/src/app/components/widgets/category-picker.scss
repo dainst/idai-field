@@ -15,6 +15,33 @@ category-picker {
         }
       }
     }
+
+    &:not(.with-visibility-buttons) {
+      .list-group-item {
+        &.custom-category {
+          background-color: $custom-highlight-color;
+
+          .category-item:hover,
+          &.selected-category .category-item {
+            background-color: color.adjust($custom-highlight-color, $lightness: -5%) !important;
+          }
+        }
+
+        .category-item:hover,
+        &.selected-category .category-item,
+        .add-subcategory-button:hover {
+          background-color: $list-item-hover-color !important;
+        }
+
+        &.parent-selected.selected-category .category-item:hover {
+          background-color: color.adjust($list-item-hover-color, $lightness: -5%) !important;
+        }
+
+        &:not(.custom-category):hover {
+          background-color: #fff;
+        }
+      }
+    }
   }
 
   .list-group-item {
@@ -23,6 +50,30 @@ category-picker {
     transition: background-color .5s ease;
     padding: 0;
 
+    .visibility-button,
+    .focus-button {
+      position: relative;
+      top: 3.5px;
+      float: left;
+
+      &.mdi-eye,
+      &.mdi-image-filter-center-focus {
+        color: #657faa;
+      }
+
+      &.mdi-eye-off {
+        color: grey;
+      }
+
+      &.inactive {
+        opacity: 0;
+      }
+    }
+
+    .visibility-button {
+      margin-right: 5px;
+    }
+
     &.child-category {
       border: none !important;
 
@@ -30,28 +81,12 @@ category-picker {
         padding-left: 40px;
       }
     }
+  }
 
-    &.custom-category {
-      background-color: $custom-highlight-color;
-
-      .category-item:hover,
-      &.selected-category .category-item {
-        background-color: color.adjust($custom-highlight-color, $lightness: -5%) !important;
-      }
-    }
-
-    .category-item:hover,
-    &.selected-category .category-item,
-    .add-subcategory-button:hover {
-      background-color: $list-item-hover-color !important;
-    }
-
-    &.parent-selected.selected-category .category-item:hover {
-      background-color: color.adjust($list-item-hover-color, $lightness: -5%) !important;
-    }
-
-    &:not(.custom-category):hover {
-      background-color: #fff;
+  #choose-category-option-all {
+    .visibility-button,
+    .focus-button {
+      top: 0.5px;
     }
   }
 
@@ -70,6 +105,7 @@ category-picker {
   .all-categories-label {
     width: 100%;
     height: 100%;
+    font-size: 15px;
     user-select: none;
     overflow: hidden;
     text-overflow: ellipsis;
@@ -158,7 +194,6 @@ category-picker .category-item,
   .category-label {
     display: inline-block;
     margin-left: 40px;
-    font-size: 15px;
   }
 }
 

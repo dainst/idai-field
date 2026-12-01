@@ -1593,6 +1593,20 @@
       }
     }
   },
+  "SpatialReferenceElement": {
+    "description": {},
+    "fields": {
+      "spatialReferenceElementType": {
+        "inputType": "radio",
+        "constraintIndexed": true,
+        "valuelistId": "SpatialReferenceElement-spatialReferenceElementType-default"
+      },
+      "hasUncertainGeometry": {
+        "inputType": "boolean",
+        "constraintIndexed": true
+      }
+    }
+  },
   "Damage": {
     "color": "#ff0000",
     "description": {},

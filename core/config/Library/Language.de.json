@@ -1265,6 +1265,17 @@
         }
       }
     },
+    "SpatialReferenceElement": {
+      "label": "Räumliches Bezugselement",
+      "fields": {
+        "spatialReferenceElementType": {
+          "label": "Art des räumlichen Bezugselements"
+        },
+        "hasUncertainGeometry": {
+          "label": "Unsichere Geometrie"
+        }
+      }
+    },
     "Drawing": {
       "label": "Zeichnung",
       "fields": {
@@ -1914,6 +1925,65 @@
         },
         "archaeoDox:isArchaeologicallyIrrelevant": {
           "label": "Ohne archäologische Relevanz"
+        },
+        "archaeoDox:coloration": {
+          "label": "Farbverteilung"
+        },
+        "archaeoDox:humusAmount": {
+          "label": "Humusanteil"
+        },
+        "archaeoDox:organicAmount": {
+          "label": "Organikanteil (nicht humifiziert)"
+        },
+        "archaeoDox:color": {
+          "label": "Farbe",
+          "subfields": {
+            "intensity": {
+              "label": "Intensität"
+            },
+            "tendency": {
+              "label": "Tendenz"
+            },
+            "baseColor": {
+              "label": "Grundfarbe"
+            }
+          }
+        },
+        "archaeoDox:inclusions": {
+          "label": "Beischläge"
+        },
+        "archaeoDox:inclusionsDescription": {
+          "label": "Beischläge (Beschreibung)"
+        },
+        "archaeoDox:inclusionsPercentBricks": {
+          "label": "Flächenanteile Ziegel in Prozent"
+        },
+        "archaeoDox:inclusionsPercentMortar": {
+          "label": "Flächenanteile Mörtel in Prozent"
+        },
+        "archaeoDox:inclusionsPercentWood": {
+          "label": "Flächenanteile Holz in Prozent"
+        },
+        "archaeoDox:inclusionsPercentCharcoal": {
+          "label": "Flächenanteile Holzkohle in Prozent"
+        },
+        "archaeoDox:inclusionsPercentBones": {
+          "label": "Flächenanteile Knochen in Prozent"
+        },
+        "archaeoDox:inclusionsPercentCeramics": {
+          "label": "Flächenanteile Keramik in Prozent"
+        },
+        "archaeoDox:inclusionsPercentMetal": {
+          "label": "Flächenanteile Metall in Prozent"
+        },
+        "archaeoDox:inclusionsPercentStone": {
+          "label": "Flächenanteile Stein in Prozent"
+        },
+        "archaeoDox:inclusionsPercentGravel": {
+          "label": "Flächenanteile Kies in Prozent"
+        },
+        "archaeoDox:inclusionsPercentLeather": {
+          "label": "Flächenanteile Leder in Prozent"
         }
       }
     },
@@ -1931,6 +2001,25 @@
         },
         "archaeoDox:soilProperties": {
           "label": "Bodeneigenschaften"
+        }
+      }
+    },
+    "SpatialReferenceElement:archaeoDox": {
+      "fields": {
+        "archaeoDox:spatialReferencePointType": {
+          "label": "Art des räumlichen Bezugspunkts"
+        },
+        "archaeoDox:spatialReferenceLineType": {
+          "label": "Art der räumlichen Bezugslinie"
+        },
+        "archaeoDox:paarView": {
+          "label": "ProfileAAR Blickrichtung"
+        },
+        "archaeoDox:paarUpts": {
+          "label": "ProfileAAR Punkte verwendet"
+        },
+        "archaeoDox:zValue": {
+          "label": "Z"
         }
       }
     }

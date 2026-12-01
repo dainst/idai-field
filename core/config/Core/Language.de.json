@@ -117,6 +117,12 @@
     "hasMapLayer": {
       "label": "Hat Kartenhintergrund"
     },
+    "usedAsSpatialReferenceBy": {
+      "label": "Zur räumlichen Verortung verwendet von"
+    },
+    "usedSpatialReference": {
+      "label": "Zur räumlichen Verortung verwendete Referenz"
+    },
     "isInstanceOf": {
       "label": "Typologische Einordnung"
     },

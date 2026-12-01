@@ -30,13 +30,42 @@
             </li>
             <li class="list-group-item">
                 <b i18n="@@configuration.field.inputType">Eingabetyp</b><span class="oneliner-colon">:</span>
-                <span>{{getInputTypeLabel()}}</span>
+                <span>{{getInputTypeLabel(field.inputType)}}</span>
             </li>
             <li *ngIf="field.condition" class="list-group-item">
                 <div><b i18n="@@configuration.field.condition">Bedingung</b><span class="oneliner-colon">:</span></div>
                 <div class="field-condition-label">
-                    <i>{{getFieldLabel(field.condition.fieldName)}}:</i> {{getConditionValuesLabel()}}
+                    <i>{{getFieldLabel(field.condition.fieldName)}}:</i> {{getConditionValuesLabel(field.condition)}}
                 </div>
+            </li>
+             <li *ngIf="field.subfields" class="list-group-item">
+                <div>
+                    <b i18n="@@configuration.field.subfields">Unterfelder</b><span class="oneliner-colon">:</span>
+                </div>
+                <ul class="list-group list-group-flush">
+                    <li *ngFor="let subfield of field.subfields" class="list-group-item">
+                        <div class="subfield-label"><b>{{getSubfieldLabel(field.name, subfield.name)}}</b></div>
+                        <div class="subfield-info">
+                            <b i18n="@@configuration.field.inputType">Eingabetyp</b><span class="oneliner-colon">:</span>
+                            <span>{{getInputTypeLabel(subfield.inputType)}}</span>
+                        </div>
+                        <div *ngIf="subfield.condition" class="subfield-info">
+                            <b i18n="@@configuration.field.condition">Bedingung</b><span class="oneliner-colon">:</span>
+                            <div>
+                                <i>{{getSubfieldLabel(field.name, subfield.condition.subfieldName)}}:</i> {{getConditionValuesLabel(subfield.condition)}}
+                            </div>
+                        </div>
+                        <div *ngIf="subfield.valuelist" class="subfield-valuelist-container">
+                            <valuelist-view [valuelist]="subfield.valuelist"></valuelist-view>
+                        </div>
+                        <div *ngIf="subfield.valuelistFromProjectField" class="list-group-item">
+                            <span i18n="@@configuration.field.subfield.valuelistFromProjectField">
+                                Die Werteliste für dieses Unterfeld entspricht den Einträgen im Feld 
+                                <code>{{subfield.valuelistFromProjectField}}</code> der Projekteinstellungen.
+                            </span>
+                        </div>
+                    </li>
+                </ul>
             </li>
             <li *ngIf="field.valuelist" class="list-group-item">
                 <valuelist-view [valuelist]="field.valuelist"></valuelist-view>
@@ -47,7 +76,7 @@
                     <code>{{field.valuelistFromProjectField}}</code> der Projekteinstellungen.
                 </span>
             </li>
-            <li *ngIf="getRange()" class="list-group-item">
+            <li *ngIf="getRange()?.length" class="list-group-item">
                 <b i18n="@@configuration.relation.targetCategories">Erlaubte Zielkategorien</b>:
                 <div *ngFor="let categoryName of getRange()" class="target-category">
                     <category-icon [category]="categoryName"

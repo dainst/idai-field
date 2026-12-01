@@ -1,11 +1,40 @@
 <ul class="category-picker list-group"
     [class.dragging]="dragging"
+    [class.with-visibility-buttons]="showMapButtons"
     cdkDropList [cdkDropListDisabled]="!allowChangingOrder"
     (cdkDropListDropped)="onDrop($event)">
     <li *ngIf="allCategoriesOptionVisible" id="choose-category-option-all"
         class="list-group-item popover-item"
-        (click)="pickCategory(undefined)"
+        (click)="!showMapButtons && pickCategory(undefined)"
         [ngClass]="{ 'selected-category': !selectedCategories || selectedCategories.length === 0 }">
+        <span *ngIf="showMapButtons" class="mdi visibility-button"
+            [class.mdi-eye]="isFullySelected()"
+            [class.mdi-eye-off]="!isFullySelected()"
+            ngbTooltip="Geometrien aller Kategorien ein-/ausblenden"
+            i18n-ngbTooltip="@@widgets.categoryPicker.showOrHideAllCategories"
+            placement="left"
+            container="body"
+            triggers="manual"
+            #visibilityButtonTooltip="ngbTooltip"
+            (mouseover)="visibilityButtonTooltip.open()"
+            (mouseleave)="visibilityButtonTooltip.close()"
+            (mousedown)="visibilityButtonTooltip.close()"
+            (click)="pickCategory(undefined)">
+        </span>
+        <span *ngIf="showMapButtons"
+            class="mdi mdi-image-filter-center-focus focus-button"
+            [class.inactive]="!selectedCategories.length"
+            ngbTooltip="Geometrien aller Kategorien fokussieren"
+            i18n-ngbTooltip="@@widgets.categoryPicker.focusAllCategories"
+            placement="left"
+            container="body"
+            triggers="manual"
+            #focusButtonTooltip="ngbTooltip"
+            (mouseover)="focusButtonTooltip.open()"
+            (mouseleave)="focusButtonTooltip.close()"
+            (mousedown)="focusButtonTooltip.close()"
+            (click)="selectedCategories.length && focusCategory(undefined)">
+        </span>
         <i class="all-categories-label category-item" i18n="@@widgets.categoryPicker.allCategories">Alle Kategorien</i>
     </li>
     <span *ngFor="let parentCategory of topLevelCategoriesArray"
@@ -14,15 +43,44 @@
           (cdkDragEnded)="dragging = false">
         <li class="list-group-item popover-item parent-category"
             [ngClass]="{
-                'selected-category': selectedCategories && selectedCategories.indexOf(parentCategory.name) > -1,
+                'selected-category': selectedCategories?.includes(parentCategory.name),
                 'abstract-category': parentCategory.isAbstract,
                 'custom-category': highlightCustomCategories && isCustomCategory(parentCategory)
             }">
+            <span *ngIf="showMapButtons"
+                  class="mdi visibility-button"
+                  [class.mdi-eye]="selectedCategories?.includes(parentCategory.name)"
+                  [class.mdi-eye-off]="!selectedCategories?.includes(parentCategory.name)"
+                  ngbTooltip="Geometrien dieser Kategorie ein-/ausblenden"
+                  i18n-ngbTooltip="@@widgets.categoryPicker.showOrHideCategory"
+                  placement="left"
+                  container="body"
+                  triggers="manual"
+                  #visibilityButtonTooltip="ngbTooltip"
+                  (mouseover)="visibilityButtonTooltip.open()"
+                  (mouseleave)="visibilityButtonTooltip.close()"
+                  (mousedown)="visibilityButtonTooltip.close()"
+                  (click)="pickCategory(parentCategory)">
+            </span>
+            <span *ngIf="showMapButtons"
+                  class="mdi mdi-image-filter-center-focus focus-button"
+                  [class.inactive]="!selectedCategories?.includes(parentCategory.name)"
+                  ngbTooltip="Geometrien dieser Kategorie fokussieren"
+                  i18n-ngbTooltip="@@widgets.categoryPicker.focusCategory"
+                  placement="left"
+                  container="body"
+                  triggers="manual"
+                  #focusButtonTooltip="ngbTooltip"
+                  (mouseover)="focusButtonTooltip.open()"
+                  (mouseleave)="focusButtonTooltip.close()"
+                  (mousedown)="focusButtonTooltip.close()"
+                  (click)="selectedCategories?.includes(parentCategory.name) && focusCategory(parentCategory)">
+            </span>
             <div id="choose-category-option-{{getCategoryId(parentCategory)}}"
-                class="category-item" [class.short-category-item]="isCreateButtonVisible(parentCategory)"
-                (click)="pickCategory(parentCategory)"
-                (dblclick)="onEditCategory.emit(parentCategory)"
-                (contextmenu)="openContextMenu($event, parentCategory)">
+                 class="category-item" [class.short-category-item]="isCreateButtonVisible(parentCategory)"
+                 (click)="!showMapButtons && pickCategory(parentCategory)"
+                 (dblclick)="onEditCategory.emit(parentCategory)"
+                 (contextmenu)="openContextMenu($event, parentCategory)">
                 <span *ngIf="allowChangingOrder" class="mdi mdi-drag" cdkDragHandle></span>
                 <category-icon [category]="parentCategory.name"
                                [customProjectConfiguration]="customProjectConfiguration"
@@ -65,14 +123,43 @@
                 (cdkDragEnded)="dragging = false"
                 class="list-group-item popover-item child-category"
                 [ngClass]="{
-                    'selected-category': selectedCategories && selectedCategories.indexOf(childCategory.name) > -1,
+                    'selected-category': selectedCategories?.includes(childCategory.name),
                     'abstract-category': childCategory.isAbstract,
                     'parent-selected': isParentSelected(childCategory),
                     'custom-category': highlightCustomCategories && isCustomCategory(childCategory)
                 }">
+                <span *ngIf="showMapButtons"
+                    class="mdi visibility-button"
+                    [class.mdi-eye]="selectedCategories?.includes(childCategory.name)"
+                    [class.mdi-eye-off]="!selectedCategories.includes(childCategory.name)"
+                    ngbTooltip="Geometrien dieser Kategorie ein-/ausblenden"
+                    i18n-ngbTooltip="@@widgets.categoryPicker.showOrHideCategory"
+                    placement="left"
+                    container="body"
+                    triggers="manual"
+                    #visibilityButtonTooltip="ngbTooltip"
+                    (mouseover)="visibilityButtonTooltip.open()"
+                    (mouseleave)="visibilityButtonTooltip.close()"
+                    (mousedown)="visibilityButtonTooltip.close()"
+                    (click)="pickCategory(childCategory)">
+                </span>
+                <span *ngIf="showMapButtons"
+                      class="mdi mdi-image-filter-center-focus focus-button"
+                      [class.inactive]="!selectedCategories?.includes(childCategory.name)"
+                      ngbTooltip="Geometrien dieser Kategorie fokussieren"
+                      i18n-ngbTooltip="@@widgets.categoryPicker.focusCategory"
+                      placement="left"
+                      container="body"
+                      triggers="manual"
+                      #focusButtonTooltip="ngbTooltip"
+                      (mouseover)="focusButtonTooltip.open()"
+                      (mouseleave)="focusButtonTooltip.close()"
+                      (mousedown)="focusButtonTooltip.close()"
+                      (click)="selectedCategories?.includes(childCategory.name) && focusCategory(childCategory)">
+                </span>
                 <div id="choose-category-option-{{getCategoryId(childCategory)}}"
                     class="category-item"
-                    (click)="pickCategory(childCategory)"
+                    (click)="!showMapButtons && pickCategory(childCategory)"
                     (dblclick)="onEditCategory.emit(childCategory)"
                     (contextmenu)="openContextMenu($event, childCategory)">
                     <span *ngIf="allowChangingOrder" class="mdi mdi-drag" cdkDragHandle></span>

@@ -5,3 +5,8 @@
             (onAddOrRemoveLayers)="updateLayers(false)"
             (onChangeLayersOrder)="updatePaneZIndices()"
             (onImagesDownloaded)="updateLayerImages()"></layer-menu>
+
+<geometries-menu [topLevelCategories]="topLevelCategories"
+                 [selectedCategories]="categoriesToDisplay"
+                 (onCategoriesToggled)="setCategoriesToDisplay($event)"
+                 (onCategoriesFocused)="focusCategories($event)"></geometries-menu>

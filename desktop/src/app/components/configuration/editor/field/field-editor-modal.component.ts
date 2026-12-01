@@ -75,7 +75,7 @@ export class FieldEditorModalComponent extends ConfigurationEditorModalComponent
     public getDateConfiguration = () => this.getClonedFieldDefinition().dateConfiguration
 
     public isConditionSectionVisible = () => !this.isMandatory() && !OVERRIDE_VISIBLE_FIELDS.includes(this.field.name)
-        && this.field.name !== 'category';
+        && !Field.InputType.RELATION_INPUT_TYPES.includes(this.field.inputType) && this.field.name !== 'category';
 
     public isValuelistSectionVisible = () => Field.InputType.VALUELIST_INPUT_TYPES.includes(
         this.getClonedFieldDefinition()?.inputType as Field.InputType ?? this.field.inputType
@@ -84,8 +84,6 @@ export class FieldEditorModalComponent extends ConfigurationEditorModalComponent
     public isDateSectionVisible = () => this.getInputType() === Field.InputType.DATE;
 
     public isGeometrySectionVisible = () => this.getInputType() === Field.InputType.GEOMETRY;
-
-    public isSubfieldsSectionVisible = () => this.getInputType() === Field.InputType.COMPOSITE;
 
     public isRelationSectionVisible = () => this.getInputType() === Field.InputType.RELATION
         && (this.isCustomField() || Relation.Workflow.ALL.includes(this.field.name));
@@ -98,8 +96,6 @@ export class FieldEditorModalComponent extends ConfigurationEditorModalComponent
     public isCustomField = () => this.field.source === 'custom';
 
     public getAvailableConditionFields = () => CategoryForm.getFields(this.category);
-
-    public getAvailableGeometryTypes = () => FieldGeometry.getAvailableGeometryTypes();
 
 
     public initialize() {
@@ -127,7 +123,8 @@ export class FieldEditorModalComponent extends ConfigurationEditorModalComponent
             this.getClonedFieldDefinition().condition = clone(this.field.condition) ?? Condition.getEmpty('field');
         }
         if (!this.getClonedFieldDefinition().geometryTypes) {
-            this.getClonedFieldDefinition().geometryTypes = FieldGeometry.getAvailableGeometryTypes().slice();
+            this.getClonedFieldDefinition().geometryTypes = this.field.defaultGeometryTypes
+                ?? FieldGeometry.getAvailableGeometryTypes().slice();
         }
 
         this.clonedField = clone(this.field);
@@ -182,7 +179,8 @@ export class FieldEditorModalComponent extends ConfigurationEditorModalComponent
         }
 
         if (this.getInputType() !== Field.InputType.GEOMETRY
-                || equal(this.getClonedFieldDefinition().geometryTypes)(FieldGeometry.getAvailableGeometryTypes())) {
+                || equal(this.getClonedFieldDefinition().geometryTypes)
+                    (this.field.defaultGeometryTypes ?? FieldGeometry.getAvailableGeometryTypes())) {
             delete this.getClonedFieldDefinition().geometryTypes;
         }
 
@@ -206,6 +204,15 @@ export class FieldEditorModalComponent extends ConfigurationEditorModalComponent
         }
 
         await super.confirm(true);
+    }
+
+
+    public isSubfieldsSectionVisible() {
+
+        if (this.getInputType() !== Field.InputType.COMPOSITE) return false;
+        if (this.field.subfields?.length && !this.getClonedFieldDefinition().subfields?.length) return false;
+
+        return true;
     }
 
 
@@ -381,6 +388,12 @@ export class FieldEditorModalComponent extends ConfigurationEditorModalComponent
         return this.utilTranslations.getTranslation('geometry.' + geometryType);
     }
 
+
+    public getAvailableGeometryTypes() {
+
+        return FieldGeometry.getAvailableGeometryTypes();
+    }
+
     
     public toggleGeometryType(geometryType: FieldGeometryType) {
 
@@ -512,8 +525,10 @@ export class FieldEditorModalComponent extends ConfigurationEditorModalComponent
     private isGeometryTypesChanged(): boolean {
 
         const geometryTypes: Array<FieldGeometryType> = this.getCustomFieldDefinition()?.geometryTypes
+            ?? this.field.defaultGeometryTypes
             ?? FieldGeometry.getAvailableGeometryTypes();
         const clonedGeometryTypes: Array<FieldGeometryType> = this.getClonedFieldDefinition()?.geometryTypes
+            ?? this.field.defaultGeometryTypes
             ?? FieldGeometry.getAvailableGeometryTypes();
 
         return !equal(geometryTypes)(clonedGeometryTypes);
@@ -718,22 +733,61 @@ export class FieldEditorModalComponent extends ConfigurationEditorModalComponent
         for (let [field, category] of conditionalFields) {
             if ((field.condition.values === true || field.condition.values === false)
                     && this.getInputType() !== Field.InputType.BOOLEAN) {
-                if (category === this.category) {
-                    throw [M.CONFIGURATION_ERROR_FIELD_CONDITION_VIOLATION_INPUT_TYPE, this.labels.get(field)];
-                } else {
-                    throw [M.CONFIGURATION_ERROR_FIELD_CONDITION_VIOLATION_INPUT_TYPE_CHILD_CATEGORY,
-                        this.labels.get(field), this.labels.get(category)];
-                }
-            } else if (isArray(field.condition.values)
-                && (!Field.InputType.VALUELIST_INPUT_TYPES.includes(this.getInputType())
-                        || !subsetOf(values, field.condition.values))) {
-                if (category === this.category) {
-                    throw [M.CONFIGURATION_ERROR_FIELD_CONDITION_VIOLATION_VALUELISTS, this.labels.get(field)];
-                } else {
-                    throw [M.CONFIGURATION_ERROR_FIELD_CONDITION_VIOLATION_VALUELISTS_CHILD_CATEGORY,
-                        this.labels.get(field), this.labels.get(category)];
+                this.throwInputTypeConditionError(category, field);
+            } else if (isArray(field.condition.values)) {
+                if (this.clonedField.inputType === Field.InputType.GEOMETRY) {
+                    if (!subsetOf(this.getClonedFieldDefinition().geometryTypes, field.condition.values)) {
+                       this.throwGeometryTypesConditionError(category, field);
+                    }
+                } else if (!Field.InputType.VALUELIST_INPUT_TYPES.includes(this.getInputType())
+                        || !subsetOf(values, field.condition.values)) {
+                    this.throwValuelistsConditionError(category, field);
                 }
             }
+        }
+    }
+
+
+    private throwInputTypeConditionError(category: CategoryForm, field: Field) {
+
+        this.throwConditionError(
+            category,
+            field,
+            M.CONFIGURATION_ERROR_FIELD_CONDITION_VIOLATION_INPUT_TYPE,
+            M.CONFIGURATION_ERROR_FIELD_CONDITION_VIOLATION_INPUT_TYPE_CHILD_CATEGORY
+        );
+    }
+
+
+    private throwGeometryTypesConditionError(category: CategoryForm, field: Field) {
+
+        this.throwConditionError(
+            category,
+            field,
+            M.CONFIGURATION_ERROR_FIELD_CONDITION_VIOLATION_GEOMETRY_TYPES,
+            M.CONFIGURATION_ERROR_FIELD_CONDITION_VIOLATION_GEOMETRY_TYPES_CHILD_CATEGORY
+        );
+    }
+
+
+    private throwValuelistsConditionError(category: CategoryForm, field: Field) {
+
+        this.throwConditionError(
+            category,
+            field,
+            M.CONFIGURATION_ERROR_FIELD_CONDITION_VIOLATION_VALUELISTS,
+            M.CONFIGURATION_ERROR_FIELD_CONDITION_VIOLATION_VALUELISTS_CHILD_CATEGORY
+        );
+    }
+
+
+    private throwConditionError(category: CategoryForm, field: Field, defaultErrorMessage: string,
+                               childCategoryErrorMessage: string) {
+
+        if (category === this.category) {
+            throw [defaultErrorMessage, this.labels.get(field)];
+        } else {
+            throw [childCategoryErrorMessage, this.labels.get(field), this.labels.get(category)];
         }
     }
 

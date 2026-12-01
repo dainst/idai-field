@@ -75,6 +75,31 @@ describe('Condition', () => {
     });
 
 
+    it('check exists condition for relation fields', () => {
+
+        const fields: Array<Field> = [
+            {
+                name: 'relation',
+                inputType: 'relation'
+            },
+            {
+                name: 'field',
+                inputType: 'text',
+                condition: {
+                    fieldName: 'relation',
+                    exists: true
+                }
+            }
+        ];
+    
+        expect(Condition.isFulfilled(fields[1].condition, { relations: { relation: ['1'] } }, fields, 'field'))
+            .toBe(true);
+        expect(Condition.isFulfilled(fields[1].condition, { relation: { otherRelation: ['1' ] }}, fields, 'field'))
+            .toBe(false);
+        expect(Condition.isFulfilled(fields[1].condition, {}, fields, 'field')).toBe(false);
+    });
+
+
     it('check exists condition for subfields', () => {
 
         const subfields: Array<Subfield> = [
@@ -204,6 +229,37 @@ describe('Condition', () => {
         expect(Condition.isFulfilled(subfields[1].condition, { subfield1: ['value3', 'values4'] },
             subfields, 'subfield')).toBe(false);
         expect(Condition.isFulfilled(subfields[1].condition, {}, subfields, 'subfield')).toBe(false);
+    });
+
+
+    it('check condition for geometry field', () => {
+
+        const fields: Array<Field> = [
+            {
+                name: 'geometry',
+                inputType: 'geometry'
+            },
+            {
+                name: 'field',
+                inputType: 'text',
+                condition: {
+                    fieldName: 'geometry',
+                    values: ['Point']
+                }
+            }
+        ];
+    
+        expect(Condition.isFulfilled(
+            fields[1].condition, { geometry: { type: 'Point', coordinates: [1, 1]} },
+            fields, 'field')
+        ).toBe(true);
+
+        expect(Condition.isFulfilled(
+            fields[1].condition, { geometry: { type: 'LineString', coordinates: [[1, 1], [1, 2]] } },
+            fields, 'field')
+        ).toBe(false);
+
+        expect(Condition.isFulfilled(fields[1].condition, {}, fields, 'field')).toBe(false);
     });
     
     

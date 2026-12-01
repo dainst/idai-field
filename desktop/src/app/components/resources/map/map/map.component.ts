@@ -5,6 +5,7 @@ import { FieldPolyline } from './field-polyline';
 import { FieldPolygon } from './field-polygon';
 import { FieldMarker } from './field-marker';
 import { MapComponentHelper as Helper } from './map-component-helper';
+import { ViewFacade } from '../../view/view-facade';
 
 
 const DEFAULT_PADDING: number = 10;
@@ -12,7 +13,7 @@ const DEFAULT_PADDING: number = 10;
 
 @Component({
     selector: 'map',
-    template: '<div id="map-container"></div>',
+    templateUrl: './map.html',
     standalone: false
 })
 
@@ -25,12 +26,15 @@ export class MapComponent implements AfterViewInit, OnChanges {
     @Input() selectedDocument: FieldDocument;
     @Input() additionalSelectedDocuments: Array<FieldDocument>;
     @Input() parentDocument: FieldDocument;
+    @Input() topLevelCategories: Array<CategoryForm>;
     @Input() coordinateReferenceSystem: string;
     @Input() paddingLeft: number;
     @Input() update: boolean;
 
     @Output() onSelectDocument: EventEmitter<{ document: FieldDocument|undefined, multiSelect: boolean }>
         = new EventEmitter<{ document: FieldDocument|undefined, multiSelect: boolean }>();
+
+    public categoriesToDisplay: string[];
 
     protected map: any;
     protected polygons: { [resourceId: string]: Array<FieldPolygon> } = {};
@@ -50,7 +54,8 @@ export class MapComponent implements AfterViewInit, OnChanges {
     private canvasRenderer: L.Canvas = L.canvas({ padding: 1 });
 
 
-    constructor(protected projectConfiguration: ProjectConfiguration,
+    constructor(private viewFacade: ViewFacade,
+                protected projectConfiguration: ProjectConfiguration,
                 protected labels: Labels,
                 protected zone: NgZone) {}
 
@@ -65,6 +70,8 @@ export class MapComponent implements AfterViewInit, OnChanges {
 
     public ngOnChanges(changes: SimpleChanges) {
 
+        this.updateCategoriesToDisplay();
+
         this.zone.runOutsideAngular(() => {
             if (!this.map) this.map = this.createMap();
 
@@ -73,6 +80,24 @@ export class MapComponent implements AfterViewInit, OnChanges {
                 if (MapComponent.isUpdateNecessary(changes)) this.updateMap(changes);
             });
         });
+    }
+
+
+    public setCategoriesToDisplay(categoryNames: string[]) {
+
+        this.categoriesToDisplay = categoryNames;
+        this.resetMap();
+        this.viewFacade.setMapCategories(categoryNames);
+    }
+
+    
+    public focusCategories(categoryNames: string[]) {
+
+        const documents: Array<FieldDocument> = this.documents.filter(document => {
+            return categoryNames.includes(document.resource.category);
+        });
+
+        this.focusDocuments(documents);
     }
 
 
@@ -167,7 +192,7 @@ export class MapComponent implements AfterViewInit, OnChanges {
     protected setView(): Promise<any> {
 
         if (Helper.hasGeometries(this.getSelection())) {
-            this.focusSelection();
+            this.focusDocuments(this.getSelection());
         } else if (this.bounds.length > 1) {
             this.map.fitBounds(L.latLngBounds(this.bounds), this.getFitViewOptions());
         } else if (this.bounds.length == 1) {
@@ -228,14 +253,20 @@ export class MapComponent implements AfterViewInit, OnChanges {
         this.addParentDocumentGeometryToMap();
 
         if (this.documents) {
-            for (let document of this.documents) {
-                if (document.resource.geometry) this.addGeometryToMap(document);
-            }
+            this.documents.filter(document => this.isGeometryDisplayed(document))
+                .forEach(document => this.addGeometryToMap(document));
         }
 
         this.polygonsLayerGroup = L.layerGroup(this.polygonsArray).addTo(this.map);
         this.polylinesLayerGroup = L.layerGroup(this.polylinesArray).addTo(this.map);
         this.markersLayerGroup = L.layerGroup(this.markersArray).addTo(this.map);
+    }
+
+
+    protected isGeometryDisplayed(document: FieldDocument): boolean {
+
+        return document.resource.geometry
+            && (!this.categoriesToDisplay || this.categoriesToDisplay.includes(document.resource.category));
     }
 
 
@@ -396,13 +427,13 @@ export class MapComponent implements AfterViewInit, OnChanges {
     }
 
 
-    private focusSelection() {
+    private focusDocuments(documents: Array<FieldDocument>) {
 
-        const panOptions = { animate: true, easeLinearity: 0.3 };
-        const selection = this.getSelection().filter(Helper.getGeometry);
+        const panOptions: L.PanOptions = { animate: true, easeLinearity: 0.3 };
 
-        const bounds = Helper.addToBounds(
-            this.markers, this.polygons, this.polylines, selection);
+        const bounds: Array<L.LatLng> = Helper.addToBounds(
+            this.markers, this.polygons, this.polylines, documents.filter(Helper.getGeometry)
+        );
 
         if (bounds.length === 1) {
             this.map.panTo(bounds[0], panOptions);
@@ -524,6 +555,14 @@ export class MapComponent implements AfterViewInit, OnChanges {
             paddingBottomRight: [DEFAULT_PADDING, DEFAULT_PADDING]
         };
     }
+
+
+    private updateCategoriesToDisplay() {
+
+        this.categoriesToDisplay = this.viewFacade.getMapCategories()
+            ?? CategoryForm.getNamesOfCategoriesAndSubcategories(this.topLevelCategories);
+    }
+
 
     private static isUpdateNecessary(changes: SimpleChanges) {
 

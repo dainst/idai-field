@@ -210,7 +210,7 @@ export class BuiltInConfiguration {
                     },
                     {
                         name: Groups.POSITION,
-                        fields: ['geometry']
+                        fields: ['geometry', Relation.Position.USED_SPATIAL_REFERENCE]
                     }
                 ]
             }
@@ -234,7 +234,7 @@ export class BuiltInConfiguration {
                     },
                     {
                         name: Groups.POSITION,
-                        fields: ['geometry']
+                        fields: ['geometry', Relation.Position.USED_SPATIAL_REFERENCE]
                     }
                 ]
             }
@@ -258,7 +258,7 @@ export class BuiltInConfiguration {
                     },
                     {
                         name: Groups.POSITION,
-                        fields: ['geometry']
+                        fields: ['geometry', Relation.Position.USED_SPATIAL_REFERENCE]
                     }
                 ]
             }
@@ -282,7 +282,7 @@ export class BuiltInConfiguration {
                     },
                     {
                         name: Groups.POSITION,
-                        fields: ['geometry']
+                        fields: ['geometry', Relation.Position.USED_SPATIAL_REFERENCE]
                     }
                 ]
             }
@@ -306,7 +306,7 @@ export class BuiltInConfiguration {
                     },
                     {
                         name: Groups.POSITION,
-                        fields: ['geometry']
+                        fields: ['geometry', Relation.Position.USED_SPATIAL_REFERENCE]
                     }
                 ]
             }
@@ -325,7 +325,7 @@ export class BuiltInConfiguration {
                     },
                     {
                         name: Groups.POSITION,
-                        fields: ['geometry', 'includesStratigraphicalUnits']
+                        fields: ['geometry', 'includesStratigraphicalUnits', Relation.Position.USED_SPATIAL_REFERENCE]
                     }
                 ]
             }
@@ -344,7 +344,7 @@ export class BuiltInConfiguration {
                     },
                     {
                         name: Groups.POSITION,
-                        fields: ['geometry', 'includesStratigraphicalUnits']
+                        fields: ['geometry', 'includesStratigraphicalUnits', Relation.Position.USED_SPATIAL_REFERENCE]
                     }
                 ]
             }
@@ -378,7 +378,7 @@ export class BuiltInConfiguration {
                     },
                     {
                         name: Groups.POSITION,
-                        fields: ['geometry']
+                        fields: ['geometry', Relation.Position.USED_SPATIAL_REFERENCE]
                     }
                 ]
             }
@@ -419,7 +419,7 @@ export class BuiltInConfiguration {
                     },
                     {
                         name: Groups.POSITION,
-                        fields: ['geometry']
+                        fields: ['geometry', Relation.Position.USED_SPATIAL_REFERENCE]
                     }
                 ]
             }
@@ -445,7 +445,7 @@ export class BuiltInConfiguration {
                     },
                     {
                         name: Groups.POSITION,
-                        fields: ['geometry']
+                        fields: ['geometry', Relation.Position.USED_SPATIAL_REFERENCE]
                     }
                 ]
             }
@@ -470,7 +470,7 @@ export class BuiltInConfiguration {
                     },
                     {
                         name: Groups.POSITION,
-                        fields: ['geometry']
+                        fields: ['geometry', Relation.Position.USED_SPATIAL_REFERENCE]
                     }
                 ]
             }
@@ -494,7 +494,7 @@ export class BuiltInConfiguration {
                     },
                     {
                         name: Groups.POSITION,
-                        fields: ['geometry']
+                        fields: ['geometry', Relation.Position.USED_SPATIAL_REFERENCE]
                     }
                 ]
             }
@@ -517,7 +517,7 @@ export class BuiltInConfiguration {
                     },
                     {
                         name: Groups.POSITION,
-                        fields: ['geometry']
+                        fields: ['geometry', Relation.Position.USED_SPATIAL_REFERENCE]
                     }
                 ]
             }
@@ -542,7 +542,7 @@ export class BuiltInConfiguration {
                     },
                     {
                         name: Groups.POSITION,
-                        fields: ['geometry']
+                        fields: ['geometry', Relation.Position.USED_SPATIAL_REFERENCE]
                     }
                 ]
             }
@@ -567,7 +567,7 @@ export class BuiltInConfiguration {
                     },
                     {
                         name: Groups.POSITION,
-                        fields: ['geometry']
+                        fields: ['geometry', Relation.Position.USED_SPATIAL_REFERENCE]
                     }
                 ]
             }
@@ -590,7 +590,7 @@ export class BuiltInConfiguration {
                     },
                     {
                         name: Groups.POSITION,
-                        fields: ['geometry']
+                        fields: ['geometry', Relation.Position.USED_SPATIAL_REFERENCE]
                     }
                 ]
             }
@@ -613,7 +613,7 @@ export class BuiltInConfiguration {
                     },
                     {
                         name: Groups.POSITION,
-                        fields: ['geometry']
+                        fields: ['geometry', Relation.Position.USED_SPATIAL_REFERENCE]
                     }
                 ]
             }
@@ -638,7 +638,7 @@ export class BuiltInConfiguration {
                     },
                     {
                         name: Groups.POSITION,
-                        fields: ['geometry']
+                        fields: ['geometry', Relation.Position.USED_SPATIAL_REFERENCE]
                     }
                 ]
             }
@@ -659,7 +659,7 @@ export class BuiltInConfiguration {
                     },
                     {
                         name: Groups.POSITION,
-                        fields: ['geometry']
+                        fields: ['geometry', Relation.Position.USED_SPATIAL_REFERENCE]
                     }
                 ]
             }
@@ -684,7 +684,7 @@ export class BuiltInConfiguration {
                     },
                     {
                         name: Groups.POSITION,
-                        fields: ['geometry']
+                        fields: ['geometry', Relation.Position.USED_SPATIAL_REFERENCE]
                     }
                 ]
             }
@@ -714,7 +714,7 @@ export class BuiltInConfiguration {
                     },
                     {
                         name: Groups.POSITION,
-                        fields: ['geometry', 'isPresentIn']
+                        fields: ['geometry', Relation.Position.USED_SPATIAL_REFERENCE, 'isPresentIn']
                     },
                     {
                         name: Groups.TIME,
@@ -743,7 +743,7 @@ export class BuiltInConfiguration {
                     },
                     {
                         name: Groups.POSITION,
-                        fields: ['geometry', 'isPresentIn']
+                        fields: ['geometry', Relation.Position.USED_SPATIAL_REFERENCE, 'isPresentIn']
                     }
                 ]
             }
@@ -769,7 +769,7 @@ export class BuiltInConfiguration {
                     },
                     {
                         name: Groups.POSITION,
-                        fields: ['geometry', 'isPresentIn']
+                        fields: ['geometry', Relation.Position.USED_SPATIAL_REFERENCE, 'isPresentIn']
                     }
                 ]
             }
@@ -803,7 +803,7 @@ export class BuiltInConfiguration {
                     },
                     {
                         name: Groups.POSITION,
-                        fields: ['geometry']
+                        fields: ['geometry', Relation.Position.USED_SPATIAL_REFERENCE]
                     }
                 ]
             }
@@ -837,7 +837,7 @@ export class BuiltInConfiguration {
                     },
                     {
                         name: Groups.POSITION,
-                        fields: ['geometry']
+                        fields: ['geometry', Relation.Position.USED_SPATIAL_REFERENCE]
                     }
                 ]
             }
@@ -866,7 +866,27 @@ export class BuiltInConfiguration {
                     },
                     {
                         name: Groups.POSITION,
-                        fields: ['geometry']
+                        fields: ['geometry', Relation.Position.USED_SPATIAL_REFERENCE]
+                    }
+                ]
+            }
+        },
+        SpatialReferenceElement: {
+            fields: {
+                geometry: {
+                    required: true,
+                    geometryTypes: ['Point']
+                }
+            },
+            minimalForm: {
+                groups: [
+                    {
+                        name: Groups.STEM,
+                        fields: ['identifier', 'category', 'shortDescription']
+                    },
+                    {
+                        name: Groups.POSITION,
+                        fields: ['geometry', Relation.Position.USED_AS_SPATIAL_REFERENCE_BY]
                     }
                 ]
             }
@@ -1006,6 +1026,10 @@ export class BuiltInConfiguration {
                     {
                         name: Groups.PROPERTIES,
                         fields: ['height', 'width', 'originalFilename']
+                    },
+                    {
+                        name: Groups.POSITION,
+                        fields: [Relation.Position.USED_SPATIAL_REFERENCE]
                     }
                 ]
             }
@@ -1104,6 +1128,28 @@ export class BuiltInConfiguration {
             range: ['Image'],
             editable: false,
             visible: false,
+            inputType: 'relation'
+        },
+        {
+            name: Relation.Position.USED_AS_SPATIAL_REFERENCE_BY,
+            inverse: Relation.Position.USED_SPATIAL_REFERENCE,
+            domain: ['SpatialReferenceElement'],
+            range: ['Operation', 'Profile', 'Planum', 'Place', 'Level', 'Room', 'RoomWall', 'RoomFloor', 'RoomCeiling',
+                'BuildingPart', 'Opening', 'Roof', 'Stairs', 'Area', 'Damage', 'DesignElement', 'Feature',
+                'FeatureGroup', 'FeatureSegment', 'Find', 'FindCollection', 'Sample', 'Image'],
+            editable: true,
+            visible: true,
+            inputType: 'relation'
+        },
+        {
+            name: Relation.Position.USED_SPATIAL_REFERENCE,
+            inverse: Relation.Position.USED_AS_SPATIAL_REFERENCE_BY,
+            domain: ['Operation', 'Profile', 'Planum', 'Place', 'Level', 'Room', 'RoomWall', 'RoomFloor', 'RoomCeiling',
+                'BuildingPart', 'Opening', 'Roof', 'Stairs', 'Area', 'Damage', 'DesignElement', 'Feature',
+                'FeatureGroup', 'FeatureSegment', 'Find', 'FindCollection', 'Sample', 'Image'],
+            range: ['SpatialReferenceElement'],
+            editable: true,
+            visible: true,
             inputType: 'relation'
         },
         {
@@ -1311,7 +1357,7 @@ export class BuiltInConfiguration {
         },
         {
             name: 'isRecordedIn',
-            domain: ['Find', 'FindCollection', 'Inscription', 'Sample'],
+            domain: ['Find', 'FindCollection', 'Inscription', 'Sample', 'SpatialReferenceElement'],
             range: ['Trench', 'Building', 'Survey', 'ExcavationArea'],
             editable: false,
             visible: false,
@@ -1437,6 +1483,15 @@ export class BuiltInConfiguration {
             domain: ['DesignElement'],
             range: ['BuildingPart', 'Room', 'Level', 'RoomFloor', 'RoomWall',
                 'RoomCeiling', 'Roof', 'Stairs', 'Opening'],
+            editable: false,
+            visible: false,
+            inputType: 'relation'
+        },
+        {
+            name: 'liesWithin',
+            domain: ['SpatialReferenceElement'],
+            range: ['FeatureGroup', 'Feature', 'Area', 'BuildingPart', 'Level', 'Room', 'RoomCeiling',
+                'RoomWall', 'RoomFloor', 'Roof', 'Opening', 'Stairs', 'DesignElement', 'Place'],
             editable: false,
             visible: false,
             inputType: 'relation'

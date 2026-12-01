@@ -15,6 +15,7 @@ import { LayerMapComponent } from './layer-map.component';
 import { LayerImageProvider } from './layers/layer-image-provider';
 import { LayerManager } from './layers/layer-manager';
 import { MenuContext } from '../../../../services/menu-context';
+import { ViewFacade } from '../../view/view-facade';
 import { ZValuesAlertModalComponent } from './z-values-alert-modal.component';
 
 
@@ -62,7 +63,8 @@ export class EditableMapComponent extends LayerMapComponent {
     private editorInitialized: boolean = false;
 
 
-    constructor(projectConfiguration: ProjectConfiguration,
+    constructor(viewFacade: ViewFacade,
+                projectConfiguration: ProjectConfiguration,
                 labels: Labels,
                 layerManager: LayerManager,
                 layerImageProvider: LayerImageProvider,
@@ -74,8 +76,8 @@ export class EditableMapComponent extends LayerMapComponent {
                 protected changeDetectorRef: ChangeDetectorRef,
                 private modalService: NgbModal) {
 
-        super(projectConfiguration, labels, layerManager, layerImageProvider, messages, settingsProvider, zone,
-            changeDetectorRef, datastore, menuService);
+        super(viewFacade, projectConfiguration, labels, layerManager, layerImageProvider, messages, settingsProvider,
+            zone, changeDetectorRef, datastore, menuService);
     }
 
 
@@ -839,6 +841,15 @@ export class EditableMapComponent extends LayerMapComponent {
             this.polylinesArray.forEach(polyline => polyline.redraw());
             this.markersArray.forEach(marker => marker.redraw());
         }, 10);
+    }
+
+
+    protected isGeometryDisplayed(document: FieldDocument): boolean {
+
+        return document.resource.geometry
+            && (!this.categoriesToDisplay
+                || this.categoriesToDisplay.includes(document.resource.category)
+                || this.documentInEditing?.resource.id === document.resource.id);
     }
 
 

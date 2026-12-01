@@ -1728,8 +1728,7 @@
       "groups": [
         {
           "name": "stem",
-          "fields": ["identifier", "category", "shortDescription", "spatialReferenceElementType", "hasUncertainGeometry",
-            "processor", "date"]
+          "fields": ["identifier", "category", "shortDescription", "spatialReferenceElementType", "processor", "date"]
         },
         {
           "name": "properties",
@@ -1737,7 +1736,7 @@
         },
         {
           "name": "position",
-          "fields": ["geometry", "usedAsSpatialReferenceBy"]
+          "fields": ["geometry", "hasUncertainGeometry", "usedAsSpatialReferenceBy"]
         }
       ]
     },
@@ -1782,7 +1781,7 @@
         {
           "name": "stem",
           "fields": ["identifier", "category", "shortDescription", "archaeoDox:spatialReferencePointType",
-            "archaeoDox:spatialReferenceLineType", "hasUncertainGeometry", "archaeoDox:documentationUnit", "processor",
+            "archaeoDox:spatialReferenceLineType", "archaeoDox:documentationUnit", "processor",
             "date"]
         },
         {
@@ -1791,7 +1790,7 @@
         },
         {
           "name": "position",
-          "fields": ["geometry", "archaeoDox:zValue", "usedAsSpatialReferenceBy"]
+          "fields": ["geometry", "hasUncertainGeometry", "archaeoDox:zValue", "usedAsSpatialReferenceBy"]
         }
       ]
     },

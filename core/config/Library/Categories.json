@@ -1601,7 +1601,7 @@
         "constraintIndexed": true,
         "valuelistId": "SpatialReferenceElement-spatialReferenceElementType-default"
       },
-      "isUncertain": {
+      "hasUncertainGeometry": {
         "inputType": "boolean",
         "constraintIndexed": true
       }

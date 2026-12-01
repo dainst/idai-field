@@ -1271,8 +1271,8 @@
         "spatialReferenceElementType": {
           "label": "Art des räumlichen Bezugselements"
         },
-        "isUncertain": {
-          "label": "Unsicher"
+        "hasUncertainGeometry": {
+          "label": "Unsichere Geometrie"
         }
       }
     },

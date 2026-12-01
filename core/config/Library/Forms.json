@@ -1728,7 +1728,7 @@
       "groups": [
         {
           "name": "stem",
-          "fields": ["identifier", "category", "shortDescription", "spatialReferenceElementType", "isUncertain",
+          "fields": ["identifier", "category", "shortDescription", "spatialReferenceElementType", "hasUncertainGeometry",
             "processor", "date"]
         },
         {
@@ -1782,7 +1782,8 @@
         {
           "name": "stem",
           "fields": ["identifier", "category", "shortDescription", "archaeoDox:spatialReferencePointType",
-            "archaeoDox:spatialReferenceLineType", "isUncertain", "archaeoDox:documentationUnit", "processor", "date"]
+            "archaeoDox:spatialReferenceLineType", "hasUncertainGeometry", "archaeoDox:documentationUnit", "processor",
+            "date"]
         },
         {
           "name": "properties",

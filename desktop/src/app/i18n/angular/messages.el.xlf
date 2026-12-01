@@ -10485,6 +10485,254 @@
           <context context-type="linenumber">375</context>
         </context-group>
       </trans-unit>
+      <trans-unit id="condition.filledIn" datatype="html" xml:space="preserve">
+        <source>Feld ausgefüllt</source>
+        <target state="needs-translation" state-qualifier="leveraged-mt">Feld ausgefüllt</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/app.component.ts</context>
+          <context context-type="linenumber">248</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="widgets.categoryPicker.showOrHideCategory" datatype="html" xml:space="preserve">
+        <source>Geometrien dieser Kategorie ein-/ausblenden</source>
+        <target state="needs-translation" state-qualifier="leveraged-mt">Geometrien dieser Kategorie ein-/ausblenden</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/widgets/category-picker.html</context>
+          <context context-type="linenumber">54</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/widgets/category-picker.html</context>
+          <context context-type="linenumber">135</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="widgets.categoryPicker.focusCategory" datatype="html" xml:space="preserve">
+        <source>Geometrien dieser Kategorie fokussieren</source>
+        <target state="needs-translation" state-qualifier="leveraged-mt">Geometrien dieser Kategorie fokussieren</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/widgets/category-picker.html</context>
+          <context context-type="linenumber">68</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/widgets/category-picker.html</context>
+          <context context-type="linenumber">149</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="configuration.field.subfields" datatype="html" xml:space="preserve">
+        <source>Unterfelder</source>
+        <target state="needs-translation" state-qualifier="leveraged-mt">Unterfelder</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/configuration/browse/configuration-field.html</context>
+          <context context-type="linenumber">43</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="configuration.field.subfield.valuelistFromProjectField" datatype="html" xml:space="preserve">
+        <source>Die Werteliste für dieses Unterfeld entspricht den Einträgen im Feld <x id="START_TAG_CODE" ctype="x-code" equiv-text="&lt;code&gt;"/><x id="INTERPOLATION" equiv-text="tFromProjectField}}"/><x id="CLOSE_TAG_CODE" ctype="x-code" equiv-text="der Projek"/> der Projekteinstellungen. </source>
+        <target state="needs-translation" state-qualifier="leveraged-mt">Die Werteliste für dieses Unterfeld entspricht den Einträgen im Feld <x id="START_TAG_CODE" ctype="x-code" equiv-text="&lt;code&gt;"/><x id="INTERPOLATION" equiv-text="tFromProjectField}}"/><x id="CLOSE_TAG_CODE" ctype="x-code" equiv-text="der Projek"/> der Projekteinstellungen. </target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/configuration/browse/configuration-field.html</context>
+          <context context-type="linenumber">62,65</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="configuration.existsCondition" datatype="html" xml:space="preserve">
+        <source>Feld beliebig ausgefüllt</source>
+        <target state="needs-translation" state-qualifier="leveraged-mt">Feld beliebig ausgefüllt</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/configuration/editor/field/widgets/condition-section.html</context>
+          <context context-type="linenumber">27</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="configuration.editableOnMap" datatype="html" xml:space="preserve">
+        <source>Bearbeitung auf der Karte erlauben</source>
+        <target state="needs-translation" state-qualifier="leveraged-mt">Bearbeitung auf der Karte erlauben</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/configuration/editor/field/field-editor-modal.html</context>
+          <context context-type="linenumber">94</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="navbar.taskbar.overwriteFields.header" datatype="html" xml:space="preserve">
+        <source>Feld <x id="START_BOLD_TEXT" ctype="x-b" equiv-text="&lt;b&gt;"/><x id="INTERPOLATION" equiv-text="{{fieldLabel}}"/><x id="CLOSE_BOLD_TEXT" ctype="x-b" equiv-text="&lt;/b&gt;"/> überschreiben? </source>
+        <target state="needs-translation" state-qualifier="leveraged-mt">Feld <x id="START_BOLD_TEXT" ctype="x-b" equiv-text="&lt;b&gt;"/><x id="INTERPOLATION" equiv-text="{{fieldLabel}}"/><x id="CLOSE_BOLD_TEXT" ctype="x-b" equiv-text="&lt;/b&gt;"/> überschreiben? </target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/navbar/warnings/modals/confirm-overwriting-field-modal.html</context>
+          <context context-type="linenumber">2,4</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="navbar.taskbar.overwriteFields.warning" datatype="html" xml:space="preserve">
+        <source>Bitte beachten Sie: Das ausgewählte Feld enthält bereits Daten, die beim Überschreiben des Feldes verloren gehen.</source>
+        <target state="needs-translation" state-qualifier="leveraged-mt">Bitte beachten Sie: Das ausgewählte Feld enthält bereits Daten, die beim Überschreiben des Feldes verloren gehen.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/navbar/warnings/modals/confirm-overwriting-field-modal.html</context>
+          <context context-type="linenumber">9,12</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="navbar.taskbar.overwriteField" datatype="html" xml:space="preserve">
+        <source>Feld überschreiben</source>
+        <target state="needs-translation" state-qualifier="leveraged-mt">Feld überschreiben</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/navbar/warnings/modals/confirm-overwriting-field-modal.html</context>
+          <context context-type="linenumber">17</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="configuration.deleteField.body.notAllowed.conditionalField.subcategory" datatype="html" xml:space="preserve">
+        <source>Das Feld <x id="START_TAG_CODE" ctype="x-code" equiv-text="&lt;code&gt;"/><x id="INTERPOLATION" equiv-text="&lt;/cod"/><x id="CLOSE_TAG_CODE" ctype="x-code" equiv-text="der Unterkat"/> kann nicht gelöscht werden, solange es als Bedingungsfeld für das Feld <x id="START_TAG_CODE" ctype="x-code" equiv-text="&lt;code&gt;"/><x id="INTERPOLATION_1" equiv-text="ame}}"/><x id="CLOSE_TAG_CODE" ctype="x-code" equiv-text="der Unterkat"/> der Unterkategorie "<x id="INTERPOLATION_2" equiv-text="{{getCategoryLabel(conditionalFieldSubcategory)}}"/>" konfiguriert ist. </source>
+        <target state="needs-translation" state-qualifier="leveraged-mt">Das Feld <x id="START_TAG_CODE" ctype="x-code" equiv-text="&lt;code&gt;"/><x id="INTERPOLATION" equiv-text="&lt;/cod"/><x id="CLOSE_TAG_CODE" ctype="x-code" equiv-text="der Unterkat"/> kann nicht gelöscht werden, solange es als Bedingungsfeld für das Feld <x id="START_TAG_CODE" ctype="x-code" equiv-text="&lt;code&gt;"/><x id="INTERPOLATION_1" equiv-text="ame}}"/><x id="CLOSE_TAG_CODE" ctype="x-code" equiv-text="der Unterkat"/> der Unterkategorie "<x id="INTERPOLATION_2" equiv-text="{{getCategoryLabel(conditionalFieldSubcategory)}}"/>" konfiguriert ist. </target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/configuration/delete/delete-field-modal.html</context>
+          <context context-type="linenumber">19,23</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="resources.gridList.useTypeManagement" datatype="html" xml:space="preserve">
+        <source>Fügen Sie die Kategorien "Typ" und "Typenkatalog" zur Projektkonfiguration hinzu, um die Typenverwaltung zu verwenden.</source>
+        <target state="needs-translation" state-qualifier="leveraged-mt">Fügen Sie die Kategorien "Typ" und "Typenkatalog" zur Projektkonfiguration hinzu, um die Typenverwaltung zu verwenden.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/resources/grid-list/grid-list.html</context>
+          <context context-type="linenumber">21,24</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="resources.gridList.useInventoryManagement" datatype="html" xml:space="preserve">
+        <source>Fügen Sie die Kategorie "Aufbewahrungsort" zur Projektkonfiguration hinzu, um die Inventarisierung zu verwenden.</source>
+        <target state="needs-translation" state-qualifier="leveraged-mt">Fügen Sie die Kategorie "Aufbewahrungsort" zur Projektkonfiguration hinzu, um die Inventarisierung zu verwenden.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/resources/grid-list/grid-list.html</context>
+          <context context-type="linenumber">25,28</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="resources.map.geometries" datatype="html" xml:space="preserve">
+        <source>Geometrien ein-/ausblenden</source>
+        <target state="needs-translation" state-qualifier="leveraged-mt">Geometrien ein-/ausblenden</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/resources/map/map/geometries-menu.html</context>
+          <context context-type="linenumber">3</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="resources.map.layers" datatype="html" xml:space="preserve">
+        <source>Kartenhintergründe verwalten</source>
+        <target state="needs-translation" state-qualifier="leveraged-mt">Kartenhintergründe verwalten</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/resources/map/map/layers/layer-menu.html</context>
+          <context context-type="linenumber">6</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="resources.map.zValuesAlertModal.header" datatype="html" xml:space="preserve">
+        <source>Geometrie ohne Höhenwerte speichern?</source>
+        <target state="needs-translation" state-qualifier="leveraged-mt">Geometrie ohne Höhenwerte speichern?</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/resources/map/map/z-values-alert-modal.html</context>
+          <context context-type="linenumber">2</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="resources.map.zValuesAlertModal.alert.1" datatype="html" xml:space="preserve">
+        <source>Bitte beachten Sie, dass sämtliche Höheninformationen (Z-Werte) der Geometrie durch das manuelle Editieren auf der Karte <x id="START_BOLD_TEXT" ctype="x-b" equiv-text="&lt;b&gt;"/>vollständig entfernt<x id="CLOSE_BOLD_TEXT" ctype="x-b" equiv-text="&lt;/b&gt;"/> werden. </source>
+        <target state="needs-translation" state-qualifier="leveraged-mt">Bitte beachten Sie, dass sämtliche Höheninformationen (Z-Werte) der Geometrie durch das manuelle Editieren auf der Karte <x id="START_BOLD_TEXT" ctype="x-b" equiv-text="&lt;b&gt;"/>vollständig entfernt<x id="CLOSE_BOLD_TEXT" ctype="x-b" equiv-text="&lt;/b&gt;"/> werden. </target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/resources/map/map/z-values-alert-modal.html</context>
+          <context context-type="linenumber">7,10</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="resources.map.zValuesAlertModal.alert.2" datatype="html" xml:space="preserve">
+        <source>Bearbeiten Sie die Geometrie im Ressourceneditor oder über die Importfunktion, um die Z-Werte beizubehalten.</source>
+        <target state="needs-translation" state-qualifier="leveraged-mt">Bearbeiten Sie die Geometrie im Ressourceneditor oder über die Importfunktion, um die Z-Werte beizubehalten.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/resources/map/map/z-values-alert-modal.html</context>
+          <context context-type="linenumber">11,13</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="resources.map.zValuesAlertModal.question" datatype="html" xml:space="preserve">
+        <source>Möchten Sie die Geometrie trotzdem speichern?</source>
+        <target state="needs-translation" state-qualifier="leveraged-mt">Möchten Sie die Geometrie trotzdem speichern?</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/resources/map/map/z-values-alert-modal.html</context>
+          <context context-type="linenumber">15</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="resources.map.zValuesAlertModal.saveGeometry" datatype="html" xml:space="preserve">
+        <source>Geometrie speichern</source>
+        <target state="needs-translation" state-qualifier="leveraged-mt">Geometrie speichern</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/resources/map/map/z-values-alert-modal.html</context>
+          <context context-type="linenumber">23</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="widgets.categoryPicker.showOrHideAllCategories" datatype="html" xml:space="preserve">
+        <source>Geometrien aller Kategorien ein-/ausblenden</source>
+        <target state="needs-translation" state-qualifier="leveraged-mt">Geometrien aller Kategorien ein-/ausblenden</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/widgets/category-picker.html</context>
+          <context context-type="linenumber">13</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="widgets.categoryPicker.focusAllCategories" datatype="html" xml:space="preserve">
+        <source>Geometrien aller Kategorien fokussieren</source>
+        <target state="needs-translation" state-qualifier="leveraged-mt">Geometrien aller Kategorien fokussieren</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/widgets/category-picker.html</context>
+          <context context-type="linenumber">27</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="docedit.conditionalFieldInfo.tooltip.exists" datatype="html" xml:space="preserve">
+        <source>Dieses Feld wird angezeigt, weil das Feld "<x id="PH" equiv-text="fieldLabel"/>" ausgefüllt ist.</source>
+        <target state="needs-translation" state-qualifier="leveraged-mt">Dieses Feld wird angezeigt, weil das Feld "<x id="PH" equiv-text="fieldLabel"/>" ausgefüllt ist.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/docedit/core/edit-form-group.component.ts</context>
+          <context context-type="linenumber">173</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="docedit.conditionalFieldInfo.tooltip.geometryType.multiple" datatype="html" xml:space="preserve">
+        <source>Dieses Feld wird angezeigt, weil die Ressource eine Geometrie eines der folgenden Typen besitzt: <x id="PH" equiv-text="conditionLabel"/></source>
+        <target state="needs-translation" state-qualifier="leveraged-mt">Dieses Feld wird angezeigt, weil die Ressource eine Geometrie eines der folgenden Typen besitzt: <x id="PH" equiv-text="conditionLabel"/></target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/docedit/core/edit-form-group.component.ts</context>
+          <context context-type="linenumber">176</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="docedit.conditionalFieldInfo.tooltip.geometryType.single" datatype="html" xml:space="preserve">
+        <source>Dieses Feld wird angezeigt, weil die Ressource eine Geometrie des Typs "<x id="PH" equiv-text="conditionLabel"/>" besitzt.</source>
+        <target state="needs-translation" state-qualifier="leveraged-mt">Dieses Feld wird angezeigt, weil die Ressource eine Geometrie des Typs "<x id="PH" equiv-text="conditionLabel"/>" besitzt.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/docedit/core/edit-form-group.component.ts</context>
+          <context context-type="linenumber">178</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="messages.configuration.error.fieldConditionViolation.valuelists.childCategory" datatype="html" xml:space="preserve">
+        <source>Die Werteliste dieses Feldes kann nicht entfernt oder ausgetauscht werden, da es als Bedingungsfeld für das Feld "[0]" der Unterkategorie "[1]" konfiguriert wurde.</source>
+        <target state="needs-translation" state-qualifier="leveraged-mt">Die Werteliste dieses Feldes kann nicht entfernt oder ausgetauscht werden, da es als Bedingungsfeld für das Feld "[0]" der Unterkategorie "[1]" konfiguriert wurde.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/messages/m.ts</context>
+          <context context-type="linenumber">1275</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="messages.configuration.error.fieldConditionViolation.geometryTypes" datatype="html" xml:space="preserve">
+        <source>Die erlaubten Geometrietypen dieses Feldes können nicht verändert werden, da es als Bedingungsfeld für das Feld "[0]" konfiguriert wurde.</source>
+        <target state="needs-translation" state-qualifier="leveraged-mt">Die erlaubten Geometrietypen dieses Feldes können nicht verändert werden, da es als Bedingungsfeld für das Feld "[0]" konfiguriert wurde.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/messages/m.ts</context>
+          <context context-type="linenumber">1279</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="messages.configuration.error.fieldConditionViolation.geometryTypes.childCategory" datatype="html" xml:space="preserve">
+        <source>Die erlaubten Geometrietypen dieses Feldes können nicht verändert werden, da es als Bedingungsfeld für das Feld "[0]" der Unterkategorie "[1]" konfiguriert wurde.</source>
+        <target state="needs-translation" state-qualifier="leveraged-mt">Die erlaubten Geometrietypen dieses Feldes können nicht verändert werden, da es als Bedingungsfeld für das Feld "[0]" der Unterkategorie "[1]" konfiguriert wurde.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/messages/m.ts</context>
+          <context context-type="linenumber">1283</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="messages.configuration.error.fieldConditionViolation.inputType.childCategory" datatype="html" xml:space="preserve">
+        <source>Der Eingabetyp dieses Feldes kann nicht geändert werden, da es als Bedingungsfeld für das Feld "[0]" der Unterkategorie "[1]" konfiguriert wurde.</source>
+        <target state="needs-translation" state-qualifier="leveraged-mt">Der Eingabetyp dieses Feldes kann nicht geändert werden, da es als Bedingungsfeld für das Feld "[0]" der Unterkategorie "[1]" konfiguriert wurde.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/messages/m.ts</context>
+          <context context-type="linenumber">1291</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="image.adjustBackgroundColor" datatype="html" xml:space="preserve">
+        <source>Hintergrundfarbe anpassen</source>
+        <target state="needs-translation" state-qualifier="leveraged-mt">Hintergrundfarbe anpassen</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/image/viewer/brightness-slider.html</context>
+          <context context-type="linenumber">4</context>
+        </context-group>
+      </trans-unit>
     </body>
   </file>
 </xliff>

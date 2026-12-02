@@ -78,9 +78,10 @@ defmodule FieldPublicationWeb.Presentation.Document.Image do
           </li>
         </ul>
       </div>
-      <div class="basis-full mt-2 lg:mt-0 lg:ml-2 lg:basis-2/3">
+      <div class="sticky top-0 basis-full lg:mt-0 lg:ml-2 lg:basis-2/3">
         <.iiif_viewer
-          class="h-(--ol-full-height) p-2 bg-panel"
+          class="p-2"
+          style="width:100%; height: var(--ol-full-height);"
           id="iiif_viewer"
           project={@publication.project_identifier}
           uuid={@doc.id}

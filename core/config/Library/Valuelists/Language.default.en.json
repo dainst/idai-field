@@ -6026,5 +6026,21 @@
         "label": "AC"
       }
     }
+  },
+  "SpatialReferenceElement-spatialReferenceElementType-default": {
+    "values": {
+      "Nivellement": {
+        "label": "Levelling"
+      },
+      "Hauptmesspunkt": {
+        "label": "Survey marker"
+      },
+      "Zeichnungsreferenzpunkt": {
+        "label": "Drawing reference point"
+      },
+      "Fotogrammetriepunkt": {
+        "label": "Ground control point"
+      }
+    }
   }
 }

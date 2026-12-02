@@ -147,6 +147,7 @@ defmodule FieldPublicationWeb.Presentation.Document.GenericDatasheet do
             style="width:100%; height: calc(100vh * 0.95);"
             doc={@doc}
             publication={@publication}
+            explicit_uuids={Enum.map(@siblings, fn %Document{id: id} -> id end)}
             offset_base_element="map-offset-element"
           />
         </div>

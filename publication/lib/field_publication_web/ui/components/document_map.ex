@@ -95,18 +95,14 @@ defmodule FieldPublicationWeb.UI.Components.DocumentMap do
           assigns,
         socket
       ) do
-    explicit_uuids = Map.get(assigns, :explicit_uuids, nil)
+    explicit_uuids = Map.get(assigns, :explicit_uuids, [])
 
     linked_uuids =
-      if explicit_uuids do
-        explicit_uuids
-      else
-        Enum.map(relations, fn %RelationGroup{docs: docs} ->
-          Enum.map(docs, fn %Document{id: id} -> id end)
-        end)
-        |> List.flatten()
-        |> Enum.uniq()
-      end
+      (Enum.map(relations, fn %RelationGroup{docs: docs} ->
+         Enum.map(docs, fn %Document{id: id} -> id end)
+       end)
+       |> List.flatten()
+       |> Enum.uniq()) ++ explicit_uuids
 
     socket = assign(socket, set_defaults(assigns))
 

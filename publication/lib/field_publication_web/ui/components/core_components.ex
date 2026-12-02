@@ -967,4 +967,30 @@ defmodule FieldPublicationWeb.UI.CoreComponents do
     </div>
     """
   end
+
+  attr :section_id, :string, required: true
+  slot :heading_block, required: true
+  slot :content_block, required: true
+
+  def toggle_section(assigns) do
+    ~H"""
+    <section id={@section_id}>
+      <.group_heading>
+        <span
+          class="text-primary hover:text-primary-hover cursor-pointer"
+          phx-click={JS.toggle_class("hidden", to: ".#{@section_id}")}
+        >
+          <.icon class={@section_id} name="hero-chevron-down" /><.icon
+            class={"#{@section_id} hidden"}
+            name="hero-chevron-right"
+          />
+        </span>
+        {render_slot(@heading_block)}
+      </.group_heading>
+      <div class={@section_id}>
+        {render_slot(@content_block)}
+      </div>
+    </section>
+    """
+  end
 end

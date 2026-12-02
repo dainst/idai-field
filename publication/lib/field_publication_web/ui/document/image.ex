@@ -11,7 +11,6 @@ defmodule FieldPublicationWeb.Presentation.Document.Image do
 
   alias FieldPublication.Publication.{
     Document,
-    Field,
     FieldGroup,
     RelationGroup
   }
@@ -26,7 +25,7 @@ defmodule FieldPublicationWeb.Presentation.Document.Image do
           <.render_field_group group={group} publication={@publication} />
         <% end %>
         <%= for %RelationGroup{} = relation_group <- @doc.relations do %>
-          <.relation_heading relation={relation_group} />
+          <.group_heading><.relation_heading relation={relation_group} /></.group_heading>
           <.grouped_document_links docs={relation_group.docs} image_count={0} />
         <% end %>
         <.group_heading>

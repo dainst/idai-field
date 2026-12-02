@@ -1,6 +1,14 @@
 defmodule FieldPublicationWeb.UI.DocumentLive do
   use FieldPublicationWeb, :live_view
 
+  alias FieldPublication.Publication.{
+    Document,
+    DocumentPreview,
+    Field,
+    FieldGroup,
+    RelationGroup
+  }
+
   alias FieldPublication.{
     Project,
     Publication
@@ -81,10 +89,13 @@ defmodule FieldPublicationWeb.UI.DocumentLive do
           project_map_layers = Publication.get_project_map_layers(publication)
           image_categories = Configuration.get_image_categories(publication)
 
+          siblings = get_siblings(publication, document)
+
           socket
           |> assign(:publication, publication)
           |> assign(:uuid, uuid)
           |> assign(:doc, document)
+          |> assign(:siblings, siblings)
           |> assign(:image_categories, image_categories)
           |> assign(:project_map_layers, project_map_layers)
           |> assign(
@@ -165,5 +176,34 @@ defmodule FieldPublicationWeb.UI.DocumentLive do
 
   defp get_page_title(%Document{identifier: identifier, category: %{labels: labels}}) do
     "#{identifier} (#{pick_default_translation(labels)})"
+  end
+
+  defp get_siblings(publication, %{id: uuid}) do
+    hierarchy = Publication.get_document_hierarchy(publication)
+
+    %{"parent" => parent_uuid} = Map.get(hierarchy, uuid)
+
+    sibling_uuids =
+      Map.get(hierarchy, parent_uuid)
+      |> case do
+        nil ->
+          []
+
+        %{"children" => sibling_uuids} ->
+          sibling_uuids
+          |> Enum.reject(fn val -> val == uuid end)
+          |> Enum.sort()
+      end
+
+    DocumentPreview.list(publication, sibling_uuids)
+  end
+
+  defp accumulate_ancestors(nil, _) do
+    []
+  end
+
+  defp accumulate_ancestors(uuid, hierarchy) do
+    %{"parent" => parent_uuid} = Map.get(hierarchy, uuid)
+    accumulate_ancestors(parent_uuid, hierarchy) ++ [uuid]
   end
 end

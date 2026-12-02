@@ -25,7 +25,7 @@ defmodule FieldPublicationWeb.UI.Components.DocumentMap do
   def render(assigns) do
     ~H"""
     <div
-      class="relative bg-panel"
+      class="relative"
       id={@id}
       centerLon={@centerLon}
       centerLat={@centerLat}

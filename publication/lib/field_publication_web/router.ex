@@ -145,21 +145,9 @@ defmodule FieldPublicationWeb.Router do
       live("/:project_identifier/:draft_date/:uuid", DocumentLive)
 
       live(
-        "/:project_identifier/:draft_date/:uuid/map",
+        "/:project_identifier/:draft_date/:uuid/maximized",
         DocumentLive,
-        :map_datasheet
-      )
-
-      live(
-        "/:project_identifier/:draft_date/:uuid/map/hierarchy",
-        DocumentLive,
-        :map_hierarchy
-      )
-
-      live(
-        "/:project_identifier/:draft_date/:uuid/map/context",
-        DocumentLive,
-        :map_context
+        :maximized
       )
     end
   end

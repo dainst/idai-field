@@ -66,10 +66,6 @@ defmodule FieldPublicationWeb.UI.DocumentLiveTest do
     assert html =~ "TTP-A-112043"
     assert html =~ "Core"
     assert html =~ "Inventory"
-    # map focus only
-    refute html =~ "Hierarchy"
-    # map focus only, see below
-    refute html =~ "Testopolis Settlement"
   end
 
   test "generic document map focus gets rendered", %{
@@ -79,11 +75,10 @@ defmodule FieldPublicationWeb.UI.DocumentLiveTest do
     assert {:ok, _live_view_pid, html} =
              live(
                conn,
-               ~p"/projects/#{publication.project_identifier}/#{publication.draft_date}/1b5885eb-2082-477c-936a-e1ecb6d051f3/map/hierarchy"
+               ~p"/projects/#{publication.project_identifier}/#{publication.draft_date}/1b5885eb-2082-477c-936a-e1ecb6d051f3/maximized"
              )
 
     assert html =~ "TTP-A-112043"
-    assert html =~ "Testopolis Settlement"
   end
 
   test "changing the UI language changes labels on document page", %{

@@ -19,10 +19,8 @@ defmodule FieldPublicationWeb.UI.Components.Data.Field do
 
   def relation_heading(assigns) do
     ~H"""
-    <.group_heading>
-      {pick_default_translation(@relation.labels)}
-      <span class="text-black/40 font-bold">{Enum.count(@relation.docs)}</span>
-    </.group_heading>
+    {pick_default_translation(@relation.labels)}
+    <span class="text-black/40 font-bold">{Enum.count(@relation.docs)}</span>
     """
   end
 
@@ -54,22 +52,13 @@ defmodule FieldPublicationWeb.UI.Components.Data.Field do
   def render_field(assigns) do
     ~H"""
     <tr class="odd:bg-panel">
-      <td>
+      <td class="font-thin">
         <.render_field_label field={@field} />
       </td>
-      <td class="font-bold">
+      <td>
         <.render_field_data field={@field} publication={@publication} />
       </td>
     </tr>
-    """
-  end
-
-  def render_field(assigns) do
-    ~H"""
-    <.labeled_value class="h-full border p-0.5 border-black/20">
-      <:label><.render_field_label field={@field} /></:label>
-      <.render_field_data field={@field} publication={@publication} />
-    </.labeled_value>
     """
   end
 

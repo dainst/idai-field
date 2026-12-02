@@ -39,6 +39,8 @@
         module={FieldPublicationWeb.Presentation.Document.GenericDatasheet}
         doc={@doc}
         publication={@publication}
+        siblings={@siblings}
+        live_action={@live_action}
       />
     <% category == "TypeCatalog" -> %>
       <.live_component
@@ -47,20 +49,14 @@
         doc={@doc}
         publication={@publication}
       />
-    <% @live_action in [:map_datasheet, :map_hierarchy, :map_context] -> %>
-      <.live_component
-        id={"datasheet-#{@doc.id}"}
-        module={FieldPublicationWeb.Presentation.Document.GenericMap}
-        doc={@doc}
-        publication={@publication}
-        live_action={@live_action}
-      />
     <% true -> %>
       <.live_component
         id={"datasheet-#{@doc.id}"}
         module={FieldPublicationWeb.Presentation.Document.GenericDatasheet}
         doc={@doc}
         publication={@publication}
+        siblings={@siblings}
+        live_action={@live_action}
       />
   <% end %>
 </div>

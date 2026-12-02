@@ -70,7 +70,7 @@
       "label": "Dönem"
     },
     "dating": {
-      "label": "Tarihleme"
+      "label": "Tarihlendirme"
     },
     "diary": {
       "label": "Günlük",
@@ -218,7 +218,7 @@
       "fields": {
         "researchQuestion": {
           "label": "Araştırma sorunsalı",
-          "description": "Alanı açığa çıkarmak için sorunsal veya arka plan, örn. B. 'Manyetogramda keşfedilen bir yapının özellikleri ve tarihlenmesi...'"
+          "description": "Alanı açığa çıkarmak için sorunsal veya arka plan, örn. B. 'Manyetogramda keşfedilen bir yapının özellikleri ve tarihlendirmesi...'"
         },
         "trenchComment": {
           "label": "Açma açıklama",
@@ -410,11 +410,11 @@
           "label": "Palaeopatolojik rapor"
         },
         "publicationDatingFinds": {
-          "label": "Tarihleme (buluntu)",
+          "label": "Tarihlendirme (buluntu)",
           "description": "Örn: bkz. bozulmuş mezar kalıntıları: mezar eşyaları (MS 2./3. yüzyıl)"
         },
         "publicationDatingStratigraphy": {
-          "label": "Tarihleme (stratigrafik)",
+          "label": "Tarihlendirme (stratigrafik)",
           "description": "Örn: bkz. Mezar Yapısı 1: C-14 (MÖ 20-MS 65) tarihli Mezar 28 ile kesişir"
         },
         "sexDetermination": {
@@ -612,15 +612,15 @@
           "description": "Harpuştanın durumunun kısa tanımı"
         },
         "publicationDatingFinds": {
-          "label": "Tarihleme (buluntular)",
+          "label": "Tarihlendirme (buluntular)",
           "description": "Örn: bkz. ortaya çıkarılmış mezar kalıntıları: mezar hediyeleri (MS 2./3. yüzyıl)"
         },
         "publicationDatingScientific": {
-          "label": "Tarihleme (bilimsel)",
-          "description": "Yayının açıklaması, mevcut tarihlere atıf"
+          "label": "Tarihlendirme (bilimsel)",
+          "description": "Yayının açıklaması, mevcut tarihlendirmelere atıf"
         },
         "publicationDatingStratigraphy": {
-          "label": "Tarihleme (stratigrafik)",
+          "label": "Tarihlendirme (stratigrafik)",
           "description": "Örn.: bkz. Mezar Yapısı 1: C-14 (MÖ 20-MS 65) tarihli Mezar 28 ile kesişir"
         },
         "publicationRemark": {
@@ -1080,15 +1080,15 @@
           "description": "Bulunduğu yer olarak birden fazla girdi kullanmak için, ör. (PE07 So 04,002)"
         },
         "publicationDatingFinds": {
-          "label": "Tarihleme (buluntu)",
+          "label": "Tarihlendirme (buluntu)",
           "description": "Örn: bkz. bozulmuş mezar kalıntıları: mezar hediyeleri (MS 2./3. yüzyıl)"
         },
         "publicationDatingScientific": {
-          "label": "Tarihleme (bilimsel)",
-          "description": "Yayının açıklaması, mevcut tarihlere atıf"
+          "label": "Tarihlendirme (bilimsel)",
+          "description": "Yayının açıklaması, mevcut tarihlendirmelere atıf"
         },
         "publicationDatingStratigraphy": {
-          "label": "Tarihleme (stratigrafik)",
+          "label": "Tarihlendirme (stratigrafik)",
           "description": "Örn: bkz. Mezar Yapısı 1: C-14 (MÖ 20-MS 65) tarihli Mezar 28 ile kesişir"
         },
         "publicationRemark": {

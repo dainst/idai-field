@@ -85,7 +85,7 @@
       </trans-unit>
       <trans-unit id="ngb.pagination.first" datatype="html">
         <source>««</source>
-        <target state="needs-translation">««</target>
+        <target state="translated">««</target>
         <context-group purpose="location">
           <context context-type="sourcefile">node_modules/@ng-bootstrap/src/pagination/pagination.ts</context>
           <context context-type="linenumber">158</context>
@@ -101,7 +101,7 @@
       </trans-unit>
       <trans-unit id="ngb.pagination.previous" datatype="html">
         <source>«</source>
-        <target state="needs-translation">«</target>
+        <target state="translated">«</target>
         <context-group purpose="location">
           <context context-type="sourcefile">node_modules/@ng-bootstrap/src/pagination/pagination.ts</context>
           <context context-type="linenumber">166</context>
@@ -117,7 +117,7 @@
       </trans-unit>
       <trans-unit id="ngb.pagination.next" datatype="html">
         <source>»</source>
-        <target state="needs-translation">»</target>
+        <target state="translated">»</target>
         <context-group purpose="location">
           <context context-type="sourcefile">node_modules/@ng-bootstrap/src/pagination/pagination.ts</context>
           <context context-type="linenumber">172</context>
@@ -133,7 +133,7 @@
       </trans-unit>
       <trans-unit id="ngb.pagination.last" datatype="html">
         <source>»»</source>
-        <target state="needs-translation">»»</target>
+        <target state="translated">»»</target>
         <context-group purpose="location">
           <context context-type="sourcefile">node_modules/@ng-bootstrap/src/pagination/pagination.ts</context>
           <context context-type="linenumber">179</context>
@@ -165,7 +165,7 @@
       </trans-unit>
       <trans-unit id="ngb.timepicker.HH" datatype="html">
         <source>HH</source>
-        <target state="needs-translation">HH</target>
+        <target state="translated">HH</target>
         <context-group purpose="location">
           <context context-type="sourcefile">node_modules/@ng-bootstrap/src/timepicker/timepicker.ts</context>
           <context context-type="linenumber">40</context>
@@ -197,7 +197,7 @@
       </trans-unit>
       <trans-unit id="ngb.timepicker.MM" datatype="html">
         <source>MM</source>
-        <target state="needs-translation">MM</target>
+        <target state="translated">MM</target>
         <context-group purpose="location">
           <context context-type="sourcefile">node_modules/@ng-bootstrap/src/timepicker/timepicker.ts</context>
           <context context-type="linenumber">55</context>
@@ -229,7 +229,7 @@
       </trans-unit>
       <trans-unit id="ngb.timepicker.SS" datatype="html">
         <source>SS</source>
-        <target state="needs-translation">SS</target>
+        <target state="translated">SS</target>
         <context-group purpose="location">
           <context context-type="sourcefile">node_modules/@ng-bootstrap/src/timepicker/timepicker.ts</context>
           <context context-type="linenumber">95</context>
@@ -417,7 +417,7 @@
       </trans-unit>
       <trans-unit id="widgets.deletionInProgressModal.info.value.single" datatype="html">
         <source>Wert wird gelöscht...</source>
-        <target state="translated">Suppression de la valeur...</target>
+        <target state="translated">Suppression de la valeur ...</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/widgets/deletion-in-progress-modal.component.ts</context>
           <context context-type="linenumber">19</context>
@@ -425,7 +425,7 @@
       </trans-unit>
       <trans-unit id="widgets.deletionInProgressModal.info.value.multiple" datatype="html">
         <source>Werte werden gelöscht...</source>
-        <target state="translated">Suppression des valeurs...</target>
+        <target state="translated">Suppression des valeurs ...</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/widgets/deletion-in-progress-modal.component.ts</context>
           <context context-type="linenumber">19</context>
@@ -433,7 +433,7 @@
       </trans-unit>
       <trans-unit id="widgets.importExportProcessModal.importInfo" datatype="html">
         <source>Datensätze werden eingelesen...</source>
-        <target state="translated">Importation de jeux de données...</target>
+        <target state="translated">Importation de jeux de données ...</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/import/upload-modal.component.ts</context>
           <context context-type="linenumber">16</context>
@@ -493,7 +493,7 @@
       </trans-unit>
       <trans-unit id="import.chooseFile" datatype="html">
         <source>Datei auswählen...</source>
-        <target state="translated">Choisir un fichier...</target>
+        <target state="translated">Choisir un fichier ...</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/backup/backup-loading.html</context>
           <context context-type="linenumber">64</context>
@@ -1329,7 +1329,7 @@
       </trans-unit>
       <trans-unit id="config.inputType.dropdownRange" datatype="html" xml:space="preserve">
         <source>Dropdown-Liste (Bereich)</source>
-        <target state="needs-translation">Liste déroulante (plage)</target>
+        <target state="needs-translation">Liste déroulante (champ)</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/app.component.ts</context>
           <context context-type="linenumber">1</context>
@@ -1581,7 +1581,7 @@
       </trans-unit>
       <trans-unit id="configuration.qrCodes" datatype="html" xml:space="preserve">
         <source>QR-Codes</source>
-        <target state="needs-translation">QR-Codes</target>
+        <target state="translated">Codes QR</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/configuration/editor/category/category-editor-modal.html</context>
           <context context-type="linenumber">57,62</context>
@@ -1791,7 +1791,7 @@
       </trans-unit>
       <trans-unit id="configuration.customFilter" datatype="html">
         <source>Projektspezifische Wertelisten</source>
-        <target state="needs-translation">Projektspezifische Wertelisten</target>
+        <target state="translated">Listes de valeurs spécifiques au projet</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/configuration/add/valuelist/valuelist-search-bar.component.ts</context>
           <context context-type="linenumber">55</context>
@@ -1799,7 +1799,7 @@
       </trans-unit>
       <trans-unit id="configuration.inUseFilter" datatype="html">
         <source>Verwendete Wertelisten</source>
-        <target state="needs-translation">Verwendete Wertelisten</target>
+        <target state="translated">Listes de valeurs utilisées</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/configuration/add/valuelist/valuelist-search-bar.component.ts</context>
           <context context-type="linenumber">55</context>
@@ -1807,7 +1807,7 @@
       </trans-unit>
       <trans-unit id="configuration.saving" datatype="html">
         <source>Konfiguration wird gespeichert...</source>
-        <target state="needs-translation">Konfiguration wird gespeichert...</target>
+        <target state="translated">La configuration est en cours d'enregistrement...</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/configuration/save/save-process-modal.component.ts</context>
           <context context-type="linenumber">15</context>
@@ -1815,7 +1815,7 @@
       </trans-unit>
       <trans-unit id="docedit.createEntry" datatype="html">
         <source>Eintrag anlegen</source>
-        <target state="needs-translation">Eintrag anlegen</target>
+        <target state="translated">Créer une entrée</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/docedit/core/forms/composite/composite-entry-modal.component.ts</context>
           <context context-type="linenumber">105</context>
@@ -1823,7 +1823,7 @@
       </trans-unit>
       <trans-unit id="docedit.editEntry" datatype="html">
         <source>Eintrag bearbeiten</source>
-        <target state="needs-translation">Eintrag bearbeiten</target>
+        <target state="translated">Modifier l'entrée</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/docedit/core/forms/composite/composite-entry-modal.component.ts</context>
           <context context-type="linenumber">130</context>
@@ -1831,7 +1831,7 @@
       </trans-unit>
       <trans-unit id="docedit.forms.composite.add" datatype="html">
         <source>Hinzufügen...</source>
-        <target state="needs-translation">Hinzufügen...</target>
+        <target state="translated">Ajouter...</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/docedit/core/forms/composite/composite.component.ts</context>
           <context context-type="linenumber">54</context>
@@ -1839,7 +1839,7 @@
       </trans-unit>
       <trans-unit id="docedit.forms.composite.outliers.tooltip" datatype="html">
         <source>Ein Unterfeld dieses Eintrags beinhaltet Werte, die nicht in der konfigurierten Werteliste enthalten sind.</source>
-        <target state="needs-translation">Ein Unterfeld dieses Eintrags beinhaltet Werte, die nicht in der konfigurierten Werteliste enthalten sind.</target>
+        <target state="translated">Un sous-champ de cette entrée contient des valeurs qui ne figurent pas dans la liste de valeurs configurée.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/docedit/core/forms/composite/composite.component.ts</context>
           <context context-type="linenumber">84,95</context>
@@ -1847,7 +1847,7 @@
       </trans-unit>
       <trans-unit id="widgets.documentInfo.thumbnail.oneLinkedImage" datatype="html">
         <source>Ein verknüpftes Bild</source>
-        <target state="needs-translation">Ein verknüpftes Bild</target>
+        <target state="translated">Une image associée</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/widgets/document-info/thumbnail.component.ts</context>
           <context context-type="linenumber">1</context>
@@ -1855,7 +1855,7 @@
       </trans-unit>
       <trans-unit id="widgets.documentInfo.thumbnail.linkedImages" datatype="html">
         <source>verknüpfte Bilder</source>
-        <target state="needs-translation">verknüpfte Bilder</target>
+        <target state="translated">images associées</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/widgets/document-info/thumbnail.component.ts</context>
           <context context-type="linenumber">1</context>
@@ -1863,7 +1863,7 @@
       </trans-unit>
       <trans-unit id="resources.searchBar.constraints.tooltips.setupAdditionalSearchCriteria" datatype="html">
         <source>Weitere Suchkriterien einstellen</source>
-        <target state="needs-translation">Weitere Suchkriterien einstellen</target>
+        <target state="translated">Définir d'autres critères de recherche</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/widgets/search-constraints.component.ts</context>
           <context context-type="linenumber">1</context>
@@ -1871,7 +1871,7 @@
       </trans-unit>
       <trans-unit id="resources.searchBar.constraints.tooltips.activeSearchCriteria" datatype="html">
         <source>Aktive Suchkriterien</source>
-        <target state="needs-translation">Aktive Suchkriterien</target>
+        <target state="translated">Critères de recherche actifs</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/widgets/search-constraints.component.ts</context>
           <context context-type="linenumber">1</context>
@@ -1879,7 +1879,7 @@
       </trans-unit>
       <trans-unit id="searchConstraints.dropdownRange.from" datatype="html">
         <source>(von)</source>
-        <target state="needs-translation">(von)</target>
+        <target state="translated">(de)</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/widgets/search-constraints.component.ts</context>
           <context context-type="linenumber">1</context>
@@ -1887,7 +1887,7 @@
       </trans-unit>
       <trans-unit id="searchConstraints.dropdownRange.to" datatype="html">
         <source>(bis)</source>
-        <target state="needs-translation">(bis)</target>
+        <target state="translated">(jusqu'à)</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/widgets/search-constraints.component.ts</context>
           <context context-type="linenumber">1</context>
@@ -1899,7 +1899,7 @@
       </trans-unit>
       <trans-unit id="configuration.identifierPrefix" datatype="html">
         <source>Bezeichner-Präfix</source>
-        <target state="needs-translation">Bezeichner-Präfix</target>
+        <target state="translated">Préfixe d'identifiant</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/configuration/editor/category/category-editor-modal.html</context>
           <context context-type="linenumber">156</context>
@@ -1907,7 +1907,7 @@
       </trans-unit>
       <trans-unit id="configuration.identifierPrefix.warning.single" datatype="html">
         <source>Es wurde bereits eine Ressource dieser Kategorie angelegt. Bitte beachten Sie, dass das Präfix <x id="START_BOLD_TEXT" ctype="x-b" equiv-text="&lt;b&gt;"/>nicht<x id="CLOSE_BOLD_TEXT" ctype="x-b" equiv-text="&lt;/b&gt;"/> automatisch für schon existierende Bezeichner gesetzt wird. </source>
-        <target state="needs-translation">Es wurde bereits eine Ressource dieser Kategorie angelegt. Bitte beachten Sie, dass das Präfix <x id="START_BOLD_TEXT" ctype="x-b" equiv-text="&lt;b&gt;"/>nicht<x id="CLOSE_BOLD_TEXT" ctype="x-b" equiv-text="&lt;/b&gt;"/> automatisch für schon existierende Bezeichner gesetzt wird. </target>
+        <target state="translated">Une ressource de cette catégorie a déjà été créée. Veuillez noter que le préfixe <x id="START_BOLD_TEXT" ctype="x-b" equiv-text="&lt;b&gt;"/> </target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/configuration/editor/category/category-editor-modal.html</context>
           <context context-type="linenumber">177</context>
@@ -1915,7 +1915,7 @@
       </trans-unit>
       <trans-unit id="configuration.identifierPrefix.warning.multiple" datatype="html">
         <source>Es wurden bereits <x id="INTERPOLATION" equiv-text="{{numberOfCategoryResources}}"/> Ressourcen dieser Kategorie angelegt. Bitte beachten Sie, dass das Präfix <x id="START_BOLD_TEXT" ctype="x-b" equiv-text="&lt;b&gt;"/>nicht<x id="CLOSE_BOLD_TEXT" ctype="x-b" equiv-text="&lt;/b&gt;"/> automatisch für schon existierende Bezeichner gesetzt wird. </source>
-        <target state="needs-translation">Es wurden bereits <x id="INTERPOLATION" equiv-text="{{numberOfCategoryResources}}"/> Ressourcen dieser Kategorie angelegt. Bitte beachten Sie, dass das Präfix <x id="START_BOLD_TEXT" ctype="x-b" equiv-text="&lt;b&gt;"/>nicht<x id="CLOSE_BOLD_TEXT" ctype="x-b" equiv-text="&lt;/b&gt;"/> automatisch für schon existierende Bezeichner gesetzt wird. </target>
+        <target state="translated">Des <x id="INTERPOLATION" equiv-text="{{numberOfCategoryResources}}"/> </target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/configuration/editor/category/category-editor-modal.html</context>
           <context context-type="linenumber">178</context>
@@ -1923,7 +1923,7 @@
       </trans-unit>
       <trans-unit id="configuration.resourceLimit" datatype="html">
         <source>Ressourcenlimit</source>
-        <target state="needs-translation">Ressourcenlimit</target>
+        <target state="translated">Limite de ressources</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/configuration/editor/category/category-editor-modal.html</context>
           <context context-type="linenumber">181</context>
@@ -1931,7 +1931,7 @@
       </trans-unit>
       <trans-unit id="configuration.resourceLimit.warning" datatype="html">
         <source>Es wurden bereits <x id="INTERPOLATION" equiv-text="{{numberOfCategoryResources}}"/> Ressourcen dieser Kategorie angelegt. Bitte beachten Sie, dass bereits angelegte Ressourcen <x id="START_BOLD_TEXT" ctype="x-b" equiv-text="&lt;b&gt;"/>nicht<x id="CLOSE_BOLD_TEXT" ctype="x-b" equiv-text="&lt;/b&gt;"/> automatisch entfernt werden. </source>
-        <target state="needs-translation">Es wurden bereits <x id="INTERPOLATION" equiv-text="{{numberOfCategoryResources}}"/> Ressourcen dieser Kategorie angelegt. Bitte beachten Sie, dass bereits angelegte Ressourcen <x id="START_BOLD_TEXT" ctype="x-b" equiv-text="&lt;b&gt;"/>nicht<x id="CLOSE_BOLD_TEXT" ctype="x-b" equiv-text="&lt;/b&gt;"/> automatisch entfernt werden. </target>
+        <target state="translated">Des <x id="INTERPOLATION" equiv-text="{{numberOfCategoryResources}}"/> </target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/configuration/editor/category/category-editor-modal.html</context>
           <context context-type="linenumber">187</context>
@@ -1939,7 +1939,7 @@
       </trans-unit>
       <trans-unit id="configuration.description" datatype="html">
         <source>Beschreibung</source>
-        <target state="needs-translation">Beschreibung</target>
+        <target state="translated">Description</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/configuration/editor/category/category-editor-modal.html</context>
           <context context-type="linenumber">23</context>
@@ -1955,15 +1955,15 @@
       </trans-unit>
       <trans-unit id="configuration.color" datatype="html">
         <source>Farbe</source>
-        <target state="needs-translation">Farbe</target>
+        <target state="translated">Couleur</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/configuration/editor/category/category-editor-modal.component.ts</context>
           <context context-type="linenumber">99</context>
         </context-group>
       </trans-unit>
       <trans-unit id="configuration.editSpecificField" datatype="html">
-        <source>Feld <x id="START_TAG_CODE" ctype="x-code" equiv-text="&lt;code&gt;"/><x id="INTERPOLATION" equiv-text="{{field.name}}"/><x id="CLOSE_TAG_CODE" ctype="x-code" equiv-text="&lt;/code&gt;"/> bearbeiten </source>
-        <target state="needs-translation">Feld <x id="START_TAG_CODE" ctype="x-code" equiv-text="&lt;code&gt;"/><x id="INTERPOLATION" equiv-text="{{field.name}}"/><x id="CLOSE_TAG_CODE" ctype="x-code" equiv-text="&lt;/code&gt;"/> bearbeiten </target>
+        <source>Feld <x id="START_TAG_CODE" ctype="x-code" equiv-text="&lt;code&gt;"/><x id="INTERPOLATION" equiv-text="&lt;/cod"/><x id="CLOSE_TAG_CODE" ctype="x-code" equiv-text="bearbeiten"/> bearbeiten </source>
+        <target state="translated">Modifier le champ <x id="START_TAG_CODE" ctype="x-code" equiv-text="&lt;code&gt;"/> </target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/configuration/editor/field/field-editor-modal.html</context>
           <context context-type="linenumber">22</context>
@@ -1971,7 +1971,7 @@
       </trans-unit>
       <trans-unit id="navbar.taskbar.synchronization.uploading" datatype="html">
         <source>Es werden Daten hochgeladen.</source>
-        <target state="needs-translation">Es werden Daten hochgeladen.</target>
+        <target state="translated">Les données sont en cours de téléchargement.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/navbar/taskbar-sync-status.component.ts</context>
           <context context-type="linenumber">36</context>
@@ -1979,7 +1979,7 @@
       </trans-unit>
       <trans-unit id="navbar.taskbar.synchronization.downloading" datatype="html">
         <source>Es werden Daten heruntergeladen.</source>
-        <target state="needs-translation">Es werden Daten heruntergeladen.</target>
+        <target state="translated">Les données sont en cours de téléchargement.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/navbar/taskbar-sync-status.component.ts</context>
           <context context-type="linenumber">58</context>
@@ -1987,7 +1987,7 @@
       </trans-unit>
       <trans-unit id="navbar.taskbar.synchronization.connecting" datatype="html">
         <source>Synchronisationsverbindung wird hergestellt...</source>
-        <target state="needs-translation">Synchronisationsverbindung wird hergestellt...</target>
+        <target state="translated">Connexion de synchronisation en cours d'établissement...</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/navbar/taskbar-sync-status.component.ts</context>
           <context context-type="linenumber">58</context>
@@ -1995,7 +1995,7 @@
       </trans-unit>
       <trans-unit id="navbar.taskbar.synchronization.offline" datatype="html">
         <source>Synchronisation ist deaktiviert.</source>
-        <target state="needs-translation">Synchronisation ist deaktiviert.</target>
+        <target state="translated">La synchronisation est désactivée.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/navbar/taskbar-sync-status.component.ts</context>
           <context context-type="linenumber">58</context>
@@ -2003,7 +2003,7 @@
       </trans-unit>
       <trans-unit id="navbar.taskbar.synchronization.inSync" datatype="html">
         <source>Synchronisation abgeschlossen.</source>
-        <target state="needs-translation">Synchronisation abgeschlossen.</target>
+        <target state="translated">Synchronisation terminée.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/navbar/taskbar-sync-status.component.ts</context>
           <context context-type="linenumber">58</context>
@@ -2011,7 +2011,7 @@
       </trans-unit>
       <trans-unit id="navbar.taskbar.synchronization.error" datatype="html">
         <source>Synchronisation fehlgeschlagen</source>
-        <target state="needs-translation">Synchronisation fehlgeschlagen</target>
+        <target state="translated">Échec de la synchronisation</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/navbar/taskbar-sync-status.component.ts</context>
           <context context-type="linenumber">58</context>
@@ -2027,7 +2027,7 @@
       </trans-unit>
       <trans-unit id="navbar.taskbar.synchronization.error.general" datatype="html">
         <source>Stellen Sie sicher, dass die angegebene Adresse korrekt ist und eine Netzwerkverbindung zum Synchronisationsziel besteht. Prüfen Sie ggf. auch die Firewalleinstellungen Ihres Systems und des Zielsystems.</source>
-        <target state="needs-translation">Stellen Sie sicher, dass die angegebene Adresse korrekt ist und eine Netzwerkverbindung zum Synchronisationsziel besteht. Prüfen Sie ggf. auch die Firewalleinstellungen Ihres Systems und des Zielsystems.</target>
+        <target state="translated">Assurez-vous que l'adresse indiquée est correcte et qu'une connexion réseau est établie avec la destination de synchronisation. Vérifiez également, si nécessaire, les paramètres du pare-feu de votre système et de celui de la destination.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/navbar/taskbar-sync-status.component.ts</context>
           <context context-type="linenumber">58</context>
@@ -2035,7 +2035,7 @@
       </trans-unit>
       <trans-unit id="navbar.taskbar.synchronization.error.authentication" datatype="html">
         <source>Stellen Sie sicher, dass das Projekt am Synchronisationsziel existiert und prüfen Sie das Passwort.</source>
-        <target state="needs-translation">Stellen Sie sicher, dass das Projekt am Synchronisationsziel existiert und prüfen Sie das Passwort.</target>
+        <target state="translated">Assurez-vous que le projet existe bien sur la destination de synchronisation et vérifiez le mot de passe.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/navbar/taskbar-sync-status.component.ts</context>
           <context context-type="linenumber">58</context>
@@ -2043,7 +2043,7 @@
       </trans-unit>
       <trans-unit id="navbar.taskbar.synchronization.error.authorization" datatype="html">
         <source>Sie besitzen nicht die nötigen Rechte.</source>
-        <target state="needs-translation">Sie besitzen nicht die nötigen Rechte.</target>
+        <target state="translated">Vous ne disposez pas des droits nécessaires.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/navbar/taskbar-sync-status.component.ts</context>
           <context context-type="linenumber">58</context>
@@ -2051,7 +2051,7 @@
       </trans-unit>
       <trans-unit id="navbar.taskbar.update.tooltips.downloading" datatype="html">
         <source>Version <x id="INTERPOLATION" equiv-text="{{version}}"/> wird heruntergeladen...</source>
-        <target state="needs-translation">Version <x id="INTERPOLATION" equiv-text="{{version}}"/> wird heruntergeladen...</target>
+        <target state="translated">La version <x id="INTERPOLATION" equiv-text="{{version}}"/></target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/navbar/taskbar-update.component.ts</context>
           <context context-type="linenumber">41</context>
@@ -2063,7 +2063,7 @@
       </trans-unit>
       <trans-unit id="navbar.taskbar.update.tooltips.downloadComplete" datatype="html">
         <source>Version <x id="INTERPOLATION" equiv-text="{{version}}"/> wurde heruntergeladen und wird beim Neustart installiert</source>
-        <target state="needs-translation">Version <x id="INTERPOLATION" equiv-text="{{version}}"/> wurde heruntergeladen und wird beim Neustart installiert</target>
+        <target state="translated">La version <x id="INTERPOLATION" equiv-text="{{version}}"/></target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/navbar/taskbar-update.html</context>
           <context context-type="linenumber">28</context>
@@ -2071,7 +2071,7 @@
       </trans-unit>
       <trans-unit id="navbar.taskbar.update.tooltips.downloadInterrupted" datatype="html">
         <source>Der Download von Version <x id="INTERPOLATION" equiv-text="{{version}}"/> wurde unterbrochen. Bitte starten Sie die Anwendung neu, um es erneut zu versuchen.</source>
-        <target state="needs-translation">Der Download von Version <x id="INTERPOLATION" equiv-text="{{version}}"/> wurde unterbrochen. Bitte starten Sie die Anwendung neu, um es erneut zu versuchen.</target>
+        <target state="translated">Le téléchargement de la version <x id="INTERPOLATION" equiv-text="{{version}}"/></target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/navbar/taskbar-update.html</context>
           <context context-type="linenumber">37</context>
@@ -2079,7 +2079,7 @@
       </trans-unit>
       <trans-unit id="navbar.taskbar.update.tooltips.downloadError" datatype="html">
         <source>Beim Download von Version <x id="INTERPOLATION" equiv-text="{{version}}"/> ist ein Fehler aufgetreten. Bitte laden Sie die aktuelle Version von https://field.idai.world/download herunter.</source>
-        <target state="needs-translation">Beim Download von Version <x id="INTERPOLATION" equiv-text="{{version}}"/> ist ein Fehler aufgetreten. Bitte laden Sie die aktuelle Version von https://field.idai.world/download herunter.</target>
+        <target state="translated">Une erreur s'est produite lors du téléchargement de la version <x id="INTERPOLATION" equiv-text="{{version}}"/></target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/navbar/taskbar-update.html</context>
           <context context-type="linenumber">46</context>
@@ -7841,7 +7841,7 @@
       </trans-unit>
       <trans-unit id="resources.searchBar.constraints.geometry" datatype="html">
         <source>Geometrie</source>
-        <target state="needs-translation">Geometrie</target>
+        <target state="translated">Géométrie</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/resources/searchbar/resources-search-constraints.component.ts</context>
           <context context-type="linenumber">1</context>
@@ -7849,7 +7849,7 @@
       </trans-unit>
       <trans-unit id="resources.searchBar.constraints.linkedImages" datatype="html">
         <source>Verknüpfte Bilder</source>
-        <target state="needs-translation">Verknüpfte Bilder</target>
+        <target state="translated">Images associées</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/resources/searchbar/resources-search-constraints.component.ts</context>
           <context context-type="linenumber">1</context>
@@ -7857,7 +7857,7 @@
       </trans-unit>
       <trans-unit id="resources.searchBar.constraints.isSameAs" datatype="html">
         <source>Verknüpfte identische Ressourcen</source>
-        <target state="needs-translation">Verknüpfte identische Ressourcen</target>
+        <target state="translated">Ressources identiques liées</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/resources/searchbar/resources-search-constraints.component.ts</context>
           <context context-type="linenumber">1</context>
@@ -7865,7 +7865,7 @@
       </trans-unit>
       <trans-unit id="resources.searchBar.constraints.isInstanceOf" datatype="html">
         <source>Verknüpfte Typen</source>
-        <target state="needs-translation">Verknüpfte Typen</target>
+        <target state="translated">Types associés</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/resources/searchbar/resources-search-constraints.component.ts</context>
           <context context-type="linenumber">1</context>
@@ -7873,7 +7873,7 @@
       </trans-unit>
       <trans-unit id="resources.searchBar.constraints.hasInstance" datatype="html">
         <source>Verknüpfte Funde</source>
-        <target state="needs-translation">Verknüpfte Funde</target>
+        <target state="translated">Découvertes associées</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/resources/searchbar/resources-search-constraints.component.ts</context>
           <context context-type="linenumber">1</context>
@@ -8425,7 +8425,7 @@
       </trans-unit>
       <trans-unit id="buttons.ok" datatype="html" xml:space="preserve">
         <source>OK</source>
-        <target state="needs-translation">OK</target>
+        <target state="translated">OK</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/configuration/add/category/swap-category-form-modal.html</context>
           <context context-type="linenumber">44</context>
@@ -8789,7 +8789,7 @@
       </trans-unit>
       <trans-unit id="matrix.export.info" datatype="html">
         <source>Matrix wird exportiert...</source>
-        <target state="translated">Exportation de la matrice en cours...</target>
+        <target state="translated">Exportation de la matrice en cours ...</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/matrix/export-graph-modal.html</context>
           <context context-type="linenumber">4</context>
@@ -9784,7 +9784,7 @@
         </context-group>
       </trans-unit>
       <trans-unit id="settings.backups.keep.info.file.multiple" datatype="html">
-        <source> (die <x id="START_BOLD_TEXT" ctype="x-b" equiv-text="&lt;b&gt;"/><x id="INTERPOLATION" equiv-text="&lt;/b&gt; aktue"/><x id="CLOSE_BOLD_TEXT" ctype="x-b" equiv-text="aktuellsten D"/> aktuellsten Dateien) </source>
+        <source>(die <x id="START_BOLD_TEXT" ctype="x-b" equiv-text="&lt;b&gt;"/><x id="INTERPOLATION" equiv-text="&lt;/b&gt; aktue"/><x id="CLOSE_BOLD_TEXT" ctype="x-b" equiv-text="aktuellsten D"/> aktuellsten Dateien) </source>
         <target state="needs-translation">(die <x id="START_BOLD_TEXT" ctype="x-b" equiv-text="&lt;b&gt;"/><x id="INTERPOLATION" equiv-text="&lt;/b&gt; aktue"/><x id="CLOSE_BOLD_TEXT" ctype="x-b" equiv-text="aktuellsten D"/> aktuellsten Dateien) </target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/settings/settings.html</context>
@@ -9965,7 +9965,7 @@
       </trans-unit>
       <trans-unit id="images.download.tooltip.multiple" datatype="html">
         <source>Originalbilder herunterladen</source>
-        <target state="needs-translation">Originalbilder herunterladen</target>
+        <target state="translated">Originalbilder herunterladen</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/image/overview/image-overview-taskbar.component.ts</context>
           <context context-type="linenumber">135</context>
@@ -10056,7 +10056,7 @@
         </context-group>
       </trans-unit>
       <trans-unit id="settings.backups.keep.info.file.single" datatype="html">
-        <source> (die <x id="START_BOLD_TEXT" ctype="x-b" equiv-text="&lt;b&gt;"/>aktuellste<x id="CLOSE_BOLD_TEXT" ctype="x-b" equiv-text="&lt;/b&gt;"/> Datei) </source>
+        <source>(die <x id="START_BOLD_TEXT" ctype="x-b" equiv-text="&lt;b&gt;"/>aktuellste<x id="CLOSE_BOLD_TEXT" ctype="x-b" equiv-text="&lt;/b&gt;"/> Datei) </source>
         <target state="needs-translation">(die <x id="START_BOLD_TEXT" ctype="x-b" equiv-text="&lt;b&gt;"/>aktuellste<x id="CLOSE_BOLD_TEXT" ctype="x-b" equiv-text="&lt;/b&gt;"/> Datei) </target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/settings/settings.html</context>
@@ -10237,7 +10237,7 @@
       </trans-unit>
       <trans-unit id="configuration.generalReferences" datatype="html">
         <source>Allgemeine Verweise</source>
-        <target state="needs-translation">Allgemeine Verweise</target>
+        <target state="translated">Références générales</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/configuration/editor/category/category-editor-modal.html</context>
           <context context-type="linenumber">40,42</context>
@@ -10261,7 +10261,7 @@
       </trans-unit>
       <trans-unit id="configuration.semanticReferences" datatype="html">
         <source>Semantische Verweise</source>
-        <target state="needs-translation">Semantische Verweise</target>
+        <target state="translated">Liens sémantiques</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/configuration/editor/category/category-editor-modal.html</context>
           <context context-type="linenumber">46,48</context>
@@ -10665,7 +10665,7 @@
       </trans-unit>
       <trans-unit id="condition.filledIn" datatype="html" xml:space="preserve">
         <source>Feld ausgefüllt</source>
-        <target state="needs-translation" state-qualifier="leveraged-mt">Feld ausgefüllt</target>
+        <target state="translated">Feld ausgefüllt</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/app.component.ts</context>
           <context context-type="linenumber">248</context>
@@ -10673,7 +10673,7 @@
       </trans-unit>
       <trans-unit id="widgets.categoryPicker.showOrHideCategory" datatype="html" xml:space="preserve">
         <source>Geometrien dieser Kategorie ein-/ausblenden</source>
-        <target state="needs-translation" state-qualifier="leveraged-mt">Geometrien dieser Kategorie ein-/ausblenden</target>
+        <target state="translated">Afficher/masquer les géométries de cette catégorie</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/widgets/category-picker.html</context>
           <context context-type="linenumber">54</context>
@@ -10685,7 +10685,7 @@
       </trans-unit>
       <trans-unit id="widgets.categoryPicker.focusCategory" datatype="html" xml:space="preserve">
         <source>Geometrien dieser Kategorie fokussieren</source>
-        <target state="needs-translation" state-qualifier="leveraged-mt">Geometrien dieser Kategorie fokussieren</target>
+        <target state="translated">Mettre l'accent sur les géométries de cette catégorie</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/widgets/category-picker.html</context>
           <context context-type="linenumber">68</context>
@@ -10697,7 +10697,7 @@
       </trans-unit>
       <trans-unit id="configuration.field.subfields" datatype="html" xml:space="preserve">
         <source>Unterfelder</source>
-        <target state="needs-translation" state-qualifier="leveraged-mt">Unterfelder</target>
+        <target state="translated">sous-champs</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/configuration/browse/configuration-field.html</context>
           <context context-type="linenumber">43</context>
@@ -10705,7 +10705,7 @@
       </trans-unit>
       <trans-unit id="configuration.field.subfield.valuelistFromProjectField" datatype="html" xml:space="preserve">
         <source>Die Werteliste für dieses Unterfeld entspricht den Einträgen im Feld <x id="START_TAG_CODE" ctype="x-code" equiv-text="&lt;code&gt;"/><x id="INTERPOLATION" equiv-text="tFromProjectField}}"/><x id="CLOSE_TAG_CODE" ctype="x-code" equiv-text="der Projek"/> der Projekteinstellungen. </source>
-        <target state="needs-translation" state-qualifier="leveraged-mt">Die Werteliste für dieses Unterfeld entspricht den Einträgen im Feld <x id="START_TAG_CODE" ctype="x-code" equiv-text="&lt;code&gt;"/><x id="INTERPOLATION" equiv-text="tFromProjectField}}"/><x id="CLOSE_TAG_CODE" ctype="x-code" equiv-text="der Projek"/> der Projekteinstellungen. </target>
+        <target state="translated">La liste des valeurs de ce sous-champ correspond aux entrées des champs <x id="START_TAG_CODE" ctype="x-code" equiv-text="&lt;code&gt;"/> </target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/configuration/browse/configuration-field.html</context>
           <context context-type="linenumber">62,65</context>
@@ -10713,7 +10713,7 @@
       </trans-unit>
       <trans-unit id="configuration.existsCondition" datatype="html" xml:space="preserve">
         <source>Feld beliebig ausgefüllt</source>
-        <target state="needs-translation" state-qualifier="leveraged-mt">Feld beliebig ausgefüllt</target>
+        <target state="translated">Champ renseigné librement</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/configuration/editor/field/widgets/condition-section.html</context>
           <context context-type="linenumber">27</context>
@@ -10721,7 +10721,7 @@
       </trans-unit>
       <trans-unit id="configuration.editableOnMap" datatype="html" xml:space="preserve">
         <source>Bearbeitung auf der Karte erlauben</source>
-        <target state="needs-translation" state-qualifier="leveraged-mt">Bearbeitung auf der Karte erlauben</target>
+        <target state="translated">Autoriser la modification sur la carte</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/configuration/editor/field/field-editor-modal.html</context>
           <context context-type="linenumber">94</context>
@@ -10905,7 +10905,7 @@
       </trans-unit>
       <trans-unit id="image.adjustBackgroundColor" datatype="html" xml:space="preserve">
         <source>Hintergrundfarbe anpassen</source>
-        <target state="needs-translation" state-qualifier="leveraged-mt">Hintergrundfarbe anpassen</target>
+        <target state="translated">Personnaliser la couleur d'arrière-plan</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/image/viewer/brightness-slider.html</context>
           <context context-type="linenumber">4</context>

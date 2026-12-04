@@ -1,6 +1,6 @@
 {
   "default": {
-    "label": ""
+    "label": "Standard"
   },
   "minimalExcavation": {
     "label": "Configuration de base (fouille)"

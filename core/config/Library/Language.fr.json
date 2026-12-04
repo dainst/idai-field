@@ -5,36 +5,51 @@
     "position": "Position / Contexte",
     "dimension": "Dimensions",
     "identification": "Identification",
-    "properties": "Propriétés"
+    "properties": "Propriétés",
+    "inventory": "Inventaire",
+    "hierarchy": "Hiérarchie",
+    "stratigraphy": "Stratigraphie",
+    "workflow": "Flux de travail",
+    "other": "Autres",
+    "mineralFraction": "fraction minérale",
+    "organicFraction": "Fraction organique"
   },
   "commons": {
     "dimensionLength": {
-      "label": "Longueur"
+      "label": "Longueur",
+      "description": "Indication de la longueur"
     },
     "dimensionWidth": {
-      "label": "Largeur"
+      "label": "Largeur",
+      "description": "Indication de la largeur à la dilatation maximale/minimale"
     },
     "dimensionHeight": {
-      "label": "Hauteur"
+      "label": "Hauteur",
+      "description": "Indication de la hauteur à la dilatation maximale/minimale"
     },
     "dimensionThickness": {
-      "label": "Epaisseur"
+      "label": "Epaisseur",
+      "description": "Épaisseur de l'objet"
     },
     "dimensionVerticalExtent": {
-      "label": "Etendue verticale"
+      "label": "Etendue verticale",
+      "description": "Niveau du bord supérieur/du bord inférieur ou niveau de fonctionnement"
     },
     "dimensionPerimeter": {
-      "label": "Périmètre"
+      "label": "Périmètre",
+      "description": "Indication de la superficie du bien immobilier"
     },
     "dimensionDiameter": {
-      "label": "Diamètre"
+      "label": "Diamètre",
+      "description": "Indication du diamètre de l'objet"
     },
     "dimensionOther": {
       "label": "Autres dimensions",
       "description": "D'autres dimensions peuvent être renseignées ici; expliquez svp"
     },
     "area": {
-      "label": "Aire/surface en m2"
+      "label": "Aire/surface en m2",
+      "description": "Superficie exprimée en mètres carrés"
     },
     "processor": {
       "label": "Auteur",
@@ -44,7 +59,8 @@
       "label": "Campagne"
     },
     "description": {
-      "label": "Description"
+      "label": "Description",
+      "description": "Champ de description libre"
     },
     "period": {
       "label": "Période"
@@ -57,16 +73,20 @@
       "description": "Référence au carnet de fouille"
     },
     "date": {
-      "label": "Date"
+      "label": "Date",
+      "description": "Date d'enregistrement/de réalisation"
     },
     "orientation": {
-      "label": "Orientation"
+      "label": "Orientation",
+      "description": "Orientation selon les points cardinaux"
     },
     "spatialLocation": {
-      "label": "Localisation spatiale"
+      "label": "Localisation spatiale",
+      "description": "Description de la localisation au sein du site, de la coupe ou du résultat d'examen"
     },
     "provenance": {
-      "label": "Provenance"
+      "label": "Provenance",
+      "description": "Lieu d'origine"
     },
     "literature": {
       "label": "Référence littéraire/bibliographique"
@@ -76,26 +96,70 @@
     },
     "notes": {
       "label": "Notes"
+    },
+    "dimensionDepth": {
+      "label": "Profondeur",
+      "description": "Indication de la profondeur au niveau de l'extension maximale/minimale"
+    },
+    "weight": {
+      "label": "Poids",
+      "description": "Indication du poids"
+    },
+    "volume": {
+      "label": "Volume",
+      "description": "Indication du volume"
+    },
+    "damage": {
+      "label": "Pourcentage de dommages"
+    },
+    "archaeoDox:documentationUnit": {
+      "label": "unité de documentation"
+    },
+    "webGisId": {
+      "label": "Web-GIS-ID"
+    },
+    "shortDescriptionAddendum": {
+      "label": "Brève description (complément)"
+    },
+    "phase": {
+      "label": "Phase"
     }
   },
   "categories": {
     "RoomFloor": {
-      "label": "Sol"
+      "label": "Sol",
+      "fields": {
+        "material": {
+          "label": "Matériau"
+        }
+      }
     },
     "RoomWall": {
-      "label": "Mur"
+      "label": "Mur",
+      "fields": {
+        "material": {
+          "label": "Matériau"
+        }
+      }
     },
     "RoomCeiling": {
-      "label": "Plafond"
+      "label": "Plafond",
+      "fields": {
+        "material": {
+          "label": "Matériau"
+        }
+      }
     },
     "Trench": {
       "label": "Tranchée/zone de fouille ?",
       "fields": {
         "researchQuestion": {
-          "label": "Sujet de recherche"
+          "label": "Sujet de recherche",
+          "description": "Problématique ou contexte de la mise au jour de la zone, par exemple « Caractérisation et datation de la structure mise en évidence sur le magnétogramme afin de… »"
         },
         "trenchComment": {
-          "label": "Commentaires sur la tranchée"
+          "label": "Commentaires sur la tranchée",
+          "description": "Commentaire sur les coupes à des fins d'analyse et de documentation, rapport destiné à la direction des fouilles"
         }
       }
     },
@@ -103,31 +167,39 @@
       "label": "Verre",
       "fields": {
         "decorationDescription": {
-          "label": "Description de la décoration"
+          "label": "Description de la décoration",
+          "description": "Champ de description supplémentaire permettant de préciser les détails de la décoration"
         },
         "color": {
-          "label": "Couleur et intensité"
+          "label": "Couleur et intensité",
+          "description": "Couleur, dans la mesure où elle est identifiable"
         },
         "decorationTechnique": {
-          "label": "Traitement de surface ou technique de décoration"
+          "label": "Traitement de surface ou technique de décoration",
+          "description": "Technique utilisée pour appliquer le décor sur le verre"
         },
         "formDescription": {
-          "label": "Description de la forme"
+          "label": "Description de la forme",
+          "description": "Description détaillée de la forme générale"
         },
         "manufacturingMethod": {
-          "label": "Méthode de fabrication"
+          "label": "Méthode de fabrication",
+          "description": "Technique utilisée pour la fabrication de l'objet ; traces de travail visibles"
         },
         "objectType": {
           "label": "Type d'objet, dénomination"
         },
         "transparency": {
-          "label": "Transparence"
+          "label": "Transparence",
+          "description": "Dans quelle mesure cet objet est-il translucide ?"
         },
         "vesselForm": {
-          "label": "Forme de base de la céramique"
+          "label": "Forme de base de la céramique",
+          "description": "Forme de base du récipient"
         },
         "vesselFormSpecific": {
-          "label": "Forme spécifique de la céramique"
+          "label": "Forme spécifique de la céramique",
+          "description": "Forme particulière du récipient"
         }
       }
     },
@@ -168,7 +240,8 @@
           "label": "Traitement de la surface ou technique de décoration"
         },
         "formDescription": {
-          "label": "Description de la forme"
+          "label": "Description de la forme",
+          "description": "Description détaillée de la forme générale"
         },
         "manufacturing": {
           "label": "Fabrication"
@@ -177,10 +250,12 @@
           "label": "Méthode de fabrication"
         },
         "specificType": {
-          "label": "Format"
+          "label": "Format",
+          "description": "Format des pierres et des briques, dans la mesure où il est identifiable"
         },
         "temper": {
-          "label": "Dégraissant"
+          "label": "Dégraissant",
+          "description": "Principes fondamentaux de l'amaigrissement"
         }
       }
     },
@@ -191,7 +266,8 @@
           "description": "Adresse email du projet ou de la personne contact"
         },
         "contactPerson": {
-          "label": "Personne contact"
+          "label": "Personne contact",
+          "description": "Personne de contact pour le projet"
         },
         "epsgId": {
           "label": "Code EPSG",
@@ -202,20 +278,24 @@
           "description": "Références externes au projet"
         },
         "gazId": {
-          "label": "No. d'index"
+          "label": "No. d'index",
+          "description": "Numéro d'identification du lexique toponymique"
         },
         "institution": {
           "label": "Institution",
           "description": "Institution responsable du projet"
         },
         "latitude": {
-          "label": "Latitude"
+          "label": "Latitude",
+          "description": "La saisie s'effectue sous forme de nombre décimal; les valeurs négatives sont autorisées."
         },
         "longitude": {
-          "label": "Longitude"
+          "label": "Longitude",
+          "description": "La saisie se fait sous forme de nombre décimal, les valeurs négatives sont autorisées"
         },
         "projectURI": {
-          "label": "URL du projet"
+          "label": "URL du projet",
+          "description": "Lien vers une page externe consacrée au projet, contenant des informations complémentaires"
         },
         "staff": {
           "label": "Staff"
@@ -226,6 +306,12 @@
         "projectSupervisor": {
           "label": "Responsable",
           "description": "Personne en charge du projet"
+        },
+        "license": {
+          "label": "Informations sur la licence"
+        },
+        "bibliographicReferences": {
+          "label": "Bibliographie"
         }
       }
     },
@@ -258,10 +344,12 @@
           "label": "Rapport paléopathologique"
         },
         "publicationDatingFinds": {
-          "label": "Datation (découvertes/objets)"
+          "label": "Datation (découvertes/objets)",
+          "description": "par exemple : voir les vestiges funéraires perturbés : objets funéraires (IIe/IIIe siècles CE)"
         },
         "publicationDatingStratigraphy": {
-          "label": "Datation (stratigraphie)"
+          "label": "Datation (stratigraphie)",
+          "description": "par exemple : voir la tombe n° 1 : la tombe n° 28, datée au carbone 14 (entre 20 BC et 65 CE), la recoupe"
         },
         "sexDetermination": {
           "label": "Détermination du sexe"
@@ -276,7 +364,8 @@
           "label": "Séquence d'inhumation (primaire/secondaire)"
         },
         "burialDocumentation": {
-          "label": "Documentation"
+          "label": "Documentation",
+          "description": "Quelles formes de documentation ont été utilisées ?"
         },
         "graveFeature": {
           "label": "Methode d'enterrement"
@@ -296,25 +385,31 @@
       "label": "Bâtiment",
       "fields": {
         "buildingHistory": {
-          "label": "Histoire du bâtiment"
+          "label": "Histoire du bâtiment",
+          "description": "Étude historique de l'édifice"
         },
         "buildingResearchHistory": {
-          "label": "Historique de la recherche"
+          "label": "Historique de la recherche",
+          "description": "Historique de toutes les recherches menées sur le site, y compris les fouilles"
         },
         "conditionComment": {
           "label": "Commentaire sur l'état de conservation"
         },
         "excavationHistory": {
-          "label": "Historique de fouille"
+          "label": "Historique de fouille",
+          "description": "Étude sur les projets de fouilles menés sur le site archéologique"
         },
         "history": {
-          "label": "Histoire"
+          "label": "Histoire",
+          "description": "Histoire de l'édifice"
         },
         "hasRestoration": {
-          "label": "Restauration"
+          "label": "Restauration",
+          "description": "Des mesures de restauration et de conservation ont-elles été prises ?"
         },
         "architecturalOrders": {
-          "label": "Ordres architecturaux"
+          "label": "Ordres architecturaux",
+          "description": "Description de l'ordre architectural des colonnes"
         },
         "buildingCategory": {
           "label": "Catégorie de bâtiment / Type de bâtiment ?"
@@ -323,20 +418,23 @@
           "label": "Catégorie de bâtiment / Type de bâtiment ? (specifique)"
         },
         "buildingTechnique": {
-          "label": "Technique de construction"
+          "label": "Technique de construction",
+          "description": "Désignation de la technique utilisée pour la construction de l'ouvrage"
         },
         "buildingType": {
           "label": "Type de bâtiment"
         },
         "condition": {
-          "label": "Etat"
+          "label": "Etat",
+          "description": "Description de l'état de conservation"
         },
         "conditionAmount": {
           "label": "Evalutation de l'état de conservation",
           "description": "Part conservée par rapport à l'original"
         },
         "context": {
-          "label": "Contexte"
+          "label": "Contexte",
+          "description": "Dans quel contexte s'inscrit cet édifice ?"
         },
         "material": {
           "label": "Matériau"
@@ -350,13 +448,15 @@
       "label": "Bois",
       "fields": {
         "color": {
-          "label": "Couleur"
+          "label": "Couleur",
+          "description": "Couleur de la pièce trouvée ou de la structure du bois"
         },
         "objectType": {
           "label": "Type d'objet"
         },
         "typeOfWood": {
-          "label": "Type de bois"
+          "label": "Type de bois",
+          "description": "Identification des essences de bois sur place"
         },
         "manufacturingMethod": {
           "label": "Méthode de fabrication"
@@ -406,72 +506,90 @@
           "label": "Commentaire sur l'état de conservation"
         },
         "constructionDetailsDescription": {
-          "label": "Description des détails de construction"
+          "label": "Description des détails de construction",
+          "description": "Description détaillée de la construction des fondations, des angles, des couches, etc."
         },
         "descriptionOfBuildingTechnique": {
-          "label": "Description des techniques de construction"
+          "label": "Description des techniques de construction",
+          "description": "Description détaillée de la technique de construction (par exemple, maçonnerie en pierres des champs ou en briques)"
         },
         "findingPlace": {
           "label": "Lieu de découverte",
           "description": "Pour saisir plusieurs autres ressources en rapport au lieu de découverte, ex.: (PE07 So 04,002)"
         },
         "hasGrouting": {
-          "label": "Jointoiement"
+          "label": "Jointoiement",
+          "description": "Le mur a-t-il été jointoyé ?"
         },
         "layerAmount": {
-          "label": "Nombre de couches"
+          "label": "Nombre de couches",
+          "description": "Nombre de couches de maçonnerie"
         },
         "layerHeight": {
-          "label": "Hauteur de la couche"
+          "label": "Hauteur de la couche",
+          "description": "Nombre de couches de maçonnerie"
         },
         "markDescription": {
-          "label": "Description des marques"
+          "label": "Description des marques",
+          "description": "Explications et informations concernant la marque d'atelier présente"
         },
         "materialCharacteristic": {
-          "label": "Caractéristiques matérielles"
+          "label": "Caractéristiques matérielles",
+          "description": "Propriétés caractéristiques du matériau"
         },
         "materialForm": {
-          "label": "Formes matérielles"
+          "label": "Formes matérielles",
+          "description": "Description plus détaillée des briques, pierres, etc."
         },
         "muralCrown": {
-          "label": "Couronnement mural"
+          "label": "Couronnement mural",
+          "description": "Brève description de l'état du couronnement du mur"
         },
         "publicationDatingFinds": {
-          "label": "Datation (découvertes)"
+          "label": "Datation (découvertes)",
+          "description": "Par exemple : voir les restes funéraires perturbés : objets funéraires (IIe/IIIe siècles CE)"
         },
         "publicationDatingScientific": {
-          "label": "Datation (scientifique)"
+          "label": "Datation (scientifique)",
+          "description": "Description de la publication, mention des datations existantes"
         },
         "publicationDatingStratigraphy": {
-          "label": "Datation (stratigraphie)"
+          "label": "Datation (stratigraphie)",
+          "description": "Par exemple : voir Grabbau 1 : la tombe 28, datée au carbone 14 (entre 20 BC et 65 CE)"
         },
         "publicationRemark": {
-          "label": "Publication (remarques)"
+          "label": "Publication (remarques)",
+          "description": "Note relative à la publication"
         },
         "blockProcessing": {
           "label": "Fabrication/taille des blocs"
         },
         "blockTreatment": {
-          "label": "Traitement des blocs"
+          "label": "Traitement des blocs",
+          "description": "Usinage du bloc / traces d'usinage"
         },
         "brickwork": {
           "label": "Agencement des briques"
         },
         "condition": {
-          "label": "Etat"
+          "label": "Etat",
+          "description": "Description de l'état de conservation"
         },
         "conditionAmount": {
           "label": "Evaluation de l'état de conservation",
           "description": "Part conservée par rapport à l'original"
         },
         "construction": {
-          "label": "Construction"
+          "label": "Construction",
+          "description": "De quel type de construction murale s'agit-il ?"
         },
         "mark": {
-          "label": "Marques/estampilles"
+          "label": "Marques/estampilles",
+          "description": "Liste des marques de tailleur de pierre possibles"
         },
         "mortarBinder": {
-          "label": "Joints de mortier"
+          "label": "Joints de mortier",
+          "description": "À combien s'élève la majoration pour les matériaux provenant de l'extérieur ?"
         },
         "mortarColor": {
           "label": "Couleur du mortier"
@@ -483,7 +601,8 @@
           "label": "Classification du mur"
         },
         "wallType": {
-          "label": "Type de mur"
+          "label": "Type de mur",
+          "description": "Type de maçonnerie"
         }
       }
     },
@@ -491,7 +610,8 @@
       "label": "Opération",
       "fields": {
         "diaryAbstract": {
-          "label": "Résumé du carnet de fouille"
+          "label": "Résumé du carnet de fouille",
+          "description": "Présentation du déroulement du projet ou des fouilles, le cas échéant résumé du journal de chantier"
         },
         "supervisor": {
           "label": "Superviseur",
@@ -503,29 +623,36 @@
       "label": "Lieu",
       "fields": {
         "gazId": {
-          "label": "No. d'index géographique"
+          "label": "No. d'index géographique",
+          "description": "Numéro d'identification du lexique toponymique"
         },
         "placeName": {
-          "label": "Nom du lieu"
+          "label": "Nom du lieu",
+          "description": "Nom de la localité ou du territoire communal"
         },
         "buildingHistory": {
-          "label": "Histoire du bâtiment/de la construction ? "
+          "label": "Histoire du bâtiment/de la construction ? ",
+          "description": "Étude sur les projets de recherche en génie civil menés sur le site archéologique"
         },
         "buildingResearchHistory": {
-          "label": "Historique de la recherche"
+          "label": "Historique de la recherche",
+          "description": "Historique de toutes les recherches menées sur le site, y compris les fouilles"
         },
         "description": {
-          "label": "Description"
+          "label": "Description",
+          "description": "Champ de description libre"
         },
         "excavationHistory": {
-          "label": "Historique de la fouille"
+          "label": "Historique de la fouille",
+          "description": "Étude sur les projets de fouilles menés sur le site archéologique"
         },
         "findSituation": {
           "label": "Contexte de la découverte",
           "description": "Description des circonstances de la découverte du lieu et personnes impliquées dans celle-ci"
         },
         "modernIntervention": {
-          "label": "Intervention récente"
+          "label": "Intervention récente",
+          "description": "Description indiquant si le site a subi des dégradations récentes (par exemple : carrière/fosse/mine, urbanisation, remblayage, fouilles illégales, agriculture, reboisement, terrils)"
         },
         "findspotClassification": {
           "label": "Classification du lieu de découverte"
@@ -543,19 +670,22 @@
           "description": "Décrire comment la couche s'est formée, ex.: 'Effondrement du mur de brique du bâtiment xy'"
         },
         "isNatural": {
-          "label": "Naturelle"
+          "label": "Naturelle",
+          "description": "Cette couche est-elle d'origine naturelle ? (« Oui », par exemple en cas d'érosion)"
         },
         "consistency": {
           "label": "Consistance"
         },
         "distinguishingCriteria": {
-          "label": "Critères distinctifs"
+          "label": "Critères distinctifs",
+          "description": "Quel critère a été retenu pour délimiter l'unité stratigraphique ?"
         },
         "layerClassification": {
           "label": "Identification de la couche"
         },
         "soilType": {
-          "label": "Type de sédiment"
+          "label": "Type de sédiment",
+          "description": "Désignation du sol selon les instructions de cartographie pédologique"
         }
       }
     },
@@ -563,19 +693,24 @@
       "label": "Unité stratigraphique",
       "fields": {
         "hasDisturbance": {
-          "label": "Perturbations"
+          "label": "Perturbations",
+          "description": "Y a-t-il une anomalie dans les résultats ?"
         },
         "comparison": {
-          "label": "Comparaison"
+          "label": "Comparaison",
+          "description": "Comparaison avec des découvertes, objets, inscriptions, etc. similaires, avec indication d'une référence"
         },
         "color": {
-          "label": "Couleur et intensité"
+          "label": "Couleur et intensité",
+          "description": "Couleur, dans la mesure où elle est identifiable"
         },
         "featureBorders": {
-          "label": "Limites de l'unité stratigraphique"
+          "label": "Limites de l'unité stratigraphique",
+          "description": "Détermination des limites du résultat"
         },
         "featureForm": {
-          "label": "Forme de l'unité stratigraphique"
+          "label": "Forme de l'unité stratigraphique",
+          "description": "Forme de l'unité stratigraphique en plan ou en profil : quelle forme distincte peut-on identifier ?"
         }
       }
     },
@@ -586,7 +721,8 @@
           "label": "Commentaire sur l'état de conservation"
         },
         "condition": {
-          "label": "Etat"
+          "label": "Etat",
+          "description": "Description de l'état de conservation"
         },
         "conditionAmount": {
           "label": "Evaluation de l'état de conservation",
@@ -596,7 +732,8 @@
           "label": "Consistance"
         },
         "distinguishingCriteria": {
-          "label": "Critères distinctifs"
+          "label": "Critères distinctifs",
+          "description": "Quel critère a été retenu pour délimiter l'unité stratigraphique ?"
         },
         "floorClassification": {
           "label": "Classification du sol"
@@ -605,7 +742,8 @@
           "label": "Classification de la couche"
         },
         "mortarBinder": {
-          "label": "Joint de mortier"
+          "label": "Joint de mortier",
+          "description": "À combien s'élève la majoration pour les matériaux provenant de l'extérieur ?"
         }
       }
     },
@@ -613,7 +751,8 @@
       "label": "Inscription",
       "fields": {
         "comparison": {
-          "label": "Comparaison"
+          "label": "Comparaison",
+          "description": "Comparaison avec des découvertes, objets, inscriptions, etc. similaires, avec indication d'une référence"
         },
         "conditionComment": {
           "label": "Commentaire sur l'état de conservation"
@@ -625,7 +764,8 @@
           "label": "Langue/alphabet"
         },
         "condition": {
-          "label": "Etat"
+          "label": "Etat",
+          "description": "Description de l'état de conservation"
         },
         "conditionAmount": {
           "label": "Evaluation de l'état de conservation",
@@ -643,7 +783,11 @@
           "description": "Auteur(s) de l'illustration / dessin / photographie"
         },
         "processor": {
-          "label": "Processeur"
+          "label": "Processeur",
+          "description": "Personne ayant modifié l'image en cas de modifications apportées après sa création"
+        },
+        "imageRights": {
+          "label": "Droits d'image"
         }
       }
     },
@@ -681,7 +825,8 @@
           "label": "Nombre de tessons, autres"
         },
         "amountSherdsPercent": {
-          "label": "Quantification en pourcents"
+          "label": "Quantification en pourcents",
+          "description": "La saisie se fait sous forme de nombre décimal, les valeurs négatives ne sont pas autorisées."
         },
         "amountSherdsLid": {
           "label": "Nombre de couvercles"
@@ -699,19 +844,24 @@
           "label": "Enduit/engobe"
         },
         "decorationDescription": {
-          "label": "Description de la décoration"
+          "label": "Description de la décoration",
+          "description": "Champ de description supplémentaire permettant de préciser les détails de la décoration"
         },
         "breakStructure": {
-          "label": "Notes sur la composition/cassure (Structure, porosité etc.)"
+          "label": "Notes sur la composition/cassure (Structure, porosité etc.)",
+          "description": "Description de la structure et de la porosité de la fracture"
         },
         "residueAnalysis": {
-          "label": "Analyse des résidus"
+          "label": "Analyse des résidus",
+          "description": "Informations relatives à l'analyse des résidus"
         },
         "sample": {
-          "label": "Echantillon"
+          "label": "Echantillon",
+          "description": "Informations relatives à l'échantillon prélevé"
         },
         "purpose": {
-          "label": "Usage"
+          "label": "Usage",
+          "description": "Objet ou utilisation du bien immobilier"
         },
         "typeNumber": {
           "label": "Numéro du type",
@@ -751,7 +901,8 @@
           "label": "Traitement de surface ou technique de décoration"
         },
         "formDescription": {
-          "label": "Description de la forme"
+          "label": "Description de la forme",
+          "description": "Description plus détaillée de la forme générale (très ovale, etc.)"
         },
         "manufacturing": {
           "label": "Fabrication"
@@ -760,7 +911,8 @@
           "label": "Méthode de fabrication"
         },
         "materialType": {
-          "label": "Type de matériau"
+          "label": "Type de matériau",
+          "description": "De quel type est l'objet trouvé ?"
         },
         "objectType": {
           "label": "Type d'objet"
@@ -769,13 +921,15 @@
           "label": "Type de céramique"
         },
         "temper": {
-          "label": "Dégraissant"
+          "label": "Dégraissant",
+          "description": "Type de dégraissage de base, par exemple « particules organiques »"
         },
         "temperAmount": {
           "label": "Quantité d'inclusions"
         },
         "temperParticles": {
-          "label": "Particules de dégraissant"
+          "label": "Particules de dégraissant",
+          "description": "Taille des particules de graisse"
         },
         "temperTypeClay": {
           "label": "Argile"
@@ -784,7 +938,14 @@
           "label": "Forme de base de la céramique"
         },
         "vesselFormSpecific": {
-          "label": "Forme spécifique de la céramique"
+          "label": "Forme spécifique de la céramique",
+          "description": "Forme particulière du récipient"
+        },
+        "vesselpart": {
+          "label": "partie du récipient"
+        },
+        "Firing": {
+          "label": "Type de cuisson de la céramique"
         }
       }
     },
@@ -1179,6 +1340,102 @@
       "fields": {
         "criterion": {
           "label": "Critère"
+        }
+      }
+    },
+    "Level": {
+      "label": "étage",
+      "fields": {
+        "material": {
+          "label": "Matériau"
+        }
+      }
+    },
+    "InnerWall": {
+      "label": "Paroi intérieure"
+    },
+    "OuterWall": {
+      "label": "Paroi extérieure"
+    },
+    "Roof": {
+      "label": "Toit",
+      "fields": {
+        "material": {
+          "label": "Matériau"
+        }
+      }
+    },
+    "Stairs": {
+      "label": "Escalier",
+      "fields": {
+        "material": {
+          "label": "Matériau"
+        }
+      }
+    },
+    "Opening": {
+      "label": "Ouverture",
+      "fields": {
+        "material": {
+          "label": "Matériau"
+        }
+      }
+    },
+    "Window": {
+      "label": "Fenêtre"
+    },
+    "Door": {
+      "label": "Porte"
+    },
+    "Damage": {
+      "label": "dommage",
+      "fields": {
+        "condition": {
+          "label": "État"
+        },
+        "damageType": {
+          "label": "Type de sinistre"
+        }
+      }
+    },
+    "DesignElement": {
+      "label": "élément d'aménagement",
+      "fields": {
+        "material": {
+          "label": "Matériau"
+        }
+      }
+    },
+    "ExcavationArea": {
+      "label": "Zone d'étude"
+    },
+    "FeatureGroup": {
+      "label": "ensemble de résultats",
+      "fields": {
+        "comparison": {
+          "label": "Comparaison(s)",
+          "description": "Comparaison avec des découvertes, objets, inscriptions, etc. similaires, avec indication d'une référence"
+        }
+      }
+    },
+    "FeatureSegment": {
+      "label": "Résumé des résultats",
+      "fields": {
+        "comparison": {
+          "label": "Comparaison(s)",
+          "description": "Comparaison avec des découvertes, objets, inscriptions, etc. similaires, avec indication d'une référence"
+        },
+        "hasDisturbance": {
+          "label": "dysfonctionnement",
+          "description": "Y a-t-il une anomalie dans la présentation des résultats ?"
+        },
+        "featureSegmentBorders": {
+          "label": "Limites de la section de l'examen",
+          "description": "Détermination des limites de la section d'examen"
+        },
+        "featureSegmentForm": {
+          "label": "Forme de la section du rapport d'examen",
+          "description": "Forme de la section observée en plan ou en profil : quelle forme distincte peut-on identifier ?"
         }
       }
     }

@@ -125,6 +125,21 @@
     },
     "isAbuttedBy": {
       "label": "contigu à"
+    },
+    "bondsWith": {
+      "label": "Est lié à"
+    },
+    "usedAsSpatialReferenceBy": {
+      "label": "Utilisé comme référence spatiale par"
+    },
+    "usedSpatialReference": {
+      "label": "Référence spatiale utilisée"
+    },
+    "isCarriedOutOn": {
+      "label": "Réalisé par"
+    },
+    "resultsIn": {
+      "label": "Résultat"
     }
   }
 }

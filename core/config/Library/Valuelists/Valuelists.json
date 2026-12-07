@@ -3026,32 +3026,42 @@
     "creationDate": "",
     "values": {
       "Nivellement": {
-        "semanticReferences"[ {
-        "predicate": "skos:exactMatch",
-          "uri": "http://id.loc.gov/authorities/classification/TA606-TA610" } ] 
-      "references": [ 
-        "https://www.termdat.bk.admin.ch/search/entry/95143?s=nivellement&sl=2,6,7,8,3&tl=2,6,7,8,3" ]
-      },
+        "semanticReferences": [
+          {
+            "predicate": "skos:exactMatch",
+            "uri": "http://id.loc.gov/authorities/classification/TA606-TA610"
+          }
+        ], 
+        "references": [ 
+          "https://www.termdat.bk.admin.ch/search/entry/95143?s=nivellement&sl=2,6,7,8,3&tl=2,6,7,8,3"
+        ]
+        },
       "Hauptmesspunkt": {
         "references": [
-        "https://www.iso.org/standard/75610.html", 
-        "https://www.iso.org/standard/87647.html" ]
+          "https://www.iso.org/standard/75610.html", 
+          "https://www.iso.org/standard/87647.html"
+        ]
       },
       "Zeichnungsreferenzpunkt": {
         "references": [
           "https://historicengland.org.uk/research/methods/archaeology/archaeological-archives/adapt-tookit/",
-          "https://doi.org/10.1080/15420353.2024.2399714" ]
+          "https://doi.org/10.1080/15420353.2024.2399714"
+        ]
       },
       "Fotogrammetriepunkt": {
-         "semanticReferences"[ {
-        "predicate": "skos:broadMatch",
-           "https://thesauri.dainst.org/_b048af75" } ]
+        "semanticReferences": [
+          {
+            "predicate": "skos:broadMatch",
+            "uri": "https://thesauri.dainst.org/_b048af75"
+          }
+        ],
         "references": [
-        "https://www.iso.org/standard/66847.html",
-        "https://historicengland.org.uk/images-books/publications/photogrammetric-applications-for-cultural-heritage/" ]
-      },
-  }
-    },       
+          "https://www.iso.org/standard/66847.html",
+          "https://historicengland.org.uk/images-books/publications/photogrammetric-applications-for-cultural-heritage/"
+        ]
+      }
+    }
+  },      
   "SpatialReferenceElement-spatialReferenceLineType-archaeoDox": {
     "createdBy": "",
     "creationDate": "",

@@ -51,11 +51,11 @@ defmodule FieldPublicationWeb.UI.Components.Data.Field do
 
   def render_field(assigns) do
     ~H"""
-    <tr class="odd:bg-panel">
-      <td class="font-thin">
+    <tr class="odd:bg-panel flex flex-col md:table-row">
+      <th class="text-left font-thin">
         <.render_field_label field={@field} />
-      </td>
-      <td>
+      </th>
+      <td class="ml-2 md:ml-0">
         <.render_field_data field={@field} publication={@publication} />
       </td>
     </tr>

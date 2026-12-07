@@ -182,14 +182,14 @@ defmodule FieldPublicationWeb.UI.Components.Data.Field do
   def render_field_data(%{field: %Field{input_type: input_type}} = assigns)
       when input_type in ["unsignedInt", "unsignedFloat"] do
     ~H"""
-    {@field.value}
+    <span class="font-mono">{@field.value}</span>
     """
   end
 
   def render_field_data(%{field: %Field{input_type: input_type, value: value}} = assigns)
       when input_type == "date" and is_binary(value) do
     ~H"""
-    {@field.value}
+    <span class="font-mono">{@field.value}</span>
     """
   end
 
@@ -198,7 +198,7 @@ defmodule FieldPublicationWeb.UI.Components.Data.Field do
       )
       when input_type == "date" and is_map(value) do
     ~H"""
-    {@field.value["value"]}
+    <span class="font-mono">{@field.value["value"]}</span>
     """
   end
 

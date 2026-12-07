@@ -3025,12 +3025,31 @@
     "createdBy": "",
     "creationDate": "",
     "values": {
-      "Nivellement": {},
-      "Hauptmesspunkt": {},
-      "Zeichnungsreferenzpunkt": {},
-      "Fotogrammetriepunkt": {}
-    }
-  },
+      "Nivellement": {
+        "semanticReferences"[ {
+        "predicate": "skos:exactMatch",
+          "uri": "http://id.loc.gov/authorities/classification/TA606-TA610" } ] 
+      "references": [ 
+        "https://www.termdat.bk.admin.ch/search/entry/95143?s=nivellement&sl=2,6,7,8,3&tl=2,6,7,8,3" ]
+      },
+      "Hauptmesspunkt": {
+        "references": [
+        "https://www.iso.org/standard/75610.html", 
+        "https://www.iso.org/standard/87647.html" ]
+      },
+      "Zeichnungsreferenzpunkt": {
+        "references": 
+      },
+      "Fotogrammetriepunkt": {
+         "semanticReferences"[ {
+        "predicate": "skos:broadMatch",
+           "https://thesauri.dainst.org/_b048af75" } ]
+        "references": [
+        "https://www.iso.org/standard/66847.html",
+        "https://historicengland.org.uk/images-books/publications/photogrammetric-applications-for-cultural-heritage/" ]
+      },
+  }
+    },       
   "SpatialReferenceElement-spatialReferenceLineType-archaeoDox": {
     "createdBy": "",
     "creationDate": "",

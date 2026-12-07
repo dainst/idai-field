@@ -103,6 +103,10 @@ defmodule FieldPublication.Publication.Document do
     nil
   end
 
+  def reject_relations(%__MODULE__{relations: relations} = _doc, reject) when is_list(reject) do
+    Enum.reject(relations, fn %RelationGroup{name: name} -> name in reject end)
+  end
+
   def from_map(map) when is_map(map) do
     %__MODULE__{
       id: map["id"],

@@ -124,9 +124,18 @@ export default class PreviewOverlay {
             return list;
         }
 
-        for (let feature of features) {
-            if (validFeature(feature))
-                list.appendChild(this.renderPreviewIcon(feature));
+        let groupedFeatures = {}
+
+        for (const feature of features) {
+            const category = feature.getProperties().category;
+            if (category in groupedFeatures) {
+                groupedFeatures[category].push(feature)
+            } else {
+                groupedFeatures[category] = [feature]
+            }
+        }
+        for (const key in groupedFeatures) {
+            list.appendChild(this.renderPreviewGroup(groupedFeatures[key]))
         }
 
         container.appendChild(list);
@@ -154,63 +163,88 @@ export default class PreviewOverlay {
         return container;
     }
 
+    private renderPreviewGroup(features: FeatureLike[]) {
+
+        const color = features[0].getProperties().color;
+        const category = features[0].getProperties().category;
+        const categoryLabels = features[0].getProperties().labels;
+
+        const groupContainer = document.createElement("div");
+
+        groupContainer.style.maxWidth = `${this.hook.el.clientWidth * 0.5 - 10}px`;
+
+        for (let i=0; i< features.length; i++) {
+            const featureContainer = document.createElement("div")
+            const isFirst = (i == 0);
+            const isLast = (i == features.length - 1)
+
+            const marginTop = isFirst ? "mt-4" : "mt-0.5"
+            featureContainer.classList.add("relative", "group", marginTop)
+
+            const backgroundContainer = document.createElement("div");
+            backgroundContainer.classList.add("flex")
+            if (isLast) backgroundContainer.classList.add("rounded-bl");
+            backgroundContainer.style.background = `hsl(from ${color} h calc(s * 0.5) l)`
+            backgroundContainer.appendChild(this.renderPreviewIcon(features[i]))
+
+
+            const categoryHeadingLink = document.createElement("a");
+            categoryHeadingLink.classList.add("w-full", "-top-3", "z-100", "absolute", "suppress-link-styling", "rounded-tr", "rounded-tl", "cursor-pointer")
+            if(!isFirst) categoryHeadingLink.classList.add("hidden", "group-hover:block")
+
+            categoryHeadingLink.style.background = `hsl(from ${color} h calc(s * 0.5) l)`
+
+            const url = `/projects/search/${this.projectKey}/${this.projectDraftDate}?filters[category]=${category}`
+
+
+            const hook = this.hook;
+            categoryHeadingLink.addEventListener("click", function (event) {
+                return hook.js().navigate(url);
+            });
+
+            categoryHeadingLink.addEventListener("touchend", function (event) {
+                return hook.js().navigate(url);
+            });
+
+            const categoryHeadingText = document.createElement("div");
+            categoryHeadingText.classList.add("ml-3", "font-bold", "text-sm", "pl-2", "bg-white/80", "hover:bg-white/70")
+            categoryHeadingText.style.color = `hsl(from ${color} h calc(s * 0.5) l)`
+
+            categoryHeadingText.appendChild(
+                document.createTextNode(
+                    `${pickTranslation(categoryLabels, this.language)}`,
+                ),
+            );
+
+            categoryHeadingLink.appendChild(categoryHeadingText);
+            backgroundContainer.appendChild(categoryHeadingLink)
+
+            featureContainer.appendChild(backgroundContainer);
+            groupContainer.appendChild(featureContainer);
+        }
+        return groupContainer;
+    }
+
     private renderPreviewIcon(feature: FeatureLike) {
         const properties = feature.getProperties();
 
-        const preview = document.createElement("div");
-        preview.classList.add("border", "border-black", "flex");
-
-        preview.style.maxWidth = `${this.hook.el.clientWidth * 0.5 - 10}px`;
-
-        const categoryLabel = document.createElement("div");
-        categoryLabel.classList.add(
-            "h-full",
-            "bg-white/60",
-            "p-1",
-            "font-thin",
-        );
-
-        categoryLabel.appendChild(
-            document.createTextNode(
-                `${pickTranslation(properties.labels, this.language)}`,
-            ),
-        );
-
-        const CategoryMetadata = document.createElement("div");
-        CategoryMetadata.classList.add("pl-2", "text-black");
-        CategoryMetadata.style.background = `hsl(from ${properties.color} h calc(s * 0.5) l)`;
-
-        CategoryMetadata.appendChild(categoryLabel);
-
-        const documentInfo = document.createElement("div");
+        const documentInfo = document.createElement("a");
         documentInfo.classList.add(
             "document-info",
+            "ml-3",
+            "bg-white/95",
+            "hover:bg-white/80",
             "grow",
-            "p-1",
-            "h-full",
-            "bg-white",
+            "overflow-hidden" ,
+            "text-ellipsis",
+            "suppress-link-styling",
             "cursor-pointer",
+            "p-3",
         );
 
         let documentInfoText = properties.identifier;
 
         documentInfo.appendChild(document.createTextNode(documentInfoText));
-
-        if (
-            properties.description &&
-            Object.keys(properties.description).length > 0
-        ) {
-            const documentDescription = document.createElement("span");
-            documentDescription.classList.add("font-light");
-
-            documentDescription.appendChild(
-                document.createTextNode(
-                    ` ${pickTranslation(properties.description, this.language)}`,
-                ),
-            );
-
-            documentInfo.appendChild(documentDescription);
-        }
 
         let url = `/projects/${this.projectKey}/${this.projectDraftDate}/${properties.uuid}`;
 
@@ -224,10 +258,26 @@ export default class PreviewOverlay {
             return hook.js().navigate(url);
         });
 
-        preview.appendChild(CategoryMetadata);
-        preview.appendChild(documentInfo);
+        documentInfo.addEventListener("touchend", function (event) {
+            return hook.js().navigate(url);
+        });
 
-        return preview;
+        if (
+            properties.description &&
+            Object.keys(properties.description).length > 0
+        ) {
+            const documentDescription = document.createElement("div");
+            documentDescription.classList.add("text-sm", "font-light");
+
+            documentDescription.appendChild(
+                document.createTextNode(
+                    ` ${pickTranslation(properties.description, this.language)}`,
+                ),
+            );
+
+            documentInfo.appendChild(documentDescription);
+        }
+        return documentInfo;
     }
 }
 

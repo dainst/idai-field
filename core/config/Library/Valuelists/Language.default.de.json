@@ -5539,16 +5539,20 @@
   "SpatialReferenceElement-spatialReferenceElementType-default": {
     "values": {
       "Nivellement": {
-        "label": "Nivellement"
+        "label": "Nivellement",
+        "description": Vermessungsverfahren zur Bestimmung von Höhenunterschieden und Höhenlagen bezogen auf ein festgelegtes Höhenniveau
       },
       "Hauptmesspunkt": {
-        "label": "Hauptmesspunkt"
+        "label": "Hauptmesspunkt",
+        "description": Ein übergeordneter, eindeutig identifizierbarer Vermessungs- bzw. Bezugspunkt, von dem aus weitere Messungen erfolgen können
       },
       "Zeichnungsreferenzpunkt": {
-        "label": "Zeichnungsreferenzpunkt"
+        "label": "Zeichnungsreferenzpunkt",
+        "description": Ein festgelegter geometrischer Bezugspunkt, der als räumliche Referenz für die Orientierung/Ausrichtung oder Verknüpfung von Zeichnungen und Plänen dient
       },
       "Fotogrammetriepunkt": {
-        "label": "Fotogrammetriepunkt"
+        "label": "Fotogrammetriepunkt",
+        "description": Ein in fotografischen Aufnahmen eindeutig identifizierbarer Punkt, der zur räumlichen Auswertung/Orientierung des fotografierten Objekts verwendet wird
       }
     }
   },

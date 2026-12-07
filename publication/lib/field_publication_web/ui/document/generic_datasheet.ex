@@ -51,6 +51,14 @@ defmodule FieldPublicationWeb.Presentation.Document.GenericDatasheet do
             Data <.icon class="text-black/40 font-bold" name="hero-table-cells" />
           </:heading_block>
           <:content_block>
+            <% type_relation =
+              Enum.find(@doc.relations, fn %RelationGroup{name: relation_name} ->
+                relation_name == "isInstanceOf"
+              end) %>
+            <.grouped_document_links
+              docs={type_relation.docs}
+              image_count={10}
+            />
             <%= for %FieldGroup{} = group <- @doc.groups do %>
               <.render_field_group group={group} publication={@publication} />
             <% end %>
@@ -59,7 +67,7 @@ defmodule FieldPublicationWeb.Presentation.Document.GenericDatasheet do
 
         <%= for other_relation <- Enum.reject(
           @doc.relations,
-          fn %RelationGroup{name: relation_name} -> relation_name in ["isDepictedIn", "hasDefaultMapLayer", "hasMapLayer"] end
+          fn %RelationGroup{name: relation_name} -> relation_name in ["isDepictedIn", "hasDefaultMapLayer", "hasMapLayer", "isInstanceOf"] end
           )  do %>
           <.toggle_section section_id={"relations_section_#{other_relation.name}"}>
             <:heading_block>

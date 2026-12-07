@@ -3038,7 +3038,9 @@
         "https://www.iso.org/standard/87647.html" ]
       },
       "Zeichnungsreferenzpunkt": {
-        "references": 
+        "references": [
+          "https://historicengland.org.uk/research/methods/archaeology/archaeological-archives/adapt-tookit/",
+          "https://doi.org/10.1080/15420353.2024.2399714" ]
       },
       "Fotogrammetriepunkt": {
          "semanticReferences"[ {

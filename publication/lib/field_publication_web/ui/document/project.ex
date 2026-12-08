@@ -15,6 +15,7 @@ defmodule FieldPublicationWeb.Presentation.Document.Project do
 
   alias FieldPublicationWeb.UI.Components.{
     LanguageSelection,
+    WorldMap,
     PublicationMap
   }
 
@@ -27,6 +28,13 @@ defmodule FieldPublicationWeb.Presentation.Document.Project do
   def render(assigns) do
     ~H"""
     <div>
+      <.live_component
+        module={WorldMap}
+        id="project_world_map"
+        style="width:100%; height:200px"
+        publications={[@publication]}
+      />
+
       <% depicted_in = Document.get_relation(@doc, "isDepictedIn") %>
       <%= if depicted_in != [] do %>
         <div class="pt-4 pb-4 w-full gap-2 flex flex-row justify-center overflow-x-auto">

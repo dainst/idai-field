@@ -174,7 +174,7 @@ export default getWorldMapHook = () => {
                     height: icon_dimension,
                     anchorXUnits: "fraction",
                     anchorYUnits: "pixels",
-                    src: "images/map-pin.svg",
+                    src: "/images/map-pin.svg",
                 }),
             });
         },

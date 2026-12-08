@@ -27,7 +27,8 @@ defmodule FieldPublicationWeb.UI.Components.WorldMap do
   def update(%{id: id, publications: projects} = assigns, socket) do
     assigns = set_defaults(assigns)
 
-    %{color_scheme: %{primary: primary, primary_hover: primary_hover}} = ApplicationSettings.get()
+    %{color_scheme: %{primary: primary, primary_hover: primary_hover}} =
+      ApplicationSettings.get()
 
     features =
       Enum.map(projects, &create_home_marker/1)

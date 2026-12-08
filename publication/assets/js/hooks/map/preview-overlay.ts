@@ -16,6 +16,7 @@ export default class PreviewOverlay {
     fullscreen: boolean;
     language: string;
     isPinned: boolean;
+    touchMoveActive: boolean;
 
     constructor(
         hook: ViewHook,
@@ -35,6 +36,7 @@ export default class PreviewOverlay {
         this.language = language;
 
         this.isPinned = false;
+        this.touchMoveActive = false;
 
         this.overlay = new Overlay({
             element: container,
@@ -196,15 +198,7 @@ export default class PreviewOverlay {
 
             const url = `/projects/search/${this.projectKey}/${this.projectDraftDate}?filters[category]=${category}`
 
-
-            const hook = this.hook;
-            categoryHeadingLink.addEventListener("click", function (event) {
-                return hook.js().navigate(url);
-            });
-
-            categoryHeadingLink.addEventListener("touchend", function (event) {
-                return hook.js().navigate(url);
-            });
+            this.add_click_and_touch_navigation(categoryHeadingLink, url);
 
             const categoryHeadingText = document.createElement("div");
             categoryHeadingText.classList.add("ml-3", "font-bold", "text-sm", "pl-2", "bg-white/80", "hover:bg-white/70")
@@ -252,15 +246,7 @@ export default class PreviewOverlay {
             url = `/projects/${this.projectKey}/${this.projectDraftDate}/${properties.uuid}/map`;
         }
 
-        const hook = this.hook;
-
-        documentInfo.addEventListener("click", function (event) {
-            return hook.js().navigate(url);
-        });
-
-        documentInfo.addEventListener("touchend", function (event) {
-            return hook.js().navigate(url);
-        });
+        this.add_click_and_touch_navigation(documentInfo, url)
 
         if (
             properties.description &&
@@ -278,6 +264,27 @@ export default class PreviewOverlay {
             documentInfo.appendChild(documentDescription);
         }
         return documentInfo;
+    }
+
+    private add_click_and_touch_navigation(element: Element, url: string) {
+        const _this = this;
+
+        element.addEventListener("click", function (event) {
+            return _this.hook.js().navigate(url);
+        });
+
+        element.addEventListener("touchmove", function (event) {
+            _this.touchMoveActive = true;
+        });
+
+        element.addEventListener("touchend", function (event) {
+            if (!_this.touchMoveActive) {
+                // We do not want to navigate if the user swiped and let go. Only
+                // navigate if there was no touchmove event registered before.
+                return _this.hook.js().navigate(url);
+            }
+            _this.touchMoveActive = false;
+        });
     }
 }
 

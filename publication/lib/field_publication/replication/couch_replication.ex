@@ -164,7 +164,7 @@ defmodule FieldPublication.Replication.CouchReplication do
         Replication.persisted_log(
           publication,
           :error,
-          "Experienced error while replicating documents, stopping replication."
+          "Experienced error while replicating documents, stopping replication: #{inspect(error)}"
         )
 
         {:error, error}

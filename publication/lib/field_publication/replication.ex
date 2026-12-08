@@ -97,7 +97,7 @@ defmodule FieldPublication.Replication do
             {:ok, :connection_successful}
         end
 
-      {:error, %Mint.TransportError{reason: reason}} ->
+      {:error, %Finch.TransportError{reason: reason}} ->
         # Unable to establish any connection. Create an appropriate changeset for displaying error messages.
         ReplicationInput.get_connection_error_changeset(input, reason)
 

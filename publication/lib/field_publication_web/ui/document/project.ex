@@ -28,7 +28,7 @@ defmodule FieldPublicationWeb.Presentation.Document.Project do
     ~H"""
     <div>
       <% depicted_in = Document.get_relation(@doc, "isDepictedIn") %>
-      <%= if depicted_in != nil do %>
+      <%= if depicted_in != [] do %>
         <div class="pt-4 pb-4 w-full gap-2 flex flex-row justify-center overflow-x-auto">
           <%= for %Document{} = doc <- depicted_in.docs do %>
             <.link

@@ -21,7 +21,7 @@ defmodule FieldPublicationWeb.Presentation.Document.GenericDatasheet do
     <div class="flex flex-col lg:flex-row">
       <div class={if @live_action == :maximized, do: "lg:basis-1/4", else: "lg:basis-2/3"}>
         <% depicted_in = Document.get_relation(@doc, "isDepictedIn") %>
-        <%= if depicted_in do %>
+        <%= if depicted_in != [] do %>
           <.toggle_section section_id="image-list">
             <:heading_block>
               <.relation_heading relation={depicted_in} />
@@ -52,6 +52,7 @@ defmodule FieldPublicationWeb.Presentation.Document.GenericDatasheet do
           <:content_block>
             <% type_relation = Document.get_relation(@doc, "isInstanceOf") %>
             <.grouped_document_links
+              :if={type_relation != []}
               docs={type_relation.docs}
               image_count={10}
             />

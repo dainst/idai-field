@@ -94,13 +94,17 @@ defmodule FieldPublication.Publication.Document do
   end
 
   def get_relation(%__MODULE__{relations: relations} = _doc, name) when is_binary(name) do
-    Enum.find(relations, fn relation ->
-      relation.name == name
-    end)
+    Enum.find(
+      relations,
+      [],
+      fn relation ->
+        relation.name == name
+      end
+    )
   end
 
   def get_relation(_, _) do
-    nil
+    []
   end
 
   def reject_relations(%__MODULE__{relations: relations} = _doc, reject) when is_list(reject) do

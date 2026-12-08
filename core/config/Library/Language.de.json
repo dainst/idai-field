@@ -1269,10 +1269,12 @@
       "label": "Räumliches Bezugselement",
       "fields": {
         "spatialReferenceElementType": {
-          "label": "Art des räumlichen Bezugselements"
+          "label": "Art des räumlichen Bezugselements",
+          "description": "Gibt an, auf welcher Grundlage bzw. durch welche Art von Bezugspunkt die räumliche Lage bestimmt oder referenziert wird"
         },
         "hasUncertainGeometry": {
-          "label": "Unsichere Geometrie"
+          "label": "Unsichere Geometrie",
+          "description": "Kann die räumliche Lage/Orientierung geometrisch eindeutig oder mit ausreichender Genauigkeit bestimmt werden?"
         }
       }
     },

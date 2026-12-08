@@ -1746,10 +1746,12 @@
       "label": "Spatial reference element",
       "fields": {
         "hasUncertainGeometry": {
-          "label": "Uncertain geometry"
+          "label": "Uncertain geometry",
+          "description": "Can the spatial location/orientation be determined with sufficient accuracy?"
         },
         "spatialReferenceElementType": {
-          "label": "Type of spatial reference element"
+          "label": "Type of spatial reference element",
+          "description": "Indicates the type of reference used to determine a spatial location"
         }
       }
     }

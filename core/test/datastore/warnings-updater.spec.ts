@@ -130,7 +130,8 @@ describe('WarningsUpdater', () => {
         const documents = [
             createDocument('1'),
             createDocument('2'),
-            createDocument('3')
+            createDocument('3'),
+            createDocument('4')
         ];
         documents[0]._conflicts = ['123'];
         documents[0].resource.identifier = '1;';
@@ -146,12 +147,19 @@ describe('WarningsUpdater', () => {
         delete documents[1].resource.category;
 
         documents[2].resource.identifier = 'C3';
-        documents[2].resource.number = 1;
         documents[2].resource.mandatoryField = 'text';
         documents[2].resource.relations.mandatoryRelation = ['C2'];
         documents[2].resource.state = 'completed';
         documents[2].resource.date = { value: '01.01.1990', isRange: false };
-        documents[2].resource.geometry = {
+        documents[2].resource.geometry = { type: 'Polygon', coordinates: [1.0, 2.0] };
+
+        documents[3].resource.identifier = 'C4';
+        documents[3].resource.number = 1;
+        documents[3].resource.mandatoryField = 'text';
+        documents[3].resource.relations.mandatoryRelation = ['C2'];
+        documents[3].resource.state = 'completed';
+        documents[3].resource.date = { value: '01.01.1990', isRange: false };
+        documents[3].resource.geometry = {
             type: 'Polygon',
             coordinates: [[[10.5, 25.3], [10.7, 25.4], [11.5, 26.6], [10.5, 25.3]]]
         };
@@ -161,6 +169,7 @@ describe('WarningsUpdater', () => {
         WarningsUpdater.updateIndexIndependentWarnings(documents[0], mockProjectConfiguration);
         WarningsUpdater.updateIndexIndependentWarnings(documents[1], mockProjectConfiguration);
         WarningsUpdater.updateIndexIndependentWarnings(documents[2], mockProjectConfiguration);
+        WarningsUpdater.updateIndexIndependentWarnings(documents[3], mockProjectConfiguration);
         
         expect(documents[0].warnings).toEqual({
             unconfiguredFields: ['unconfiguredField', 'unconfiguredRelation'],
@@ -181,7 +190,15 @@ describe('WarningsUpdater', () => {
             unallowedCharacterFields: [],
             unconfiguredCategory: true
         });
-        expect(documents[2].warnings).toBeUndefined();
+        expect(documents[2].warnings).toEqual({
+            unconfiguredFields: [],
+            invalidFields: [],
+            missingMandatoryFields: [],
+            unfulfilledConditionFields: [],
+            unallowedCharacterFields: [],
+            invalidGeometry: true
+        });
+        expect(documents[3].warnings).toBeUndefined();
     });
 
     

@@ -315,6 +315,10 @@ export class AppComponent {
             $localize `:@@util.warnings.unallowedGeometryType:Nicht erlaubter Geometrietyp`
         );
         this.utilTranslations.addTranslation(
+            'warnings.invalidGeometry',
+            $localize `:@@util.warnings.invalidGeometry:Ungültige Geometrie`
+        );
+        this.utilTranslations.addTranslation(
             'inventoryRegister',
             $localize `:@@util.inventoryRegister:Inventarverzeichnis`
         );

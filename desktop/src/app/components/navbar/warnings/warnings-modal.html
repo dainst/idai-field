@@ -128,6 +128,10 @@
                               i18n="@@navbar.taskbar.warnings.sectionTitle.unallowedGeometryType">
                             Nicht erlaubter Geometrietyp <b>{{section.geometryTypeLabel}}</b>
                         </span>
+                        <span *ngIf="section.type === 'invalidGeometry'"
+                              i18n="@@navbar.taskbar.warnings.sectionTitle.invalidGeometry">
+                            Ungültige <b>Geometrie</b>
+                        </span>
                     </span>
                 </div>
                 <div class="card-block">
@@ -263,6 +267,10 @@
                             Geometrien des Typs <i>{{section.geometryTypeLabel}}</i> sind für Ressourcen der Kategorie
                             <i>{{getCategoryLabel(section)}}</i> nicht erlaubt.
                         </span>
+                        <span *ngIf="section.type === 'invalidGeometry'"
+                            i18n="@@navbar.taskbar.warnings.info.invalidGeometry">
+                            Die eingetragene Geometrie enthält keine gültigen Koordinaten des Typs <i>{{section.geometryTypeLabel}}</i>.
+                        </span>
                     </div>
                     <div *ngIf="section.type === 'unfulfilledConditionFields'" class="data-info">
                         <div><b i18n="@@navbar.taskbar.warnings.condition">Bedingung für Anzeige des Feldes:</b></div>
@@ -326,7 +334,7 @@
                             || section.type === 'unallowedCharacterFields' || section.type === 'invalidRelationTargets'
                             || section.type === 'missingIdentifierPrefix' || section.type === 'outliers'
                             || section.type === 'nonUniqueIdentifier' || section.type === 'invalidProcessState'
-                            || section.type === 'unallowedGeometryType'">
+                            || section.type === 'unallowedGeometryType' || section.type === 'invalidGeometry'">
                         <button class="btn btn-primary edit-button"
                                 (click)="openDoceditModal(section)">
                             <span class="mdi mdi-pencil"></span>

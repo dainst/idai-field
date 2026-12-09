@@ -636,7 +636,7 @@ export class WarningsModalComponent extends ContextMenuProvider {
             section.fieldName = Resource.IDENTIFIER;
         } else if (type === 'invalidProcessState') {
             section.fieldName = 'state';
-        } else if (type === 'unallowedGeometryType') {
+        } else if (type === 'unallowedGeometryType' || type == 'invalidGeometry') {
             section.fieldName = FieldResource.GEOMETRY;
         } else if (fieldName) {
             section.fieldName = fieldName;
@@ -676,7 +676,7 @@ export class WarningsModalComponent extends ContextMenuProvider {
             section.conditionValuesLabel = await this.generateConditionValuesLabel(condition, section.category);
         }
 
-        if (type === 'unallowedGeometryType') {
+        if (type === 'unallowedGeometryType' || type == 'invalidGeometry') {
             section.geometryTypeLabel = this.utilTranslations.getTranslation(
                 'geometry.' + document.resource.geometry.type
             );

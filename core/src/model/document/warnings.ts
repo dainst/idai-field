@@ -18,6 +18,7 @@ export type WarningType = 'unconfiguredCategory'
     |'missingOrInvalidParent'
     |'invalidProcessState'
     |'unallowedGeometryType'
+    |'invalidGeometry'
 
 
 export interface Warnings {
@@ -39,6 +40,7 @@ export interface Warnings {
     missingOrInvalidParent?: boolean;
     invalidProcessState?: boolean;
     unallowedGeometryType?: boolean;
+    invalidGeometry?: boolean;
 }
 
 
@@ -79,7 +81,8 @@ export module Warnings {
             || warnings.resourceLimitExceeded
             || warnings.missingOrInvalidParent
             || warnings.invalidProcessState
-            || warnings.unallowedGeometryType;
+            || warnings.unallowedGeometryType
+            || warnings.invalidGeometry;
     }
 
 

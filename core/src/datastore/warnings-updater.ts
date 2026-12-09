@@ -18,6 +18,7 @@ import { Relation } from '../model/configuration/relation';
 import { ProcessResource } from '../model/document/process-resource';
 import { ProjectConfiguration } from '../services/project-configuration';
 import { Condition } from '../model/configuration/condition';
+import { FieldGeometry } from '../model/document/field-geometry';
 
 
 /**
@@ -525,9 +526,13 @@ export module WarningsUpdater {
                 warnings.unallowedCharacterFields.push(fieldName);
             }
 
-            if (field.inputType === Field.InputType.GEOMETRY && field.geometryTypes
-                    && !field.geometryTypes.includes(fieldContent.type)) {
-                warnings.unallowedGeometryType = true;
+            if (field.inputType === Field.InputType.GEOMETRY) {
+                if (field.geometryTypes && !field.geometryTypes.includes(fieldContent?.type)) {
+                    warnings.unallowedGeometryType = true;
+                }
+                if (!FieldGeometry.isValid(fieldContent)) {
+                    warnings.invalidGeometry = true;
+                }
             }
         }
     }

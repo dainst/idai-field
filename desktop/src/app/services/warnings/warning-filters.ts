@@ -125,6 +125,12 @@ export module WarningFilters {
                 constraintName: 'unallowedGeometryType:exist',
                 count: 0,
                 type: 'unallowedGeometryType'
+            },
+            {
+                label: translations.getTranslation('warnings.invalidGeometry'),
+                constraintName: 'invalidGeometry:exist',
+                count: 0,
+                type: 'invalidGeometry'
             }
         ];
 

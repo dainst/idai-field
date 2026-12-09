@@ -667,8 +667,7 @@
               }
             }
           },
-          "identifierPrefix": "R",
-          "color": "#ff00ff"
+          "identifierPrefix": "R"
         },
         "Image:archaeoDox": {
           "hidden": [],

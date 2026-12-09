@@ -93,36 +93,11 @@ export module GeoJsonExporter {
 
     function getGeometry(document: FieldDocument): GeometryObject {
 
-        return {
-            type: (document.resource.geometry as FieldGeometry).type,
-            coordinates: getCoordinates(document.resource.geometry as FieldGeometry)
-        };
+        const geometry: FieldGeometry = ObjectUtils.jsonClone(document.resource.geometry);
+        FieldGeometry.closeRings(geometry);
+
+        return geometry;
     }
-
-
-    function getCoordinates(geometry: FieldGeometry): any {
-
-        const coordinates: any = ObjectUtils.jsonClone(geometry.coordinates);
-
-        if (geometry.type === 'Polygon') {
-            closeRings(coordinates);
-        } else if (geometry.type === 'MultiPolygon') {
-            coordinates.forEach(closeRings);
-        }
-
-        return coordinates;
-    }
-
-
-    function closeRings(polygonCoordinates: number[][][]) {
-
-        polygonCoordinates.forEach(ring => {
-           if (ring[0][0] !== ring[ring.length - 1][0] || ring[0][1] !== ring[ring.length - 1][1]) {
-               ring.push([ring[0][0], ring[0][1]]);
-           }
-        });
-    }
-
 
     function getProperties(document: FieldDocument, explodeShortDescription: boolean): any {
 

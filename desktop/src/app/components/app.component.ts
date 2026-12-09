@@ -311,6 +311,10 @@ export class AppComponent {
             $localize `:@@util.warnings.invalidProcessState:Ungültiger Status`
         );
         this.utilTranslations.addTranslation(
+            'warnings.unallowedGeometryType',
+            $localize `:@@util.warnings.unallowedGeometryType:Nicht erlaubter Geometrietyp`
+        );
+        this.utilTranslations.addTranslation(
             'inventoryRegister',
             $localize `:@@util.inventoryRegister:Inventarverzeichnis`
         );

@@ -2373,6 +2373,15 @@ Die Geometrie der Ressource entspricht keinem Geometrietyp, der für die entspre
 * Button *Bearbeiten*: Öffnen Sie den Ressourceneditor, um die Geometrie anzupassen und einen erlaubten Geometrietyp zu wählen.
 * Bearbeiten Sie das Feld *Geometrie* der entsprechenden Kategorie im Konfigurationseditor und wählen Sie den Geometrietyp der Ressource dabei als erlaubten Geometrietyp aus.
 
+### Ungültige Geometrie
+Für die Geometrie der Ressource sind Koordinaten angegeben, die für den gewählten Geometrietyp ungültig sind.
+
+#### Mögliche Ursachen
+* Die ungültige Geometrie wurde mit einer veralteten Version von Field Desktop aus einer GeoJSON-Datei oder einem Shapefile importiert.
+
+#### Mögliche Lösungen
+* Button *Bearbeiten*: Öffnen Sie den Ressourceneditor, um die Koordinaten der Geometrie anzupassen.
+
 ### Ressourcenlimit überschritten
 Es existieren mehr Ressourcen einer Kategorie, als das für diese Kategorie konfigurierte Ressourcenlimit erlaubt.
 

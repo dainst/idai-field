@@ -2366,6 +2366,15 @@ The geometry of the resource does not correspond to a geometry type that is allo
 * Button *Edit*: Open the resource editor to adjust the geometry and select an allowed geometry type.
 * Edit the field *Geometry* of the corresponding category in the configuration editor and select the geometry type of the resource as an allowed geometry type.
 
+### Invalid geometry
+Coordinates have been specified for the geometry of the resource which are invalid for the selected geometry type.
+
+#### Possible causes
+* The invalid geometry was imported from a GeoJSON file or Shapefile with an outdated version of Field Desktop.
+
+#### Possible solutions
+* Button *Edit*: Open the resource editor to adjust the geometry’s coordinates.
+
 ### Resource limit exceeded
 There are more resources of a particular category than the resource limit configured for this category allows.
 

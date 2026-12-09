@@ -40,6 +40,90 @@ export module FieldGeometry {
     }
 
 
+    export function isValid(geometry: FieldGeometry): boolean {
+
+        if (!geometry) return false;
+        if (!geometry.type) return false;
+        if (!geometry.coordinates) return false;
+
+        switch(geometry.type) {
+            case 'Point':
+                return validatePointCoordinates(geometry.coordinates);
+            case 'MultiPoint':
+                return validateMultiPointCoordinates(geometry.coordinates);
+            case 'LineString':
+                return validatePolylineCoordinates(geometry.coordinates);
+            case 'MultiLineString':
+                return validateMultiPolylineCoordinates(geometry.coordinates);
+            case 'Polygon':
+                return validatePolygonCoordinates(geometry.coordinates);
+            case 'MultiPolygon':
+                return validateMultiPolygonCoordinates(geometry.coordinates);
+            default:
+                return false;
+        }
+    }
+
+
+    function validatePointCoordinates(coordinates: number[]): boolean {
+
+        if (!isArray(coordinates) || coordinates.length < 2 || coordinates.length > 3) return false;
+        if (isNaN(coordinates[0])) return false;
+        if (isNaN(coordinates[1])) return false;
+        if (coordinates.length === 3 && isNaN(coordinates[2])) return false;
+
+        return true;
+    }
+
+
+    function validateMultiPointCoordinates(coordinates: number[][]): boolean {
+
+        return isArray(coordinates)
+            && coordinates.length !== 0
+            && coordinates.every(validatePointCoordinates);
+    }
+
+
+    function validatePolylineCoordinates(coordinates: number[][]): boolean {
+
+        return isArray(coordinates)
+            && coordinates.length >= 2
+            && coordinates.every(validatePointCoordinates);
+    }
+
+
+    function validateMultiPolylineCoordinates(coordinates: number[][][]): boolean {
+
+        return isArray(coordinates)
+            && coordinates.length !== 0
+            && coordinates.every(validatePolylineCoordinates);
+    }
+
+
+    function validatePolygonCoordinates(coordinates: number[][][]): boolean {
+
+        if (!isArray(coordinates) || coordinates.length === 0) return false;
+
+        for (let i in coordinates) {
+            if (!isArray(coordinates[i]) || coordinates[i].length < 3) return false;
+
+            for (let j in coordinates[i]) {
+                if (!validatePointCoordinates(coordinates[i][j])) return false;
+            }
+        }
+
+        return true;
+    }
+
+
+    function validateMultiPolygonCoordinates(coordinates: number[][][][]): boolean {
+
+        return isArray(coordinates)
+            && coordinates.length !== 0
+            && coordinates.every(validatePolygonCoordinates);
+    }
+
+
     function closeMultiPolygonRings(coordinates: number[][][][]) {
 
         if (!isArray(coordinates)) return;

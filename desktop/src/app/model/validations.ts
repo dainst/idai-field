@@ -636,65 +636,6 @@ export module Validations {
     }
 
 
-    export function validatePointCoordinates(coordinates: number[]): boolean {
-
-        if (!isArray(coordinates) || coordinates.length < 2 || coordinates.length > 3) return false;
-        if (isNaN(coordinates[0])) return false;
-        if (isNaN(coordinates[1])) return false;
-        if (coordinates.length === 3 && isNaN(coordinates[2])) return false;
-
-        return true;
-    }
-
-
-    export function validateMultiPointCoordinates(coordinates: number[][]): boolean {
-
-        return isArray(coordinates)
-            && coordinates.length !== 0
-            && coordinates.every(validatePointCoordinates);
-    }
-
-
-    export function validatePolylineCoordinates(coordinates: number[][]): boolean {
-
-        return isArray(coordinates)
-            && coordinates.length >= 2
-            && coordinates.every(validatePointCoordinates);
-    }
-
-
-    export function validateMultiPolylineCoordinates(coordinates: number[][][]): boolean {
-
-        return isArray(coordinates)
-            && coordinates.length !== 0
-            && coordinates.every(validatePolylineCoordinates);
-    }
-
-
-    export function validatePolygonCoordinates(coordinates: number[][][]): boolean {
-
-        if (!isArray(coordinates) || coordinates.length === 0) return false;
-
-        for (let i in coordinates) {
-            if (!isArray(coordinates[i]) || coordinates[i].length < 3) return false;
-
-            for (let j in coordinates[i]) {
-                if (!validatePointCoordinates(coordinates[i][j])) return false;
-            }
-        }
-
-        return true;
-    }
-
-
-    export function validateMultiPolygonCoordinates(coordinates: number[][][][]): boolean {
-
-        return isArray(coordinates)
-            && coordinates.length !== 0
-            && coordinates.every(validatePolygonCoordinates);
-    }
-
-
     export function validateDropdownRangeFields(resource: Resource|NewResource,
                                                 projectConfiguration: ProjectConfiguration): string[] {
 
@@ -753,44 +694,14 @@ export module Validations {
     function validateGeometryStructure(geometry: FieldGeometry): string[]|null {
 
         if (!geometry) return null;
-
         if (!geometry.type) return [ValidationErrors.MISSING_GEOMETRY_TYPE];
         if (!geometry.coordinates) return [ValidationErrors.MISSING_COORDINATES];
 
-        switch(geometry.type) {
-            case 'Point':
-                if (!Validations.validatePointCoordinates(geometry.coordinates)) {
-                    return [ValidationErrors.INVALID_COORDINATES, 'Point'];
-                }
-                break;
-            case 'MultiPoint':
-                if (!Validations.validateMultiPointCoordinates(geometry.coordinates)) {
-                    return [ValidationErrors.INVALID_COORDINATES, 'MultiPoint'];
-                }
-                break;
-            case 'LineString':
-                if (!Validations.validatePolylineCoordinates(geometry.coordinates)) {
-                    return [ValidationErrors.INVALID_COORDINATES, 'LineString'];
-                }
-                break;
-            case 'MultiLineString':
-                if (!Validations.validateMultiPolylineCoordinates(geometry.coordinates)) {
-                    return [ValidationErrors.INVALID_COORDINATES, 'MultiLineString'];
-                }
-                break;
-            case 'Polygon':
-                if (!Validations.validatePolygonCoordinates(geometry.coordinates)) {
-                    return [ValidationErrors.INVALID_COORDINATES, 'Polygon'];
-                }
-                break;
-            case 'MultiPolygon':
-                if (!Validations.validateMultiPolygonCoordinates(geometry.coordinates)) {
-                    return [ValidationErrors.INVALID_COORDINATES, 'MultiPolygon'];
-                }
-                break;
-            default:
-                return [ValidationErrors.UNSUPPORTED_GEOMETRY_TYPE, geometry.type];
+        if (!FieldGeometry.getAvailableGeometryTypes().includes(geometry.type)) {
+            return [ValidationErrors.UNSUPPORTED_GEOMETRY_TYPE, geometry.type];
         }
+
+        if (!FieldGeometry.isValid(geometry)) return [ValidationErrors.INVALID_COORDINATES, geometry.type];
 
         return null;
     }

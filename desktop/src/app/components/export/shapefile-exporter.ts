@@ -1,6 +1,6 @@
 import { Datastore, Document, FieldGeometryType } from 'idai-field-core';
 import { M } from '../messages/m';
-import { GeoJsonExporter } from './geojson-exporter';
+import { GeoJsonExporter, GeoJsonExportResult } from './geojson-exporter';
 
 const remote = window.require('@electron/remote');
 const ipcRenderer = window.require('electron')?.ipcRenderer;
@@ -28,16 +28,23 @@ const TEMP_DIRECTORY_PATH: string = remote.getGlobal('appDataPath') + '/gdal/';
  */
 export module ShapefileExporter {
 
+    /**
+     * @returns identifiers of resources that could not be exported due to invalid geometries
+     */
     export async function performExport(datastore: Datastore, projectDocument: Document, outputFilePath: string,
-                                        operationId: string) {
+                                        operationId: string): Promise<string[]> {
 
         const timestamp: string = '_' + Date.now();
         const shapefileDirectoryPath: string = TEMP_DIRECTORY_PATH + '/' + timestamp + '/';
         const epsgCode: string|undefined = getEPSGCode(projectDocument);
 
+        let skippedResourceIdentifiers: string[] = [];
+
         try {
             for (let type of SHAPEFILE_TYPES) {
-                await buildShapefile(type, timestamp, operationId, datastore, epsgCode);
+                skippedResourceIdentifiers = skippedResourceIdentifiers.concat(
+                    await buildShapefile(type, timestamp, operationId, datastore, epsgCode)
+                );
             }
 
             fs.mkdirSync(shapefileDirectoryPath);
@@ -55,14 +62,18 @@ export module ShapefileExporter {
         } finally {
             fs.rmSync(shapefileDirectoryPath, { recursive: true });
         }
+
+        return skippedResourceIdentifiers;
     }
 
 
     async function buildShapefile(type: ShapefileType, timestamp: string, operationId: string, datastore: Datastore,
-                                  epsgCode: string) {
+                                  epsgCode: string): Promise<string[]> {
 
         const geoJsonFilePath: string = TEMP_DIRECTORY_PATH + type.fileName + '.geojson';
-        await GeoJsonExporter.performExport(datastore, operationId, geoJsonFilePath, false, true, type.geometryTypes);
+        const result: GeoJsonExportResult = await GeoJsonExporter.performExport(
+            datastore, operationId, geoJsonFilePath, false, true, type.geometryTypes
+        );
 
         await ipcRenderer.invoke(
             'ogr2ogr',
@@ -72,6 +83,8 @@ export module ShapefileExporter {
         );
 
         fs.rmSync(geoJsonFilePath);
+
+        return result.skippedResourceIdentifiers;
     }
 
 

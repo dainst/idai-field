@@ -176,6 +176,8 @@ export class M extends MD { // = Messages Dictionary. For reasons of brevity of 
     public static EXPORT_GEOJSON_ERROR_WRITE = 'export.geojson.error.write';
     public static EXPORT_SHAPEFILE_ERROR_WRITE = 'export.shapefile.error.write';
     public static EXPORT_SHAPEFILE_ERROR_ZIP_FILE_CREATION = 'export.shapefile.error.zipFileCreation';
+    public static EXPORT_INVALID_GEOMETRIES_WARNING_SINGLE = 'export.csv.warning.invalidGeometriesWarning.single';
+    public static EXPORT_INVALID_GEOMETRIES_WARNING_MULTIPLE = 'export.csv.warning.invalidGeometriesWarning.multiple';
     public static EXPORT_CSV_WARNING_INVALID_FIELD_DATA_SINGLE = 'export.csv.warning.invalidFieldData.single';
     public static EXPORT_CSV_WARNING_INVALID_FIELD_DATA_MULTIPLE = 'export.csv.warning.invalidFieldData.multiple';
 
@@ -867,6 +869,14 @@ export class M extends MD { // = Messages Dictionary. For reasons of brevity of 
         this.msgs[M.EXPORT_SHAPEFILE_ERROR_ZIP_FILE_CREATION] = {
             content: $localize `:@@messages.export.shapefile.error.zipFileCreation:Beim Export ist ein Fehler aufgetreten: Die ZIP-Datei [0] konnte nicht erstellt werden.`,
             level: 'danger'
+        };
+        this.msgs[M.EXPORT_INVALID_GEOMETRIES_WARNING_SINGLE] = {
+            content: $localize `:@@messages.export.csv.warning.invalidGeometriesWarning.single:Die Geometrie der Ressource "[0]" enthält ungültige Koordinaten und konnte daher nicht exportiert werden.`,
+            level: 'warning'
+        };
+        this.msgs[M.EXPORT_INVALID_GEOMETRIES_WARNING_MULTIPLE] = {
+            content: $localize `:@@messages.export.csv.warning.invalidGeometriesWarning.multiple:Die Geometrien von [0] Ressourcen enthalten ungültige Koordinaten und konnten daher nicht exportiert werden. Bitte prüfen Sie das Menü "Warnungen", um die betroffenen Ressourcen einzusehen.`,
+            level: 'warning'
         };
         this.msgs[M.EXPORT_CSV_WARNING_INVALID_FIELD_DATA_SINGLE] = {
             content: $localize `:@@messages.export.csv.warning.invalidFieldData.single:Das Feld "[0]" der Ressoure [1] wurde beim Export ignoriert, weil die eingetragenen Felddaten nicht dem konfigurierten Eingabetyp entsprechen.`,

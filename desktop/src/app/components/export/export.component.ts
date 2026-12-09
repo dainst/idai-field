@@ -6,7 +6,7 @@ import { ERROR_NOT_ALL_IMAGES_EXCLUSIVELY_LINKED } from '../../components/export
 import { CsvExporter } from '../../components/export/csv/csv-exporter';
 import { CategoryCount } from '../../components/export/export-helper';
 import { ExportResult, ExportRunner, InvalidField } from '../../components/export/export-runner';
-import { GeoJsonExporter } from '../../components/export/geojson-exporter';
+import { GeoJsonExporter, GeoJsonExportResult } from '../../components/export/geojson-exporter';
 import { ShapefileExporter } from './shapefile-exporter';
 import { TabManager } from '../../services/tabs/tab-manager';
 import { M } from '../messages/m';
@@ -189,22 +189,40 @@ export class ExportComponent implements OnInit {
 
     private async startGeojsonExport(filePath: string) {
 
-        await GeoJsonExporter.performExport(
+        const result: GeoJsonExportResult = await GeoJsonExporter.performExport(
             this.datastore,
             this.selectedContext,
             filePath
         );
+
+        if (result.skippedResourceIdentifiers.length === 1) {
+            this.messages.add([M.EXPORT_INVALID_GEOMETRIES_WARNING_SINGLE, result.skippedResourceIdentifiers[0]]);
+        } else if (result.skippedResourceIdentifiers.length > 1) {
+            this.messages.add([
+                M.EXPORT_INVALID_GEOMETRIES_WARNING_MULTIPLE,
+                result.skippedResourceIdentifiers.length.toString()
+            ]);
+        }
     }
 
 
     private async startShapefileExport(filePath: string) {
 
-        await ShapefileExporter.performExport(
+        const skippedResourceIdentifiers: string[] = await ShapefileExporter.performExport(
             this.datastore,
             await this.datastore.get('project'),
             filePath,
             this.selectedContext
         );
+
+        if (skippedResourceIdentifiers.length === 1) {
+            this.messages.add([M.EXPORT_INVALID_GEOMETRIES_WARNING_SINGLE, skippedResourceIdentifiers[0]]);
+        } else if (skippedResourceIdentifiers.length > 1) {
+            this.messages.add([
+                M.EXPORT_INVALID_GEOMETRIES_WARNING_MULTIPLE,
+                skippedResourceIdentifiers.length.toString()
+            ]);
+        }
     }
 
 

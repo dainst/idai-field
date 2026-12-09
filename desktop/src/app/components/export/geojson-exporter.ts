@@ -6,6 +6,11 @@ import { getAsynchronousFs } from '../../services/get-asynchronous-fs';
 
 const geojsonRewind = window.require('@mapbox/geojson-rewind');
 
+export type GeoJsonExportResult = {
+    geojsonData: string;
+    skippedResourceIdentifiers: string[]
+};
+
 
 /**
  * @author Thomas Kleinke
@@ -14,17 +19,23 @@ export module GeoJsonExporter {
 
     export async function performExport(datastore: Datastore, operationId: string, outputFilePath?: string,
                                         formatted: boolean = true, explodeShortDescription: boolean = false,
-                                        geometryTypes?: Array<FieldGeometryType>): Promise<string> {
+                                        geometryTypes?: Array<FieldGeometryType>): Promise<GeoJsonExportResult> {
 
         const documents: Array<FieldDocument> = await getGeometryDocuments(datastore, operationId, geometryTypes);
+        const validDocuments: Array<FieldDocument> = documents.filter(document => !document.warnings?.invalidGeometry);
+        const invalidDocuments: Array<FieldDocument> = documents.filter(document => document.warnings?.invalidGeometry);
+
         const featureCollection: FeatureCollection<GeometryObject> = createFeatureCollection(
-            documents, explodeShortDescription
+            validDocuments, explodeShortDescription
         );
         const json: string = JSON.stringify(featureCollection, null, formatted ? 2 : undefined);
 
         if (outputFilePath) await writeFile(outputFilePath, json);
 
-        return json;
+        return {
+            geojsonData: json,
+            skippedResourceIdentifiers: invalidDocuments.map(document => document.resource.identifier)
+        };
     }
 
 

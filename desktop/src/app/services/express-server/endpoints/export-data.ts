@@ -41,7 +41,8 @@ export async function exportData(request: any, response: any, projectConfigurati
                 .status(200)
                 .send(result.exportData.join('\n'));
         } else {
-            const geojsonData: string = await GeoJsonExporter.performExport(datastore, context, undefined, formatted);
+            const geojsonData: string = (await GeoJsonExporter.performExport(datastore, context, undefined, formatted))
+                .geojsonData;
 
             response.header('Content-Type', 'application/geo+json')
                 .status(200)

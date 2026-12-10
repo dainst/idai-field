@@ -10747,7 +10747,7 @@
       </trans-unit>
       <trans-unit id="navbar.taskbar.warnings.sectionTitle.invalidGeometry" datatype="html">
         <source>Ungültige <x id="START_BOLD_TEXT" ctype="x-b" equiv-text="&lt;b&gt;"/>Geometrie<x id="CLOSE_BOLD_TEXT" ctype="x-b" equiv-text="&lt;/b&gt;"/></source>
-        <target state="needs-translation" state-qualifier="leveraged-mt">Ungültige <x id="START_BOLD_TEXT" ctype="x-b" equiv-text="&lt;b&gt;"/>Geometrie<x id="CLOSE_BOLD_TEXT" ctype="x-b" equiv-text="&lt;/b&gt;"/></target>
+        <target state="translated">Invalid <x id="START_BOLD_TEXT" ctype="x-b" equiv-text="&lt;b&gt;"/>Geometry<x id="CLOSE_BOLD_TEXT" ctype="x-b" equiv-text="&lt;/b&gt;"/></target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/navbar/warnings/warnings-modal.html</context>
           <context context-type="linenumber">132,134</context>
@@ -10755,7 +10755,7 @@
       </trans-unit>
       <trans-unit id="navbar.taskbar.warnings.info.invalidGeometry" datatype="html">
         <source>Die eingetragene Geometrie enthält keine gültigen Koordinaten des Typs <x id="START_ITALIC_TEXT" ctype="x-i" equiv-text="&lt;i&gt;"/><x id="INTERPOLATION" equiv-text="Label}}"/><x id="CLOSE_ITALIC_TEXT" ctype="x-i" equiv-text="."/>. </source>
-        <target state="needs-translation" state-qualifier="leveraged-mt">Die eingetragene Geometrie enthält keine gültigen Koordinaten des Typs <x id="START_ITALIC_TEXT" ctype="x-i" equiv-text="&lt;i&gt;"/><x id="INTERPOLATION" equiv-text="Label}}"/><x id="CLOSE_ITALIC_TEXT" ctype="x-i" equiv-text="."/>. </target>
+        <target state="translated">The geometry entered does not contain valid coordinates of the type <x id="START_ITALIC_TEXT" ctype="x-i" equiv-text="&lt;i&gt;"/><x id="INTERPOLATION" equiv-text="Label}}"/><x id="CLOSE_ITALIC_TEXT" ctype="x-i" equiv-text="."/>. </target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/navbar/warnings/warnings-modal.html</context>
           <context context-type="linenumber">271,273</context>
@@ -10763,7 +10763,7 @@
       </trans-unit>
       <trans-unit id="util.warnings.unallowedGeometryType" datatype="html">
         <source>Nicht erlaubter Geometrietyp</source>
-        <target state="needs-translation" state-qualifier="leveraged-mt">Nicht erlaubter Geometrietyp</target>
+        <target state="translated">Not allowed geometry type</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/app.component.ts</context>
           <context context-type="linenumber">315</context>
@@ -10771,7 +10771,7 @@
       </trans-unit>
       <trans-unit id="util.warnings.invalidGeometry" datatype="html">
         <source>Ungültige Geometrie</source>
-        <target state="needs-translation" state-qualifier="leveraged-mt">Ungültige Geometrie</target>
+        <target state="translated">Invalid geometry</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/app.component.ts</context>
           <context context-type="linenumber">319</context>
@@ -10779,7 +10779,7 @@
       </trans-unit>
       <trans-unit id="messages.export.csv.warning.invalidGeometriesWarning.single" datatype="html">
         <source>Die Geometrie der Ressource "[0]" enthält ungültige Koordinaten und konnte daher nicht exportiert werden.</source>
-        <target state="needs-translation" state-qualifier="leveraged-mt">Die Geometrie der Ressource "[0]" enthält ungültige Koordinaten und konnte daher nicht exportiert werden.</target>
+        <target state="translated">The geometry of resource "[0]" contains invalid coordinates and could therefore not be exported.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/messages/m.ts</context>
           <context context-type="linenumber">874</context>
@@ -10787,7 +10787,7 @@
       </trans-unit>
       <trans-unit id="messages.export.csv.warning.invalidGeometriesWarning.multiple" datatype="html">
         <source>Die Geometrien von [0] Ressourcen enthalten ungültige Koordinaten und konnten daher nicht exportiert werden. Bitte prüfen Sie das Menü "Warnungen", um die betroffenen Ressourcen einzusehen.</source>
-        <target state="needs-translation" state-qualifier="leveraged-mt">Die Geometrien von [0] Ressourcen enthalten ungültige Koordinaten und konnten daher nicht exportiert werden. Bitte prüfen Sie das Menü "Warnungen", um die betroffenen Ressourcen einzusehen.</target>
+        <target state="translated">The geometries of [0] resources contain invalid coordinates and could therefore not be exported. Please check the menu "Warnings" to view the affected resources.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/messages/m.ts</context>
           <context context-type="linenumber">878</context>

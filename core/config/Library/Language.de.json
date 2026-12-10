@@ -1270,7 +1270,7 @@
       "fields": {
         "spatialReferenceElementType": {
           "label": "Art des räumlichen Bezugselements",
-          "description": "Räumliche Bezugselemente können permanente oder temporäre, einmalig oder wiederholt verwendete Referenzpunkte/Markierungen sein, die der geometrischen Einordnung, Vermessung und/oder Orientierung anderer Ressourcen dienen. Dieses Feld gibt an, welche Art von Referenzpunkt/Markierung die Grundlage für eine Erfassung bzw. räumliche Verortung der beschriebenen Ressource darstellt"
+          "description": "Räumliche Bezugselemente können permanente oder temporäre, einmalig oder wiederholt verwendete Referenzpunkte/Markierungen sein, die der geometrischen Einordnung, Vermessung und/oder Orientierung anderer Ressourcen dienen. Dieses Feld gibt an, welche Art von Referenzpunkt/Markierung die hier beschriebene Ressource darstellt."
         },
         "hasUncertainGeometry": {
           "label": "Unsichere Geometrie",

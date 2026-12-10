@@ -1751,7 +1751,7 @@
         },
         "spatialReferenceElementType": {
           "label": "Type of spatial reference element",
-          "description": "Indicates the type of reference used to determine a spatial location"
+          "description": "Spatial reference elements can be permanent or ephemeral markers, used on many or single occasions for the geometric positioning, measurement, and/or orientation of other resources. This field indicates what type of reference point/marker represents the resource described here"
         }
       }
     }

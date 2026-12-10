@@ -18,8 +18,13 @@ defmodule FieldPublicationWeb.Components.Map.TileLayerSelection do
     <div id={@id}>
       <div :if={@document_layers ++ @project_layers != []}>
         <div
-          class="rounded w-8 h-8 text-center pt-0.5 bg-white"
-          phx-click={Phoenix.LiveView.JS.toggle(to: "##{@id}-layer-select")}
+          class="rounded cursor-pointer w-8 h-8 text-center p-1 bg-white"
+          phx-click={
+            JS.concat(
+              JS.toggle(to: "##{@id}-layer-select"),
+              JS.toggle_class("border border-primary-hover")
+            )
+          }
         >
           <.icon name="hero-square-3-stack-3d" />
         </div>

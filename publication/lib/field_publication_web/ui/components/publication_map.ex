@@ -40,15 +40,14 @@ defmodule FieldPublicationWeb.UI.Components.PublicationMap do
         </div>
       </div>
       <div class="absolute p-1 top-1 right-1 flex gap-1">
-        <div :if={@publication.epsg_code} class="bg-white">
-          <div
-            id={"#{@id}-draw-box-selector"}
-            phx-click="toggle-draw-box-mode"
-            phx-target={@myself}
-            class={"w-8 h-8 text-center pt-0.5 rounded #{if @draw_box_mode, do: "bg-primary/20 border border-primary hover:border-primary-hover"}"}
-          >
-            <.icon name="hero-pencil-square" />
-          </div>
+        <div
+          :if={@publication.epsg_code}
+          id={"#{@id}-draw-box-selector"}
+          phx-click="toggle-draw-box-mode"
+          phx-target={@myself}
+          class={"flex h-8 p-1 bg-white cursor-pointer rounded #{if @draw_box_mode, do: "border border-primary-hover"} "}
+        >
+          <.icon name="hero-pencil-square" /> Draw search polygon
         </div>
         <.live_component
           module={FieldPublicationWeb.Components.Map.TileLayerSelection}

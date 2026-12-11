@@ -750,6 +750,8 @@ Die Option "Feld beliebig ausgefüllt" ist für alle Eingabetypen verfügbar. Is
 
 Wird ein Feld des Eingabetyps "Dropdown-Liste", "Dropdown-Liste (Bereich)", "Radiobutton", "Ja / Nein" oder "Checkboxen" ausgewählt, werden darüber hinaus nun die möglichen Werte des gewählten Feldes angezeigt und können selektiert werden. Sind einer oder mehrere Werte selektiert, wird das aktuelle Feld bei der Dateneingabe nur dann angezeigt, wenn beim als Bedingung gewählten Feld mindestens einer der selektierten Werte gesetzt ist.
 
+Wird ein Feld des Eingabetyps "Geometrie" ausgewählt, kann einer oder mehrere Geometrietypen als Anzeigebedingung ausgewählt werden.
+
 Bitte beachten Sie, dass keine Anzeigebedingung für ein Feld gesetzt werden kann, solange es als Pflichtfeld konfiguriert ist.
 
 

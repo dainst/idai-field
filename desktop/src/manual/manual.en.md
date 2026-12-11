@@ -737,9 +737,11 @@ The setting "Condition for display of field" can be used to define a condition f
 
 To set a condition, first select another field from the same category in the dropdown field "Condition for displaying the field". Depending on the input type of the selected field, different types of display conditions are now available:
 
-The option "Any field value" is available for all input types. If this option is enabled, the current field is always displayed whenever any value is entered in the field selected as the condition.
+The option "Field filled in with any value" is available for all input types. If this option is enabled, the current field is always displayed whenever any value is entered in the field selected as the condition.
 
 If a field of the input type "Dropdown list", "Dropdown list (range)", "Radiobutton", "Yes/No" or "Checkboxes" is selected, the possible values for the selected field are now also displayed and can be selected. If one or more values are selected, the current field will only be displayed during data entry if at least one of the selected values is set in the field used as the condition.
+
+If a field of the input type "Geometry" is selected, one or more geometry types can be selected as the display condition.
 
 Please note that no display condition can be set for a field as long as it is configured as a mandatory field.
 

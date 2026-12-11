@@ -252,16 +252,18 @@ export default class PreviewOverlay {
             properties.description &&
             Object.keys(properties.description).length > 0
         ) {
-            const documentDescription = document.createElement("div");
-            documentDescription.classList.add("text-sm", "font-light");
+            const description = pickTranslation(properties.description, this.language);
+            if (description != properties.identifier) {
+                const documentDescription = document.createElement("div");
+                documentDescription.classList.add("text-sm", "font-light");
 
-            documentDescription.appendChild(
-                document.createTextNode(
-                    ` ${pickTranslation(properties.description, this.language)}`,
-                ),
-            );
+                documentDescription.appendChild(
+                    document.createTextNode(description),
+                );
 
-            documentInfo.appendChild(documentDescription);
+                documentInfo.appendChild(documentDescription);
+            }
+
         }
         return documentInfo;
     }

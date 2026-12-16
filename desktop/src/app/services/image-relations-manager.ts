@@ -24,7 +24,7 @@ export class ImageRelationsManager {
 
 
     public async getLinkedImages(documents: Array<Document>,
-                                 onlyExclusivelyRelated: boolean = false): Promise<Array<Document>> {
+                                 onlyExclusivelyRelated: boolean = false): Promise<Array<ImageDocument>> {
 
         const documentsIds = documents.map(toResourceId);
         const idsOfRelatedDocuments: Array<Resource.Id> = set(flatten(
@@ -33,7 +33,7 @@ export class ImageRelationsManager {
                 .filter(isDefined))
             .filter(isNot(includedIn(documentsIds))));
 
-        const result = (await this.datastore.getMultiple(idsOfRelatedDocuments));
+        const result = await this.datastore.getMultiple(idsOfRelatedDocuments) as Array<ImageDocument>;
 
         return onlyExclusivelyRelated
             ? result.filter((imageDocument: ImageDocument) => {
@@ -70,9 +70,13 @@ export class ImageRelationsManager {
         );
         await this.removeImages(imageDocuments as any);
 
-        const documentsToBeDeleted = await Hierarchy.getWithDescendants(this.datastore.find, nonImageDocuments);
+        const documentsToBeDeleted: Array<Document> = await Hierarchy.getWithDescendants(
+            this.datastore.find, nonImageDocuments
+        );
         for (const d of documentsToBeDeleted) await this.relationsManager.remove(d);
-        const imagesToBeDeleted = set(ON_RESOURCE_ID, await this.getLeftovers(documentsToBeDeleted));
+        const imagesToBeDeleted: Array<ImageDocument> = set(
+            ON_RESOURCE_ID, await this.getLinkedImages(documentsToBeDeleted, true)
+        );
         await this.removeImages(imagesToBeDeleted);
     }
 
@@ -129,23 +133,6 @@ export class ImageRelationsManager {
             await this.relationsManager.update(imageDocument, oldVersion);
         }
     }
-
-
-    private async getLeftovers(documentsToBeDeleted: Array<Document>) {
-
-        const idsOfDocumentsToBeDeleted = documentsToBeDeleted.map(toResourceId);
-
-        const leftovers = [];
-        for (const imageDocument of (await this.getLinkedImages(documentsToBeDeleted))) {
-            let depictsOnlyDocumentsToBeDeleted = true;
-            for (const depictsTargetId of (imageDocument.resource.relations[DEPICTS] ?? [])) {
-                if (!idsOfDocumentsToBeDeleted.includes(depictsTargetId)) depictsOnlyDocumentsToBeDeleted = false;
-            }
-            if (depictsOnlyDocumentsToBeDeleted) leftovers.push(imageDocument);
-        }
-        return leftovers;
-    }
-
 
     private async removeImages(imageDocuments: Array<ImageDocument>) {
 

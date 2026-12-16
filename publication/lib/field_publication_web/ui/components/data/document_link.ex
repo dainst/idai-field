@@ -134,11 +134,16 @@ defmodule FieldPublicationWeb.UI.Components.Data.DocumentLink do
           class="mb-1"
         />
       </div>
-      <div class="text-sm font-thin flex">
-        <%= if @doc.description != %{} do %>
-          {pick_default_translation(@doc.description)}
-        <% end %>
-      </div>
+      <%= if @doc.description != %{} do %>
+        <% translation = pick_default_translation(@doc.description) %>
+        <div
+          :if={translation != @doc.identifier}
+          class="text-sm font-thin flex"
+        >
+          {translation}
+        </div>
+      <% end %>
+
       <div>
         <% uuids = Enum.take(@doc.image_uuids, @image_count) %>
         <div id={"#{id}-images"} class="flex items-center overflow-x-auto">

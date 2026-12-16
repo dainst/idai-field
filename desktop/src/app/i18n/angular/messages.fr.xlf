@@ -4485,7 +4485,7 @@
       </trans-unit>
       <trans-unit id="resources.jumpToView.tooltip" datatype="html">
         <source>Zur Maßnahme wechseln</source>
-        <target state="needs-translation">Zur Maßnahme wechseln</target>
+        <target state="translated">Accéder à la mesure</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/resources/list/row.component.ts</context>
           <context context-type="linenumber">140</context>
@@ -4497,7 +4497,7 @@
       </trans-unit>
       <trans-unit id="resources.list.editButton.tooltip" datatype="html">
         <source>Bearbeiten</source>
-        <target state="needs-translation">Bearbeiten</target>
+        <target state="translated">Modifier</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/resources/list/row.component.ts</context>
           <context context-type="linenumber">173</context>
@@ -4505,7 +4505,7 @@
       </trans-unit>
       <trans-unit id="resources.list.moveButton.tooltip" datatype="html">
         <source>Verschieben</source>
-        <target state="needs-translation">Verschieben</target>
+        <target state="translated">Déplacer</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/resources/list/row.component.ts</context>
           <context context-type="linenumber">199</context>
@@ -4513,7 +4513,7 @@
       </trans-unit>
       <trans-unit id="resources.list.deleteButton.tooltip" datatype="html">
         <source>Löschen</source>
-        <target state="needs-translation">Löschen</target>
+        <target state="translated">Supprimer</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/resources/list/row.component.ts</context>
           <context context-type="linenumber">222</context>
@@ -4521,7 +4521,7 @@
       </trans-unit>
       <trans-unit id="resources.searchResultsInfo.documentLimitRemoveTooltip" datatype="html">
         <source>Die Darstellung von sehr großen Suchergebnissen kann je nach Gerät und Anzahl der Treffer sehr lange dauern. Daher wurde die aktuelle Darstellung zunächst auf <x id="INTERPOLATION" equiv-text="{{viewFacade.getDocuments().length}}"/> Ressourcen begrenzt. Klicken Sie hier, um das gesamte Ergebnis zu laden.</source>
-        <target state="needs-translation">Die Darstellung von sehr großen Suchergebnissen kann je nach Gerät und Anzahl der Treffer sehr lange dauern. Daher wurde die aktuelle Darstellung zunächst auf <x id="INTERPOLATION" equiv-text="{{viewFacade.getDocuments().length}}"/> Ressourcen begrenzt. Klicken Sie hier, um das gesamte Ergebnis zu laden.</target>
+        <target state="translated">L'affichage d'un très grand nombre de résultats de recherche peut prendre beaucoup de temps, selon l'appareil utilisé et le nombre de résultats. C'est pourquoi l'affichage actuel a été limité dans un premier temps à <x id="INTERPOLATION" equiv-text="{{viewFacade.getDocuments().length}}"/></target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/resources/map/list/sidebar-list.component.ts</context>
           <context context-type="linenumber">59</context>
@@ -4529,7 +4529,7 @@
       </trans-unit>
       <trans-unit id="resources.showChildResources.tooltip" datatype="html">
         <source>Untergeordnete Ressourcen anzeigen</source>
-        <target state="needs-translation">Untergeordnete Ressourcen anzeigen</target>
+        <target state="translated">Afficher les ressources subordonnées</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/resources/widgets/list-button-group.component.ts</context>
           <context context-type="linenumber">63</context>
@@ -4537,7 +4537,7 @@
       </trans-unit>
       <trans-unit id="resources.navigation.project" datatype="html">
         <source>Projekt</source>
-        <target state="needs-translation">Projekt</target>
+        <target state="translated">Projet</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/resources/navigation/navigation.component.ts</context>
           <context context-type="linenumber">37</context>
@@ -4545,7 +4545,7 @@
       </trans-unit>
       <trans-unit id="resources.navigation.typeCatalogs" datatype="html">
         <source>Typenkataloge</source>
-        <target state="needs-translation">Typenkataloge</target>
+        <target state="translated">Catalogues de modèles</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/resources/navigation/navigation.component.ts</context>
           <context context-type="linenumber">61</context>
@@ -4553,7 +4553,7 @@
       </trans-unit>
       <trans-unit id="util.inventoryRegister" datatype="html">
         <source>Inventarverzeichnis</source>
-        <target state="needs-translation">Inventarverzeichnis</target>
+        <target state="translated">Liste d'inventaire</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/resources/navigation/navigation.component.ts</context>
           <context context-type="linenumber">97,105</context>
@@ -4561,7 +4561,7 @@
       </trans-unit>
       <trans-unit id="resources.searchBar.suggestions.resultsInOtherContexts" datatype="html">
         <source>Suchergebnisse in anderen Kontexten</source>
-        <target state="needs-translation">Suchergebnisse in anderen Kontexten</target>
+        <target state="translated">Résultats de recherche dans d'autres contextes</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/resources/searchbar/search-suggestions.component.ts</context>
           <context context-type="linenumber">39</context>
@@ -4569,7 +4569,7 @@
       </trans-unit>
       <trans-unit id="resources.searchBar.suggestions.noResourcesFound" datatype="html">
         <source>Keine Ressourcen gefunden.</source>
-        <target state="needs-translation">Keine Ressourcen gefunden.</target>
+        <target state="translated">Aucune ressource trouvée.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/resources/searchbar/search-suggestions.component.ts</context>
           <context context-type="linenumber">78</context>
@@ -4577,7 +4577,7 @@
       </trans-unit>
       <trans-unit id="docedit.imagePicker.linkImage" datatype="html">
         <source>Bild verknüpfen</source>
-        <target state="needs-translation">Bild verknüpfen</target>
+        <target state="translated">Lier une image</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/docedit/widgets/image-picker.component.ts</context>
           <context context-type="linenumber">44</context>
@@ -4585,23 +4585,23 @@
       </trans-unit>
       <trans-unit id="docedit.imagePicker.linkLayer" datatype="html">
         <source>Bild als Kartenhintergrund verknüpfen</source>
-        <target state="needs-translation">Bild als Kartenhintergrund verknüpfen</target>
+        <target state="translated">Lier une image comme arrière-plan de la carte</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/docedit/widgets/image-picker.component.ts</context>
           <context context-type="linenumber">68</context>
         </context-group>
       </trans-unit>
       <trans-unit id="docedit.imagePicker.linkImages" datatype="html">
-        <source><x id="INTERPOLATION" equiv-text="{{selectedDocuments.length}}"/> Bilder verknüpfen</source>
-        <target state="needs-translation"><x id="INTERPOLATION" equiv-text="{{selectedDocuments.length}}"/> Bilder verknüpfen</target>
+        <source><x id="INTERPOLATION" equiv-text="Bilder verknüpfen&lt;/span&gt;             &lt;span *ngIf=&quot;mode === 'layers'&quot;"/> Bilder verknüpfen</source>
+        <target state="translated"><x id="INTERPOLATION" equiv-text="{{selectedDocuments.length}}"/></target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/docedit/widgets/image-picker.component.ts</context>
           <context context-type="linenumber">117</context>
         </context-group>
       </trans-unit>
       <trans-unit id="docedit.imagePicker.linkLayers" datatype="html">
-        <source><x id="INTERPOLATION" equiv-text="{{selectedDocuments.length}}"/> Bilder als Kartenhintergrund verknüpfen</source>
-        <target state="needs-translation"><x id="INTERPOLATION" equiv-text="{{selectedDocuments.length}}"/> Bilder als Kartenhintergrund verknüpfen</target>
+        <source><x id="INTERPOLATION" equiv-text="Bilder als Kartenhintergrund verknüpfen&lt;/span&gt;         &lt;/button&gt;"/> Bilder als Kartenhintergrund verknüpfen</source>
+        <target state="translated"><x id="INTERPOLATION" equiv-text="{{selectedDocuments.length}}"/></target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/docedit/widgets/image-picker.html</context>
           <context context-type="linenumber">38</context>
@@ -4609,7 +4609,7 @@
       </trans-unit>
       <trans-unit id="resources.map.layerMenu.editLayers" datatype="html">
         <source>Kartenhintergründe bearbeiten</source>
-        <target state="needs-translation">Kartenhintergründe bearbeiten</target>
+        <target state="translated">Modifier les arrière-plans des cartes</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/resources/map/map/layers/layer-menu.component.ts</context>
           <context context-type="linenumber">52</context>
@@ -4617,7 +4617,7 @@
       </trans-unit>
       <trans-unit id="resources.map.layerMenu.noLayersInfo" datatype="html">
         <source>Benutzen Sie den Bearbeiten-Button, um georeferenzierte Bilder als Kartenhintergründe hinzuzufügen.</source>
-        <target state="needs-translation">Benutzen Sie den Bearbeiten-Button, um georeferenzierte Bilder als Kartenhintergründe hinzuzufügen.</target>
+        <target state="translated">Utilisez le bouton « Modifier » pour ajouter des images géoréférencées comme arrière-plans de carte.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/resources/map/map/layers/layer-menu.component.ts</context>
           <context context-type="linenumber">180</context>
@@ -4625,7 +4625,7 @@
       </trans-unit>
       <trans-unit id="resources.map.layerMenu.showOrHideLayer" datatype="html">
         <source>Kartenhintergrund ein-/ausblenden</source>
-        <target state="needs-translation">Kartenhintergrund ein-/ausblenden</target>
+        <target state="translated">Afficher/masquer l'arrière-plan de la carte</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/resources/map/map/layers/layer-menu.component.ts</context>
           <context context-type="linenumber">190</context>
@@ -4633,7 +4633,7 @@
       </trans-unit>
       <trans-unit id="resources.map.layerMenu.focusLayer" datatype="html">
         <source>Kartenhintergrund fokussieren</source>
-        <target state="needs-translation">Kartenhintergrund fokussieren</target>
+        <target state="translated">Mettre au point l'arrière-plan de la carte</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/resources/map/map/layers/layer-menu.component.ts</context>
           <context context-type="linenumber">190</context>
@@ -4641,7 +4641,7 @@
       </trans-unit>
       <trans-unit id="resources.map.layerMenu.setAsDefaultMapLayer" datatype="html">
         <source>Als Standard-Kartenhintergrund festlegen</source>
-        <target state="needs-translation">Als Standard-Kartenhintergrund festlegen</target>
+        <target state="translated">Définir comme arrière-plan par défaut de la carte</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/resources/map/map/layers/layer-menu.component.ts</context>
           <context context-type="linenumber">190</context>
@@ -4649,7 +4649,7 @@
       </trans-unit>
       <trans-unit id="resources.map.layerMenu.removeLayer" datatype="html">
         <source>Kartenhintergrund entfernen</source>
-        <target state="needs-translation">Kartenhintergrund entfernen</target>
+        <target state="translated">Supprimer l'arrière-plan de la carte</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/resources/map/map/layers/layer-menu.component.ts</context>
           <context context-type="linenumber">190</context>
@@ -4657,7 +4657,7 @@
       </trans-unit>
       <trans-unit id="resources.map.layerMenu.addLayer" datatype="html">
         <source>Kartenhintergrund hinzufügen</source>
-        <target state="needs-translation">Kartenhintergrund hinzufügen</target>
+        <target state="translated">Ajouter un arrière-plan à la carte</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/resources/map/map/layers/layer-menu.component.ts</context>
           <context context-type="linenumber">141</context>
@@ -4665,7 +4665,7 @@
       </trans-unit>
       <trans-unit id="docedit.tabs.images.tooltips.setMainImage" datatype="html">
         <source>Als Hauptbild festlegen</source>
-        <target state="needs-translation">Als Hauptbild festlegen</target>
+        <target state="translated">Définir comme image principale</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/viewmodal/image/image-view-modal.html</context>
           <context context-type="linenumber">51</context>
@@ -4673,7 +4673,7 @@
       </trans-unit>
       <trans-unit id="docedit.tabs.images.tooltips.deselect" datatype="html">
         <source>Auswahl aufheben</source>
-        <target state="needs-translation">Auswahl aufheben</target>
+        <target state="translated">Désélectionner</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/viewmodal/image/image-view-modal.html</context>
           <context context-type="linenumber">72</context>
@@ -4681,7 +4681,7 @@
       </trans-unit>
       <trans-unit id="viewModal.noImages" datatype="html">
         <source>Mit dieser Ressource sind keine Bilder verknüpft.</source>
-        <target state="needs-translation">Mit dieser Ressource sind keine Bilder verknüpft.</target>
+        <target state="translated">Aucune image n'est associée à cette ressource.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/viewmodal/image/image-view-modal.html</context>
           <context context-type="linenumber">91</context>
@@ -4937,7 +4937,7 @@
       </trans-unit>
       <trans-unit id="docedit.forms.dating.bp" datatype="html">
         <source>BP</source>
-        <target state="needs-translation">BP</target>
+        <target state="translated">BP</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/docedit/core/forms/dating.component.ts</context>
           <context context-type="linenumber">102</context>
@@ -4993,7 +4993,7 @@
       </trans-unit>
       <trans-unit id="docedit.forms.dating.scientific" datatype="html">
         <source>Naturwissenschaftlich</source>
-        <target state="needs-translation">Scientifique</target>
+        <target state="translated">Sciences naturelles</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/docedit/core/forms/dating.component.ts</context>
           <context context-type="linenumber">105</context>
@@ -5009,7 +5009,7 @@
       </trans-unit>
       <trans-unit id="docedit.forms.dating.source" datatype="html">
         <source>Grundlage:</source>
-        <target state="needs-translation">Base :</target>
+        <target state="needs-translation">Origine :</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/docedit/core/forms/dating.component.ts</context>
           <context context-type="linenumber">105</context>
@@ -5073,7 +5073,7 @@
       </trans-unit>
       <trans-unit id="docedit.forms.dimension.asMeasuredBy" datatype="html">
         <source>Gemessen an:</source>
-        <target state="needs-translation">Mesuré par rapport à :</target>
+        <target state="translated">Mesuré par rapport à :</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/docedit/core/forms/dimension.component.ts</context>
           <context context-type="linenumber">147</context>
@@ -5205,7 +5205,7 @@
       </trans-unit>
       <trans-unit id="settings.general" datatype="html">
         <source>Allgemeine Einstellungen</source>
-        <target state="needs-translation">Allgemeine Einstellungen</target>
+        <target state="translated">Paramètres généraux</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/settings/settings.component.ts</context>
           <context context-type="linenumber">84</context>
@@ -5213,7 +5213,7 @@
       </trans-unit>
       <trans-unit id="settings.languages" datatype="html">
         <source>Sprachen</source>
-        <target state="needs-translation">Sprachen</target>
+        <target state="translated">Langues</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/settings/settings.component.ts</context>
           <context context-type="linenumber">110</context>
@@ -5221,7 +5221,7 @@
       </trans-unit>
       <trans-unit id="settings.languages.info" datatype="html">
         <source>Sprachen können nach Priorität sortiert werden. Für fett gedruckte Sprachen ist eine übersetzte Benutzeroberfläche verfügbar. Darüber hinaus können für weitere Sprachen Übersetzungen von Kategorie- und Feldbezeichnungen sowie Wertelisten in der Projektkonfiguration hinterlegt sein.</source>
-        <target state="needs-translation">Sprachen können nach Priorität sortiert werden. Für fett gedruckte Sprachen ist eine übersetzte Benutzeroberfläche verfügbar. Darüber hinaus können für weitere Sprachen Übersetzungen von Kategorie- und Feldbezeichnungen sowie Wertelisten in der Projektkonfiguration hinterlegt sein.</target>
+        <target state="translated">Les langues peuvent être triées par ordre de priorité. Une interface utilisateur traduite est disponible pour les langues indiquées en gras. De plus, des traductions des noms de catégories et de champs ainsi que des listes de valeurs peuvent être enregistrées dans la configuration du projet pour d'autres langues.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/settings/settings.component.ts</context>
           <context context-type="linenumber">151</context>
@@ -5229,7 +5229,7 @@
       </trans-unit>
       <trans-unit id="settings.userName" datatype="html">
         <source>Name der Benutzerin/des Benutzers</source>
-        <target state="needs-translation">Name der Benutzerin/des Benutzers</target>
+        <target state="translated">Nom de l'utilisateur/de l'utilisatrice</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/settings/settings.component.ts</context>
           <context context-type="linenumber">151</context>
@@ -5237,7 +5237,7 @@
       </trans-unit>
       <trans-unit id="settings.userName.info" datatype="html">
         <source>Dieser Name wird in der Bearbeitungshistorie gespeichert, damit Änderungen an Datensätzen einer Person zugeordnet werden können.</source>
-        <target state="needs-translation">Dieser Name wird in der Bearbeitungshistorie gespeichert, damit Änderungen an Datensätzen einer Person zugeordnet werden können.</target>
+        <target state="translated">Ce nom est enregistré dans l'historique des modifications afin de pouvoir associer les modifications apportées aux enregistrements à une personne.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/settings/settings.component.ts</context>
           <context context-type="linenumber">151</context>
@@ -5245,7 +5245,7 @@
       </trans-unit>
       <trans-unit id="settings.synchronization" datatype="html">
         <source>Synchronisation</source>
-        <target state="needs-translation">Synchronisation</target>
+        <target state="translated">Synchronisation</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/settings/settings.component.ts</context>
           <context context-type="linenumber">151</context>
@@ -5253,7 +5253,7 @@
       </trans-unit>
       <trans-unit id="settings.synchronization.activate" datatype="html">
         <source>Synchronisation aktivieren</source>
-        <target state="needs-translation">Synchronisation aktivieren</target>
+        <target state="translated">Activer la synchronisation</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/project/synchronization-modal.component.ts</context>
           <context context-type="linenumber">191</context>
@@ -5261,7 +5261,7 @@
       </trans-unit>
       <trans-unit id="settings.synchronization.address" datatype="html">
         <source>Adresse</source>
-        <target state="needs-translation">Adresse</target>
+        <target state="translated">Adresse</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/project/synchronization-modal.component.ts</context>
           <context context-type="linenumber">137</context>
@@ -5269,7 +5269,7 @@
       </trans-unit>
       <trans-unit id="settings.synchronization.password" datatype="html">
         <source>Passwort</source>
-        <target state="needs-translation">Passwort</target>
+        <target state="translated">Mot de passe</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/project/synchronization-modal.component.ts</context>
           <context context-type="linenumber">167</context>
@@ -5277,7 +5277,7 @@
       </trans-unit>
       <trans-unit id="settings.synchronization.ownAddress" datatype="html">
         <source>Eigene Adresse</source>
-        <target state="needs-translation">Eigene Adresse</target>
+        <target state="translated">Adresse personnelle</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/settings/settings.component.ts</context>
           <context context-type="linenumber">151</context>
@@ -5285,7 +5285,7 @@
       </trans-unit>
       <trans-unit id="settings.synchronization.hostPassword" datatype="html">
         <source>Eigenes Passwort</source>
-        <target state="needs-translation">Eigenes Passwort</target>
+        <target state="translated">Mot de passe personnel</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/settings/settings.component.ts</context>
           <context context-type="linenumber">151</context>
@@ -5293,7 +5293,7 @@
       </trans-unit>
       <trans-unit id="settings.synchronization.allowUploads" datatype="html">
         <source>Originalbilder empfangen</source>
-        <target state="needs-translation">Originalbilder empfangen</target>
+        <target state="translated">Recevoir les images originales</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/settings/settings.component.ts</context>
           <context context-type="linenumber">151</context>
@@ -5301,7 +5301,7 @@
       </trans-unit>
       <trans-unit id="settings.synchronization.allowUploads.info" datatype="html">
         <source>Der Empfang von Originalbildern ist standardmäßig deaktiviert, da diese aufgrund ihrer Größe viel Festplattenspeicher belegen können und für die Nutzung der Anwendung nicht zwingend nötig sind.</source>
-        <target state="needs-translation">Der Empfang von Originalbildern ist standardmäßig deaktiviert, da diese aufgrund ihrer Größe viel Festplattenspeicher belegen können und für die Nutzung der Anwendung nicht zwingend nötig sind.</target>
+        <target state="translated">La réception d'images originales est désactivée par défaut, car celles-ci peuvent occuper beaucoup d'espace sur le disque dur en raison de leur taille et ne sont pas indispensables à l'utilisation de l'application.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/settings/settings.component.ts</context>
           <context context-type="linenumber">151</context>
@@ -5309,7 +5309,7 @@
       </trans-unit>
       <trans-unit id="settings.synchronization.info" datatype="html">
         <source>Diese Adresse und dieses Passwort müssen in anderen Field-Desktop-Installationen eingetragen werden, damit dieser Computer als Synchronisationsziel eingerichtet werden kann.</source>
-        <target state="needs-translation">Diese Adresse und dieses Passwort müssen in anderen Field-Desktop-Installationen eingetragen werden, damit dieser Computer als Synchronisationsziel eingerichtet werden kann.</target>
+        <target state="translated">Cette adresse et ce mot de passe doivent être saisis dans les autres installations de Field Desktop afin que cet ordinateur puisse être configuré comme destination de synchronisation.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/settings/settings.component.ts</context>
           <context context-type="linenumber">151</context>
@@ -5317,7 +5317,7 @@
       </trans-unit>
       <trans-unit id="settings.images" datatype="html">
         <source>Bilder</source>
-        <target state="needs-translation">Bilder</target>
+        <target state="translated">Images</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/settings/settings.component.ts</context>
           <context context-type="linenumber">151</context>
@@ -5325,7 +5325,7 @@
       </trans-unit>
       <trans-unit id="settings.images.path" datatype="html">
         <source>Pfad</source>
-        <target state="needs-translation">Pfad</target>
+        <target state="translated">Chemin</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/settings/settings.component.ts</context>
           <context context-type="linenumber">151</context>
@@ -5333,7 +5333,7 @@
       </trans-unit>
       <trans-unit id="settings.images.path.info" datatype="html">
         <source>Dieser Pfad kann normalerweise auf seiner Grundeinstellung belassen werden. Es kann nötig sein, ihn zu verändern, wenn das von Field genutzte Bilderverzeichnis auf einem Netzwerk-Gerät (NAS) liegt, das von verschiedenen Nutzern bzw. Nutzerinnen geteilt wird. Die Anwendung legt unterhalb dieses Pfades für jedes Projekt ein Unterverzeichnis an. Die in diesen Verzeichnissen abgelegten Bilddateien werden vollständig durch Field verwaltet. Bilddateien sollten nicht per Hand dort abgelegt werden, sondern in der Bilderübersicht oder dem Bilder-Tab der Ressourcenansicht importiert werden.</source>
-        <target state="needs-translation">Dieser Pfad kann normalerweise auf seiner Grundeinstellung belassen werden. Es kann nötig sein, ihn zu verändern, wenn das von Field genutzte Bilderverzeichnis auf einem Netzwerk-Gerät (NAS) liegt, das von verschiedenen Nutzern bzw. Nutzerinnen geteilt wird. Die Anwendung legt unterhalb dieses Pfades für jedes Projekt ein Unterverzeichnis an. Die in diesen Verzeichnissen abgelegten Bilddateien werden vollständig durch Field verwaltet. Bilddateien sollten nicht per Hand dort abgelegt werden, sondern in der Bilderübersicht oder dem Bilder-Tab der Ressourcenansicht importiert werden.</target>
+        <target state="translated">Ce chemin peut généralement être laissé tel quel. Il peut toutefois être nécessaire de le modifier si le répertoire d'images utilisé par Field se trouve sur un périphérique réseau (NAS) partagé par plusieurs utilisateurs. L'application crée un sous-répertoire pour chaque projet sous ce chemin d'accès. Les fichiers image stockés dans ces répertoires sont entièrement gérés par Field. Les fichiers image ne doivent pas y être placés manuellement, mais importés via l'aperçu des images ou l'onglet « Images » de la vue des ressources.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/settings/settings.component.ts</context>
           <context context-type="linenumber">151</context>
@@ -5341,7 +5341,7 @@
       </trans-unit>
       <trans-unit id="settings.showAdvanced" datatype="html">
         <source>Erweiterte Optionen</source>
-        <target state="needs-translation">Erweiterte Optionen</target>
+        <target state="translated">Options avancées</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/settings/settings.component.ts</context>
           <context context-type="linenumber">151</context>
@@ -5349,7 +5349,7 @@
       </trans-unit>
       <trans-unit id="settings.hideAdvanced" datatype="html">
         <source>Erweiterte Optionen ausblenden</source>
-        <target state="needs-translation">Erweiterte Optionen ausblenden</target>
+        <target state="translated">Masquer les options avancées</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/settings/settings.component.ts</context>
           <context context-type="linenumber">151</context>
@@ -5357,7 +5357,7 @@
       </trans-unit>
       <trans-unit id="settings.update" datatype="html">
         <source>Update</source>
-        <target state="needs-translation">Update</target>
+        <target state="translated">Mise à jour</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/settings/settings.component.ts</context>
           <context context-type="linenumber">151</context>
@@ -5365,7 +5365,7 @@
       </trans-unit>
       <trans-unit id="settings.update.activate" datatype="html">
         <source>Automatische Prüfung auf Updates aktivieren</source>
-        <target state="needs-translation">Automatische Prüfung auf Updates aktivieren</target>
+        <target state="translated">Activer la vérification automatique des mises à jour</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/settings/settings.component.ts</context>
           <context context-type="linenumber">151</context>
@@ -5373,7 +5373,7 @@
       </trans-unit>
       <trans-unit id="image-view-modal.modal.view" datatype="html">
         <source>Ansicht</source>
-        <target state="needs-translation">Ansicht</target>
+        <target state="translated">Vue</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/viewmodal/image/image-view-modal.html</context>
           <context context-type="linenumber">18</context>
@@ -5381,7 +5381,7 @@
       </trans-unit>
       <trans-unit id="image-view-modal.modal-edit" datatype="html">
         <source>Bearbeiten</source>
-        <target state="needs-translation">Bearbeiten</target>
+        <target state="translated">Modifier</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/viewmodal/image/image-view-modal.html</context>
           <context context-type="linenumber">30</context>
@@ -5389,7 +5389,7 @@
       </trans-unit>
       <trans-unit id="settings.addLanguage" datatype="html">
         <source>Sprache hinzufügen</source>
-        <target state="needs-translation">Sprache hinzufügen</target>
+        <target state="translated">Ajouter une langue</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/settings/language-settings.component.ts</context>
           <context context-type="linenumber">49</context>
@@ -5405,7 +5405,7 @@
       </trans-unit>
       <trans-unit id="settings.removeLanguage" datatype="html">
         <source>Sprache entfernen</source>
-        <target state="needs-translation">Sprache entfernen</target>
+        <target state="translated">Supprimer la langue</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/settings/language-settings.component.ts</context>
           <context context-type="linenumber">73</context>
@@ -5417,7 +5417,7 @@
       </trans-unit>
       <trans-unit id="matrix.view.tooltips.editMode" datatype="html">
         <source>Bearbeitungsmodus</source>
-        <target state="needs-translation">Bearbeitungsmodus</target>
+        <target state="translated">Mode d'édition</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/matrix/matrix-view.component.ts</context>
           <context context-type="linenumber">65</context>
@@ -5425,7 +5425,7 @@
       </trans-unit>
       <trans-unit id="matrix.view.tooltips.singleSelectionMode" datatype="html">
         <source>Einzelauswahlmodus</source>
-        <target state="needs-translation">Einzelauswahlmodus</target>
+        <target state="translated">Mode de sélection individuelle</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/matrix/matrix-view.component.ts</context>
           <context context-type="linenumber">84</context>
@@ -5433,7 +5433,7 @@
       </trans-unit>
       <trans-unit id="matrix.view.tooltips.groupSelectionMode" datatype="html">
         <source>Gruppenauswahlmodus</source>
-        <target state="needs-translation">Gruppenauswahlmodus</target>
+        <target state="translated">Mode de sélection de groupe</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/matrix/matrix-view.component.ts</context>
           <context context-type="linenumber">112</context>
@@ -5441,7 +5441,7 @@
       </trans-unit>
       <trans-unit id="matrix.view.tooltips.deselect" datatype="html">
         <source>Auswahl aufheben</source>
-        <target state="needs-translation">Auswahl aufheben</target>
+        <target state="translated">Désélectionner</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/matrix/matrix-view.component.ts</context>
           <context context-type="linenumber">145</context>
@@ -5449,7 +5449,7 @@
       </trans-unit>
       <trans-unit id="matrix.view.tooltips.createMatrixFromSelection" datatype="html">
         <source>Matrix aus Auswahl erstellen</source>
-        <target state="needs-translation">Matrix aus Auswahl erstellen</target>
+        <target state="translated">Créer une matrice à partir d'une sélection</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/matrix/matrix-view.component.ts</context>
           <context context-type="linenumber">179</context>
@@ -5457,7 +5457,7 @@
       </trans-unit>
       <trans-unit id="matrix.view.tooltips.reloadMatrix" datatype="html">
         <source>Matrix neu laden</source>
-        <target state="needs-translation">Matrix neu laden</target>
+        <target state="translated">Recharger la matrice</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/matrix/matrix-view.component.ts</context>
           <context context-type="linenumber">200</context>
@@ -5465,7 +5465,7 @@
       </trans-unit>
       <trans-unit id="matrix.view.noConfiguredOperationCategoriesWarning" datatype="html">
         <source>Für dieses Projekt sind keine Maßnahmenkategorien konfiguriert, die für die Matrixdarstellung geeignet sind.</source>
-        <target state="needs-translation">Für dieses Projekt sind keine Maßnahmenkategorien konfiguriert, die für die Matrixdarstellung geeignet sind.</target>
+        <target state="translated">Aucune catégorie de mesures adaptée à la représentation sous forme de matrice n'est configurée pour ce projet.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/matrix/matrix-view.component.ts</context>
           <context context-type="linenumber">233</context>
@@ -5473,7 +5473,7 @@
       </trans-unit>
       <trans-unit id="matrix.view.noOperationsWarning.single" datatype="html">
         <source>Legen Sie eine Maßnahme der Kategorie "<x id="INTERPOLATION" equiv-text="{{getCategoryLabel(configuredOperationCategories[0])}}"/>" in der <x id="START_LINK" ctype="x-a" equiv-text="&lt;a href=&quot;#&quot; routerLink=&quot;/resources/project&quot;&gt;"/>Übersicht<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/> an, um hier mit ihr arbeiten zu können. </source>
-        <target state="needs-translation">Legen Sie eine Maßnahme der Kategorie "<x id="INTERPOLATION" equiv-text="{{getCategoryLabel(configuredOperationCategories[0])}}"/>" in der <x id="START_LINK" ctype="x-a" equiv-text="&lt;a href=&quot;#&quot; routerLink=&quot;/resources/project&quot;&gt;"/>Übersicht<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/> an, um hier mit ihr arbeiten zu können. </target>
+        <target state="translated">Créez une mesure de la catégorie « <x id="INTERPOLATION" equiv-text="{{getCategoryLabel(configuredOperationCategories[0])}}"/> </target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/matrix/matrix-view.component.ts</context>
           <context context-type="linenumber">272</context>
@@ -5481,7 +5481,7 @@
       </trans-unit>
       <trans-unit id="matrix.view.noOperationsWarning.multiple" datatype="html">
         <source>Legen Sie eine Maßnahme der Kategorie "<x id="INTERPOLATION" equiv-text="{{getCategoryLabel(configuredOperationCategories[0])}}"/>" oder "<x id="INTERPOLATION_1" equiv-text="{{getCategoryLabel(configuredOperationCategories[1])}}"/>" in der <x id="START_LINK" ctype="x-a" equiv-text="&lt;a href=&quot;#&quot; routerLink=&quot;/resources/project&quot;&gt;"/>Übersicht<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/> an, um hier mit ihr arbeiten zu können. </source>
-        <target state="needs-translation">Legen Sie eine Maßnahme der Kategorie "<x id="INTERPOLATION" equiv-text="{{getCategoryLabel(configuredOperationCategories[0])}}"/>" oder "<x id="INTERPOLATION_1" equiv-text="{{getCategoryLabel(configuredOperationCategories[1])}}"/>" in der <x id="START_LINK" ctype="x-a" equiv-text="&lt;a href=&quot;#&quot; routerLink=&quot;/resources/project&quot;&gt;"/>Übersicht<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/> an, um hier mit ihr arbeiten zu können. </target>
+        <target state="translated">Créez une mesure de la catégorie « <x id="INTERPOLATION" equiv-text="{{getCategoryLabel(configuredOperationCategories[0])}}"/> </target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/matrix/matrix-view.html</context>
           <context context-type="linenumber">150</context>
@@ -5489,7 +5489,7 @@
       </trans-unit>
       <trans-unit id="matrix.view.noResourcesWarning" datatype="html">
         <source>Legen Sie für die ausgewählte Maßnahme Ressourcen der Kategorie "<x id="INTERPOLATION" equiv-text="{{getCategoryLabel('Feature')}}"/>" in der Ausgrabungsansicht an und verknüpfen Sie sie mit zeitlichen oder räumlichen Relationen. </source>
-        <target state="needs-translation">Legen Sie für die ausgewählte Maßnahme Ressourcen der Kategorie "<x id="INTERPOLATION" equiv-text="{{getCategoryLabel('Feature')}}"/>" in der Ausgrabungsansicht an und verknüpfen Sie sie mit zeitlichen oder räumlichen Relationen. </target>
+        <target state="translated">Pour la mesure sélectionnée, créez des ressources de la catégorie « <x id="INTERPOLATION" equiv-text="{{getCategoryLabel('Feature')}}"/> </target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/matrix/matrix-view.html</context>
           <context context-type="linenumber">157</context>
@@ -5497,7 +5497,7 @@
       </trans-unit>
       <trans-unit id="matrix.optionsMenu.relations.label" datatype="html">
         <source>Relationen:</source>
-        <target state="needs-translation">Relationen:</target>
+        <target state="translated">Relations :</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/matrix/matrix-options-menu.component.ts</context>
           <context context-type="linenumber">39</context>
@@ -5505,7 +5505,7 @@
       </trans-unit>
       <trans-unit id="matrix.optionsMenu.relations.temporal" datatype="html">
         <source>Zeitlich</source>
-        <target state="needs-translation">Zeitlich</target>
+        <target state="translated">Temporel</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/matrix/matrix-options-menu.component.ts</context>
           <context context-type="linenumber">54</context>
@@ -5513,7 +5513,7 @@
       </trans-unit>
       <trans-unit id="matrix.optionsMenu.relations.spatial" datatype="html">
         <source>Räumlich</source>
-        <target state="needs-translation">Räumlich</target>
+        <target state="translated">Spatial</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/matrix/matrix-options-menu.component.ts</context>
           <context context-type="linenumber">54</context>
@@ -5521,7 +5521,7 @@
       </trans-unit>
       <trans-unit id="matrix.optionsMenu.edges.label" datatype="html">
         <source>Kanten:</source>
-        <target state="needs-translation">Kanten:</target>
+        <target state="translated">Bords :</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/matrix/matrix-options-menu.component.ts</context>
           <context context-type="linenumber">54</context>
@@ -5529,7 +5529,7 @@
       </trans-unit>
       <trans-unit id="matrix.optionsMenu.edges.straight" datatype="html">
         <source>Gerade</source>
-        <target state="needs-translation">Gerade</target>
+        <target state="translated">Droit</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/matrix/matrix-options-menu.component.ts</context>
           <context context-type="linenumber">54</context>
@@ -5537,7 +5537,7 @@
       </trans-unit>
       <trans-unit id="matrix.optionsMenu.edges.curved" datatype="html">
         <source>Gebogen</source>
-        <target state="needs-translation">Gebogen</target>
+        <target state="translated">Courbé</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/matrix/matrix-options-menu.component.ts</context>
           <context context-type="linenumber">54</context>
@@ -5545,7 +5545,7 @@
       </trans-unit>
       <trans-unit id="matrix.optionsMenu.clusterOption" datatype="html">
         <source>Gruppierung nach Grobdatierung</source>
-        <target state="needs-translation">Gruppierung nach Grobdatierung</target>
+        <target state="needs-translation">Regroupement par périodes</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/matrix/matrix-options-menu.component.ts</context>
           <context context-type="linenumber">54</context>
@@ -5553,7 +5553,7 @@
       </trans-unit>
       <trans-unit id="util.dating.bce" datatype="html">
         <source>v. Chr.</source>
-        <target state="needs-translation">v. Chr.</target>
+        <target state="translated">BC</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/app.component.ts</context>
           <context context-type="linenumber">1</context>
@@ -5561,7 +5561,7 @@
       </trans-unit>
       <trans-unit id="util.dating.ce" datatype="html">
         <source>n. Chr.</source>
-        <target state="needs-translation">n. Chr.</target>
+        <target state="translated">CE</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/app.component.ts</context>
           <context context-type="linenumber">1</context>
@@ -5577,7 +5577,7 @@
       </trans-unit>
       <trans-unit id="util.dating.before" datatype="html">
         <source>Vor</source>
-        <target state="needs-translation">Vor</target>
+        <target state="translated">Avant</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/app.component.ts</context>
           <context context-type="linenumber">1</context>
@@ -5585,15 +5585,15 @@
       </trans-unit>
       <trans-unit id="util.dating.after" datatype="html">
         <source>Nach</source>
-        <target state="needs-translation">Nach</target>
+        <target state="translated">Après</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/app.component.ts</context>
           <context context-type="linenumber">1</context>
         </context-group>
       </trans-unit>
       <trans-unit id="util.dimension.asMeasuredBy" datatype="html">
-        <source>gemessen an</source>
-        <target state="needs-translation">gemessen an</target>
+        <source>gemessen an:</source>
+        <target state="translated">par rapport à</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/app.component.ts</context>
           <context context-type="linenumber">1</context>
@@ -8781,7 +8781,7 @@
       </trans-unit>
       <trans-unit id="matrix.view.tooltips.export" datatype="html">
         <source>Matrix exportieren</source>
-        <target state="needs-translation">Matrix exportieren</target>
+        <target state="translated">Exporter la matrice</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/matrix/matrix-view.html</context>
           <context context-type="linenumber">122</context>
@@ -8805,7 +8805,7 @@
       </trans-unit>
       <trans-unit id="matrix.view.tooBigWarning" datatype="html">
         <source>Die Matrix überschreitet die maximale Darstellungsgröße. Bitte verwenden Sie die Exportfunktion, um die Matrix zur Anzeige in einem externen Viewer als Dot-Datei zu speichern.</source>
-        <target state="needs-translation">Die Matrix überschreitet die maximale Darstellungsgröße. Bitte verwenden Sie die Exportfunktion, um die Matrix zur Anzeige in einem externen Viewer als Dot-Datei zu speichern.</target>
+        <target state="translated">La matrice dépasse la taille maximale d'affichage. Veuillez utiliser la fonction d'exportation pour enregistrer la matrice au format « dot » afin de l'afficher dans une visionneuse externe.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/matrix/matrix-view.html</context>
           <context context-type="linenumber">172,175</context>
@@ -8821,7 +8821,7 @@
       </trans-unit>
       <trans-unit id="matrix.export.selectFormat" datatype="html">
         <source>Bitte wählen Sie das Dateiformat für den Matrix-Export aus.</source>
-        <target state="needs-translation">Bitte wählen Sie das Dateiformat für den Matrix-Export aus.</target>
+        <target state="translated">Veuillez sélectionner le format de fichier pour l'exportation de la matrice.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/matrix/matrix-view.html</context>
           <context context-type="linenumber">140</context>
@@ -8973,7 +8973,7 @@
       </trans-unit>
       <trans-unit id="viewModal.noProjectImages" datatype="html">
         <source>Mit dem Projekt sind keine Bilder verknüpft.</source>
-        <target state="needs-translation">Mit dem Projekt sind keine Bilder verknüpft.</target>
+        <target state="translated">Aucune image n'est associée à ce projet.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/viewmodal/image/image-view-modal.html</context>
           <context context-type="linenumber">74,76</context>
@@ -9665,7 +9665,7 @@
       </trans-unit>
       <trans-unit id="settings.backups" datatype="html">
         <source>Automatische Backups</source>
-        <target state="needs-translation">Automatische Backups</target>
+        <target state="translated">Sauvegardes automatiques</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/settings/settings.html</context>
           <context context-type="linenumber">149</context>
@@ -9673,15 +9673,15 @@
       </trans-unit>
       <trans-unit id="settings.backups.path" datatype="html">
         <source>Pfad</source>
-        <target state="needs-translation">Pfad</target>
+        <target state="translated">Chemin</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/settings/settings.html</context>
           <context context-type="linenumber">153,155</context>
         </context-group>
       </trans-unit>
       <trans-unit id="settings.backups.path.info" datatype="html">
-        <source>Field Desktop erstellt in regelmäßigen Abständen automatisch Sicherungskopien aller auf diesem Rechner vorliegenden Projekte. Dieser Pfad gibt das Verzeichnis an, in dem die erstellten Backup-Dateien abgelegt werden.</source>
-        <target state="needs-translation">Field Desktop erstellt in regelmäßigen Abständen automatisch Sicherungskopien aller auf diesem Rechner vorliegenden Projekte. Dieser Pfad gibt das Verzeichnis an, in dem die erstellten Backup-Dateien abgelegt werden.</target>
+        <source>Field Desktop erstellt in regelmäßigen Abständen automatisch Sicherungskopien aller auf diesem Rechner vorliegenden Projektdatenbanken. Dieser Pfad gibt das Verzeichnis an, in dem die erstellten Backup-Dateien abgelegt werden.</source>
+        <target state="translated">Field Desktop crée automatiquement, à intervalles réguliers, des copies de sauvegarde de tous les projets présents sur cet ordinateur. Ce chemin d'accès indique le répertoire dans lequel sont stockés les fichiers de sauvegarde créés.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/settings/settings.html</context>
           <context context-type="linenumber">166,170</context>
@@ -9689,7 +9689,7 @@
       </trans-unit>
       <trans-unit id="settings.backups.keep.time" datatype="html">
         <source>Backups nach Uhrzeit aufbewahren</source>
-        <target state="needs-translation">Backups nach Uhrzeit aufbewahren</target>
+        <target state="translated">Conserver les sauvegardes par date et heure</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/settings/settings.html</context>
           <context context-type="linenumber">172</context>
@@ -9697,7 +9697,7 @@
       </trans-unit>
       <trans-unit id="settings.backups.keep.customInterval" datatype="html">
         <source>Abstand in Stunden</source>
-        <target state="needs-translation">Abstand in Stunden</target>
+        <target state="translated">Durée en heures</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/settings/settings.html</context>
           <context context-type="linenumber">180</context>
@@ -9705,7 +9705,7 @@
       </trans-unit>
       <trans-unit id="settings.backups.keep.date" datatype="html">
         <source>Backups nach Datum aufbewahren</source>
-        <target state="needs-translation">Backups nach Datum aufbewahren</target>
+        <target state="translated">Conserver les sauvegardes par date</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/settings/settings.html</context>
           <context context-type="linenumber">192</context>
@@ -9713,7 +9713,7 @@
       </trans-unit>
       <trans-unit id="settings.backups.keep.daily" datatype="html">
         <source>Tag</source>
-        <target state="needs-translation">Tag</target>
+        <target state="translated">Jour</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/settings/settings.html</context>
           <context context-type="linenumber">200</context>
@@ -9721,7 +9721,7 @@
       </trans-unit>
       <trans-unit id="settings.backups.keep.weekly" datatype="html">
         <source>Woche</source>
-        <target state="needs-translation">Woche</target>
+        <target state="translated">Semaine</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/settings/settings.html</context>
           <context context-type="linenumber">208</context>
@@ -9729,7 +9729,7 @@
       </trans-unit>
       <trans-unit id="settings.backups.keep.monthly" datatype="html">
         <source>Monat</source>
-        <target state="needs-translation">Monat</target>
+        <target state="translated">Mois</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/settings/settings.html</context>
           <context context-type="linenumber">216</context>
@@ -9737,7 +9737,7 @@
       </trans-unit>
       <trans-unit id="settings.backups.keep.info" datatype="html">
         <source>Im Backup-Verzeichnis werden gemäß den aktuell konfigurierten Regeln für jedes Projekt die folgenden Dateien aufbewahrt:</source>
-        <target state="needs-translation">Im Backup-Verzeichnis werden gemäß den aktuell konfigurierten Regeln für jedes Projekt die folgenden Dateien aufbewahrt:</target>
+        <target state="translated">Dans le répertoire de sauvegarde, les fichiers suivants sont conservés pour chaque projet, conformément aux règles actuellement configurées :</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/settings/settings.html</context>
           <context context-type="linenumber">220,222</context>
@@ -9745,7 +9745,7 @@
       </trans-unit>
       <trans-unit id="settings.backups.keep.info.daily" datatype="html">
         <source>Eine Backup-Datei pro Tag</source>
-        <target state="needs-translation">Eine Backup-Datei pro Tag</target>
+        <target state="translated">Un fichier de sauvegarde par jour</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/settings/settings.html</context>
           <context context-type="linenumber">241</context>
@@ -9753,7 +9753,7 @@
       </trans-unit>
       <trans-unit id="settings.backups.keep.info.weekly" datatype="html">
         <source>Eine Backup-Datei pro Woche</source>
-        <target state="needs-translation">Eine Backup-Datei pro Woche</target>
+        <target state="translated">Un fichier de sauvegarde par semaine</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/settings/settings.html</context>
           <context context-type="linenumber">246</context>
@@ -9761,7 +9761,7 @@
       </trans-unit>
       <trans-unit id="settings.backups.keep.info.monthly" datatype="html">
         <source>Eine Backup-Datei pro Monat</source>
-        <target state="needs-translation">Eine Backup-Datei pro Monat</target>
+        <target state="translated">Un fichier de sauvegarde par mois</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/settings/settings.html</context>
           <context context-type="linenumber">251</context>
@@ -9769,7 +9769,7 @@
       </trans-unit>
       <trans-unit id="settings.backups.estimatedSize.info" datatype="html">
         <source>Zukünftig beanspruchter Festplattenspeicher (geschätzt): <x id="START_BOLD_TEXT" ctype="x-b" equiv-text="&lt;b&gt;"/><x id="INTERPOLATION" equiv-text="izeLabel }}"/><x id="CLOSE_BOLD_TEXT" ctype="x-b"/></source>
-        <target state="needs-translation">Zukünftig beanspruchter Festplattenspeicher (geschätzt): <x id="START_BOLD_TEXT" ctype="x-b" equiv-text="&lt;b&gt;"/><x id="INTERPOLATION" equiv-text="izeLabel }}"/><x id="CLOSE_BOLD_TEXT" ctype="x-b"/></target>
+        <target state="translated">Espace disque qui sera utilisé à l'avenir (estimation) : <x id="START_BOLD_TEXT" ctype="x-b" equiv-text="&lt;b&gt;"/></target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/settings/settings.html</context>
           <context context-type="linenumber">261,263</context>
@@ -9777,15 +9777,15 @@
       </trans-unit>
       <trans-unit id="settings.backups.keep.warning" datatype="html">
         <source>Bitte beachten Sie, dass bereits bestehende Backup-Dateien nach dem Speichern der Einstellungen automatisch gelöscht werden, wenn sie den neuen Regeln nicht entsprechen.</source>
-        <target state="needs-translation">Bitte beachten Sie, dass bereits bestehende Backup-Dateien nach dem Speichern der Einstellungen automatisch gelöscht werden, wenn sie den neuen Regeln nicht entsprechen.</target>
+        <target state="translated">Veuillez noter que les fichiers de sauvegarde existants seront automatiquement supprimés après l'enregistrement des paramètres s'ils ne respectent pas les nouvelles règles.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/settings/settings.html</context>
           <context context-type="linenumber">266,269</context>
         </context-group>
       </trans-unit>
       <trans-unit id="settings.backups.keep.info.file.multiple" datatype="html">
-        <source>(die <x id="START_BOLD_TEXT" ctype="x-b" equiv-text="&lt;b&gt;"/><x id="INTERPOLATION" equiv-text="&lt;/b&gt; aktue"/><x id="CLOSE_BOLD_TEXT" ctype="x-b" equiv-text="aktuellsten D"/> aktuellsten Dateien) </source>
-        <target state="needs-translation">(die <x id="START_BOLD_TEXT" ctype="x-b" equiv-text="&lt;b&gt;"/><x id="INTERPOLATION" equiv-text="&lt;/b&gt; aktue"/><x id="CLOSE_BOLD_TEXT" ctype="x-b" equiv-text="aktuellsten D"/> aktuellsten Dateien) </target>
+        <source>(die <x id="START_BOLD_TEXT" ctype="x-b" equiv-text="&lt;b&gt;"/><x id="INTERPOLATION" equiv-text="&lt;/b&gt; aktue"/><x id="CLOSE_BOLD_TEXT" ctype="x-b" equiv-text="aktuellsten D"/> aktuellsten Dateien)</source>
+        <target state="translated">(les <x id="START_BOLD_TEXT" ctype="x-b" equiv-text="&lt;b&gt;"/></target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/settings/settings.html</context>
           <context context-type="linenumber">285,287</context>
@@ -10017,7 +10017,7 @@
       </trans-unit>
       <trans-unit id="settings.backups.keep.custom" datatype="html">
         <source>Anzahl</source>
-        <target state="needs-translation">Anzahl</target>
+        <target state="translated">Nombre</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/settings/settings.html</context>
           <context context-type="linenumber">188</context>
@@ -10025,7 +10025,7 @@
       </trans-unit>
       <trans-unit id="settings.backups.keep.info.current" datatype="html">
         <source>Eine Backup-Datei der aktuellsten Version jeder Projektdatenbank</source>
-        <target state="needs-translation">Eine Backup-Datei der aktuellsten Version jeder Projektdatenbank</target>
+        <target state="translated">Un fichier de sauvegarde de la dernière version de chaque base de données de projet</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/settings/settings.html</context>
           <context context-type="linenumber">225,227</context>
@@ -10033,7 +10033,7 @@
       </trans-unit>
       <trans-unit id="settings.backups.keep.info.custom.single" datatype="html">
         <source>Eine Backup-Datei <x id="START_BOLD_TEXT" ctype="x-b" equiv-text="&lt;b&gt;"/>jede<x id="CLOSE_BOLD_TEXT" ctype="x-b" equiv-text="&lt;/b&gt;"/> Stunde </source>
-        <target state="needs-translation">Eine Backup-Datei <x id="START_BOLD_TEXT" ctype="x-b" equiv-text="&lt;b&gt;"/>jede<x id="CLOSE_BOLD_TEXT" ctype="x-b" equiv-text="&lt;/b&gt;"/> Stunde </target>
+        <target state="translated">Un fichier de sauvegarde <x id="START_BOLD_TEXT" ctype="x-b" equiv-text="&lt;b&gt;"/> </target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/settings/settings.html</context>
           <context context-type="linenumber">230,232</context>
@@ -10041,7 +10041,7 @@
       </trans-unit>
       <trans-unit id="settings.backups.keep.info.custom.multiple" datatype="html">
         <source>Eine Backup-Datei alle <x id="START_BOLD_TEXT" ctype="x-b" equiv-text="&lt;b&gt;"/><x id="INTERPOLATION" equiv-text="ps.customInterval}}"/><x id="CLOSE_BOLD_TEXT" ctype="x-b" equiv-text="Stunden"/> Stunden </source>
-        <target state="needs-translation">Eine Backup-Datei alle <x id="START_BOLD_TEXT" ctype="x-b" equiv-text="&lt;b&gt;"/><x id="INTERPOLATION" equiv-text="ps.customInterval}}"/><x id="CLOSE_BOLD_TEXT" ctype="x-b" equiv-text="Stunden"/> Stunden </target>
+        <target state="translated">Un fichier de sauvegarde toutes les <x id="START_BOLD_TEXT" ctype="x-b" equiv-text="&lt;b&gt;"/> </target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/settings/settings.html</context>
           <context context-type="linenumber">234,236</context>
@@ -10049,15 +10049,15 @@
       </trans-unit>
       <trans-unit id="settings.backups.size.info" datatype="html">
         <source>Aktuell beanspruchter Festplattenspeicher: <x id="START_BOLD_TEXT" ctype="x-b" equiv-text="&lt;b&gt;"/><x id="INTERPOLATION" equiv-text="zeLabel }}"/><x id="CLOSE_BOLD_TEXT" ctype="x-b"/></source>
-        <target state="needs-translation">Aktuell beanspruchter Festplattenspeicher: <x id="START_BOLD_TEXT" ctype="x-b" equiv-text="&lt;b&gt;"/><x id="INTERPOLATION" equiv-text="zeLabel }}"/><x id="CLOSE_BOLD_TEXT" ctype="x-b"/></target>
+        <target state="translated">Espace disque actuellement utilisé : <x id="START_BOLD_TEXT" ctype="x-b" equiv-text="&lt;b&gt;"/></target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/settings/settings.html</context>
           <context context-type="linenumber">257,259</context>
         </context-group>
       </trans-unit>
       <trans-unit id="settings.backups.keep.info.file.single" datatype="html">
-        <source>(die <x id="START_BOLD_TEXT" ctype="x-b" equiv-text="&lt;b&gt;"/>aktuellste<x id="CLOSE_BOLD_TEXT" ctype="x-b" equiv-text="&lt;/b&gt;"/> Datei) </source>
-        <target state="needs-translation">(die <x id="START_BOLD_TEXT" ctype="x-b" equiv-text="&lt;b&gt;"/>aktuellste<x id="CLOSE_BOLD_TEXT" ctype="x-b" equiv-text="&lt;/b&gt;"/> Datei) </target>
+        <source>(die <x id="START_BOLD_TEXT" ctype="x-b" equiv-text="&lt;b&gt;"/>aktuellste<x id="CLOSE_BOLD_TEXT" ctype="x-b" equiv-text="&lt;/b&gt;"/> Datei)</source>
+        <target state="translated">(le <x id="START_BOLD_TEXT" ctype="x-b" equiv-text="&lt;b&gt;"/></target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/settings/settings.html</context>
           <context context-type="linenumber">281,283</context>
@@ -10129,7 +10129,7 @@
       </trans-unit>
       <trans-unit id="util.dimension.measurementDevice" datatype="html">
         <source>Messgerät:</source>
-        <target state="needs-translation">Messgerät:</target>
+        <target state="translated">Appareil de mesure :</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/app.component.ts</context>
           <context context-type="linenumber">150</context>
@@ -10225,7 +10225,7 @@
       </trans-unit>
       <trans-unit id="util.volume.measurementTechnique" datatype="html">
         <source>Messverfahren:</source>
-        <target state="needs-translation">Messverfahren:</target>
+        <target state="translated">Méthode de mesure :</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/app.component.ts</context>
           <context context-type="linenumber">161</context>
@@ -10793,7 +10793,7 @@
       </trans-unit>
       <trans-unit id="resources.map.zValuesAlertModal.header" datatype="html" xml:space="preserve">
         <source>Geometrie ohne Höhenwerte speichern?</source>
-        <target state="needs-translation" state-qualifier="leveraged-mt">Geometrie ohne Höhenwerte speichern?</target>
+        <target state="translated">Enregistrer la géométrie sans valeurs de hauteur ?</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/resources/map/map/z-values-alert-modal.html</context>
           <context context-type="linenumber">2</context>
@@ -10801,7 +10801,7 @@
       </trans-unit>
       <trans-unit id="resources.map.zValuesAlertModal.alert.1" datatype="html" xml:space="preserve">
         <source>Bitte beachten Sie, dass sämtliche Höheninformationen (Z-Werte) der Geometrie durch das manuelle Editieren auf der Karte <x id="START_BOLD_TEXT" ctype="x-b" equiv-text="&lt;b&gt;"/>vollständig entfernt<x id="CLOSE_BOLD_TEXT" ctype="x-b" equiv-text="&lt;/b&gt;"/> werden. </source>
-        <target state="needs-translation" state-qualifier="leveraged-mt">Bitte beachten Sie, dass sämtliche Höheninformationen (Z-Werte) der Geometrie durch das manuelle Editieren auf der Karte <x id="START_BOLD_TEXT" ctype="x-b" equiv-text="&lt;b&gt;"/>vollständig entfernt<x id="CLOSE_BOLD_TEXT" ctype="x-b" equiv-text="&lt;/b&gt;"/> werden. </target>
+        <target state="translated">Veuillez noter que toutes les informations d'altitude (valeurs Z) de la géométrie seront <x id="START_BOLD_TEXT" ctype="x-b" equiv-text="&lt;b&gt;"/> </target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/resources/map/map/z-values-alert-modal.html</context>
           <context context-type="linenumber">7,10</context>
@@ -10809,7 +10809,7 @@
       </trans-unit>
       <trans-unit id="resources.map.zValuesAlertModal.alert.2" datatype="html" xml:space="preserve">
         <source>Bearbeiten Sie die Geometrie im Ressourceneditor oder über die Importfunktion, um die Z-Werte beizubehalten.</source>
-        <target state="needs-translation" state-qualifier="leveraged-mt">Bearbeiten Sie die Geometrie im Ressourceneditor oder über die Importfunktion, um die Z-Werte beizubehalten.</target>
+        <target state="translated">Modifiez la géométrie dans l'éditeur de ressources ou via la fonction d'importation afin de conserver les valeurs Z.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/resources/map/map/z-values-alert-modal.html</context>
           <context context-type="linenumber">11,13</context>
@@ -10817,7 +10817,7 @@
       </trans-unit>
       <trans-unit id="resources.map.zValuesAlertModal.question" datatype="html" xml:space="preserve">
         <source>Möchten Sie die Geometrie trotzdem speichern?</source>
-        <target state="needs-translation" state-qualifier="leveraged-mt">Möchten Sie die Geometrie trotzdem speichern?</target>
+        <target state="translated">Souhaitez-vous tout de même enregistrer la géométrie ?</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/resources/map/map/z-values-alert-modal.html</context>
           <context context-type="linenumber">15</context>
@@ -10825,7 +10825,7 @@
       </trans-unit>
       <trans-unit id="resources.map.zValuesAlertModal.saveGeometry" datatype="html" xml:space="preserve">
         <source>Geometrie speichern</source>
-        <target state="needs-translation" state-qualifier="leveraged-mt">Geometrie speichern</target>
+        <target state="translated">Enregistrer la géométrie</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/resources/map/map/z-values-alert-modal.html</context>
           <context context-type="linenumber">23</context>
@@ -10913,7 +10913,7 @@
       </trans-unit>
       <trans-unit id="navbar.taskbar.warnings.sectionTitle.invalidGeometry" datatype="html">
         <source>Ungültige <x id="START_BOLD_TEXT" ctype="x-b" equiv-text="&lt;b&gt;"/>Geometrie<x id="CLOSE_BOLD_TEXT" ctype="x-b" equiv-text="&lt;/b&gt;"/></source>
-        <target state="needs-translation" state-qualifier="leveraged-mt">Ungültige <x id="START_BOLD_TEXT" ctype="x-b" equiv-text="&lt;b&gt;"/>Geometrie<x id="CLOSE_BOLD_TEXT" ctype="x-b" equiv-text="&lt;/b&gt;"/></target>
+        <target state="translated"><x id="START_BOLD_TEXT" ctype="x-b" equiv-text="&lt;b&gt;"/> non valide</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/navbar/warnings/warnings-modal.html</context>
           <context context-type="linenumber">132,134</context>
@@ -10921,7 +10921,7 @@
       </trans-unit>
       <trans-unit id="navbar.taskbar.warnings.info.invalidGeometry" datatype="html">
         <source>Die eingetragene Geometrie enthält keine gültigen Koordinaten des Typs <x id="START_ITALIC_TEXT" ctype="x-i" equiv-text="&lt;i&gt;"/><x id="INTERPOLATION" equiv-text="Label}}"/><x id="CLOSE_ITALIC_TEXT" ctype="x-i" equiv-text="."/>. </source>
-        <target state="needs-translation" state-qualifier="leveraged-mt">Die eingetragene Geometrie enthält keine gültigen Koordinaten des Typs <x id="START_ITALIC_TEXT" ctype="x-i" equiv-text="&lt;i&gt;"/><x id="INTERPOLATION" equiv-text="Label}}"/><x id="CLOSE_ITALIC_TEXT" ctype="x-i" equiv-text="."/>. </target>
+        <target state="translated">La géométrie saisie ne contient aucune coordonnée valide du type <x id="START_ITALIC_TEXT" ctype="x-i" equiv-text="&lt;i&gt;"/> </target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/navbar/warnings/warnings-modal.html</context>
           <context context-type="linenumber">271,273</context>

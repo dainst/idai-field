@@ -6445,7 +6445,7 @@
       </trans-unit>
       <trans-unit id="messages.import.parser.error.csvHeadingPathItemTypeMismatch" datatype="html">
         <source>CSV-Header: Array Indices und Object keys dürfen nicht gemischt werden: [0]</source>
-        <target state="needs-translation">CSV-Header: Array Indices und Object keys dürfen nicht gemischt werden: [0]</target>
+        <target state="translated">En-tête CSV : il ne faut pas mélanger les indices de tableau et les clés d'objet : [0]</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/messages/m.ts</context>
           <context context-type="linenumber">1</context>
@@ -6453,7 +6453,7 @@
       </trans-unit>
       <trans-unit id="messages.import.error.csvHeadingArrayIndicesInvalidSequence" datatype="html">
         <source>Ungültige Sequenz für Array Indices in CSV-Header: [0]</source>
-        <target state="needs-translation">Ungültige Sequenz für Array Indices in CSV-Header: [0]</target>
+        <target state="translated">Séquence non valide pour les indices du tableau dans l'en-tête CSV : [0]</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/messages/m.ts</context>
           <context context-type="linenumber">1</context>
@@ -6461,7 +6461,7 @@
       </trans-unit>
       <trans-unit id="messages.import.error.csvRowsLengthMismatch" datatype="html">
         <source>Anzahl der Einträge in Zeile [0] stimmt nicht mit Anzahl der Einträge in Header überein</source>
-        <target state="needs-translation">Anzahl der Einträge in Zeile [0] stimmt nicht mit Anzahl der Einträge in Header überein</target>
+        <target state="translated">Le nombre d'entrées de la ligne [0] ne correspond pas au nombre d'entrées de l'en-tête</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/messages/m.ts</context>
           <context context-type="linenumber">1</context>
@@ -6469,7 +6469,7 @@
       </trans-unit>
       <trans-unit id="messages.import.error.parser.csv.notaboolean" datatype="html">
         <source>CSV fehlerhaft: Wert "[0]" in Spalte "[1]" ist kein Boolean.</source>
-        <target state="needs-translation">CSV fehlerhaft: Wert "[0]" in Spalte "[1]" ist kein Boolean.</target>
+        <target state="translated">Fichier CSV incorrect : la valeur « [0] » dans la colonne « [1] » n'est pas une valeur booléenne.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/messages/m.ts</context>
           <context context-type="linenumber">1</context>
@@ -6477,7 +6477,7 @@
       </trans-unit>
       <trans-unit id="messages.import.error.parser.csv.notanumber" datatype="html">
         <source>CSV fehlerhaft: Wert "[0]" in Spalte "[1]" ist keine Zahl.</source>
-        <target state="needs-translation">CSV fehlerhaft: Wert "[0]" in Spalte "[1]" ist keine Zahl.</target>
+        <target state="translated">Fichier CSV incorrect : la valeur « [0] » dans la colonne « [1] » n'est pas un nombre.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/messages/m.ts</context>
           <context context-type="linenumber">1</context>
@@ -6485,7 +6485,7 @@
       </trans-unit>
       <trans-unit id="messages.import.error.genericCsvError" datatype="html">
         <source>Beim Import ist ein Fehler aufgetreten: Die CSV-Daten konnten nicht gelesen werden.</source>
-        <target state="needs-translation">Beim Import ist ein Fehler aufgetreten: Die CSV-Daten konnten nicht gelesen werden.</target>
+        <target state="translated">Une erreur s'est produite lors de l'importation : les données CSV n'ont pas pu être lues.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/messages/m.ts</context>
           <context context-type="linenumber">1</context>
@@ -6493,7 +6493,7 @@
       </trans-unit>
       <trans-unit id="messages.import.error.mandatoryCsvFieldMissing" datatype="html">
         <source>Beim Import ist ein Fehler aufgetreten: In Zeile [0] fehlt das Pflichtfeld '[1]'.</source>
-        <target state="needs-translation">Beim Import ist ein Fehler aufgetreten: In Zeile [0] fehlt das Pflichtfeld '[1]'.</target>
+        <target state="translated">Une erreur s'est produite lors de l'importation : le champ obligatoire « [1] » manque à la ligne [0].</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/messages/m.ts</context>
           <context context-type="linenumber">1</context>
@@ -6501,7 +6501,7 @@
       </trans-unit>
       <trans-unit id="messages.import.error.invalidOperationResource" datatype="html">
         <source>Beim Import ist ein Fehler aufgetreten: Ressourcen der Kategorie [0] können der gewählten Maßnahme der Kategorie [1] nicht zugeordnet werden.</source>
-        <target state="needs-translation">Beim Import ist ein Fehler aufgetreten: Ressourcen der Kategorie [0] können der gewählten Maßnahme der Kategorie [1] nicht zugeordnet werden.</target>
+        <target state="translated">Une erreur s'est produite lors de l'importation : les ressources de la catégorie [0] ne peuvent pas être affectées à la mesure sélectionnée de la catégorie [1].</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/messages/m.ts</context>
           <context context-type="linenumber">1</context>
@@ -6509,7 +6509,7 @@
       </trans-unit>
       <trans-unit id="messages.import.error.operationsNotAllowed" datatype="html">
         <source>Wenn die Option 'Daten einer Maßnahme zuordnen' gewählt ist, darf die Import-Datei keine Maßnahmen enthalten.</source>
-        <target state="needs-translation">Wenn die Option 'Daten einer Maßnahme zuordnen' gewählt ist, darf die Import-Datei keine Maßnahmen enthalten.</target>
+        <target state="translated">Si l'option « Affecter les données à une mesure » est sélectionnée, le fichier d'importation ne doit contenir aucune mesure.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/messages/m.ts</context>
           <context context-type="linenumber">1</context>
@@ -6517,7 +6517,7 @@
       </trans-unit>
       <trans-unit id="messages.import.error.onlyplaceandoperationwithoutrecordedinallowed" datatype="html">
         <source>Wenn 'Keine Zuordnung' gewählt ist, müssen alle Ressourcen außer Maßnahmen oder Orte 'isChildOf'-Zuordnungen haben.</source>
-        <target state="needs-translation">Wenn 'Keine Zuordnung' gewählt ist, müssen alle Ressourcen außer Maßnahmen oder Orte 'isChildOf'-Zuordnungen haben.</target>
+        <target state="translated">Si l'option « Aucune association » est sélectionnée, toutes les ressources, à l'exception des actions et des lieux, doivent avoir des associations « isChildOf ».</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/messages/m.ts</context>
           <context context-type="linenumber">1</context>
@@ -6525,7 +6525,7 @@
       </trans-unit>
       <trans-unit id="messages.import.error.duplicateidentifier" datatype="html">
         <source>Mehrfach vorhandener Identifier in Importdatei: '[0]'.</source>
-        <target state="needs-translation">Mehrfach vorhandener Identifier in Importdatei: '[0]'.</target>
+        <target state="translated">Identifiant présent plusieurs fois dans le fichier d'importation : « [0] ».</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/messages/m.ts</context>
           <context context-type="linenumber">1</context>
@@ -6533,7 +6533,7 @@
       </trans-unit>
       <trans-unit id="messages.import.error.genericDatastoreError" datatype="html">
         <source>Beim Import ist ein Fehler aufgetreten: Die Ressource [0] konnte nicht gespeichert werden.</source>
-        <target state="needs-translation">Beim Import ist ein Fehler aufgetreten: Die Ressource [0] konnte nicht gespeichert werden.</target>
+        <target state="translated">Une erreur s'est produite lors de l'importation : la ressource [0] n'a pas pu être enregistrée.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/messages/m.ts</context>
           <context context-type="linenumber">1</context>
@@ -6541,7 +6541,7 @@
       </trans-unit>
       <trans-unit id="messages.import.error.rollbackError" datatype="html">
         <source>Beim Versuch, die bereits importierten Daten zu löschen, ist ein Fehler aufgetreten.</source>
-        <target state="needs-translation">Beim Versuch, die bereits importierten Daten zu löschen, ist ein Fehler aufgetreten.</target>
+        <target state="translated">Une erreur s'est produite lors de la tentative de suppression des données déjà importées.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/messages/m.ts</context>
           <context context-type="linenumber">1</context>
@@ -6549,7 +6549,7 @@
       </trans-unit>
       <trans-unit id="messages.import.error.missingRelationTarget" datatype="html">
         <source>Beim Import ist ein Fehler aufgetreten: Die als Ziel einer Relation angegebene Ressource mit der ID [0] konnte nicht gefunden werden.</source>
-        <target state="needs-translation">Beim Import ist ein Fehler aufgetreten: Die als Ziel einer Relation angegebene Ressource mit der ID [0] konnte nicht gefunden werden.</target>
+        <target state="translated">Une erreur s'est produite lors de l'importation : la ressource spécifiée comme destination d'une relation, dont l'ID est [0], est introuvable.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/messages/m.ts</context>
           <context context-type="linenumber">1</context>
@@ -6557,7 +6557,7 @@
       </trans-unit>
       <trans-unit id="messages.import.error.notInterrelated" datatype="html">
         <source>Beim Import ist ein Fehler aufgetreten: Verknüpfung bei '[0]' fehlerhaft.</source>
-        <target state="needs-translation">Beim Import ist ein Fehler aufgetreten: Verknüpfung bei '[0]' fehlerhaft.</target>
+        <target state="translated">Une erreur s'est produite lors de l'importation : lien incorrect à la position « [0] ».</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/messages/m.ts</context>
           <context context-type="linenumber">1</context>
@@ -6565,7 +6565,7 @@
       </trans-unit>
       <trans-unit id="messages.import.error.emptyRelation" datatype="html">
         <source>Beim Import ist ein Fehler aufgetreten: Leere Relation bei '[0]'.</source>
-        <target state="needs-translation">Beim Import ist ein Fehler aufgetreten: Leere Relation bei '[0]'.</target>
+        <target state="translated">Une erreur s'est produite lors de l'importation : relation vide pour « [0] ».</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/messages/m.ts</context>
           <context context-type="linenumber">1</context>
@@ -6573,7 +6573,7 @@
       </trans-unit>
       <trans-unit id="messages.import.error.liesWithinRecordedInMismatch" datatype="html">
         <source>'parent' zeigt auf Resource einer anderen Maßnahme. Bezeichner: '[0]'.</source>
-        <target state="needs-translation">'parent' zeigt auf Resource einer anderen Maßnahme. Bezeichner: '[0]'.</target>
+        <target state="translated">« parent » pointe vers la ressource d'une autre mesure. Identifiant : « [0] ».</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/messages/m.ts</context>
           <context context-type="linenumber">1</context>
@@ -6581,7 +6581,7 @@
       </trans-unit>
       <trans-unit id="messages.importerrors.parentassignmenttooperationnotallowed" datatype="html">
         <source>Wenn der Modus 'Daten einer Maßnahme zuordnen gewählt ist', dürfen keine Zuordnungen zu Maßnahmen per 'parent' vorgenommen werden.</source>
-        <target state="needs-translation">Wenn der Modus 'Daten einer Maßnahme zuordnen gewählt ist', dürfen keine Zuordnungen zu Maßnahmen per 'parent' vorgenommen werden.</target>
+        <target state="translated">Lorsque le mode « Affecter les données à une mesure » est sélectionné, aucune affectation à des mesures ne doit être effectuée via « parent ».</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/messages/m.ts</context>
           <context context-type="linenumber">1</context>
@@ -6589,7 +6589,7 @@
       </trans-unit>
       <trans-unit id="messages.Import.ImportErrors.parentMustNotBeArray" datatype="html">
         <source>Fehler bei Ressource mit Bezeichner '[0]'. Die 'parent'-Relation darf kein Array sein.</source>
-        <target state="needs-translation">Fehler bei Ressource mit Bezeichner '[0]'. Die 'parent'-Relation darf kein Array sein.</target>
+        <target state="translated">Erreur concernant la ressource portant l'identifiant « [0] ». La relation « parent » ne doit pas être un tableau.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/messages/m.ts</context>
           <context context-type="linenumber">1</context>
@@ -6597,7 +6597,7 @@
       </trans-unit>
       <trans-unit id="messages.Import.ImportErrors.relationMustBeArray" datatype="html">
         <source>Fehler bei Ressource mit Bezeichner '[0]'. Relationen ausser 'isChildOf' müssen Arrays sein.</source>
-        <target state="needs-translation">Fehler bei Ressource mit Bezeichner '[0]'. Relationen ausser 'isChildOf' müssen Arrays sein.</target>
+        <target state="translated">Erreur concernant la ressource portant l'identifiant « [0] ». Les relations autres que « isChildOf » doivent être des tableaux.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/messages/m.ts</context>
           <context context-type="linenumber">1</context>
@@ -6605,7 +6605,7 @@
       </trans-unit>
       <trans-unit id="messages.import.error.prevalidation.missingRelationTarget" datatype="html">
         <source>Beim Import ist ein Fehler aufgetreten: Die als Ziel einer Relation angegebene Ressource mit dem Bezeichner '[0]' konnte nicht gefunden werden.</source>
-        <target state="needs-translation">Beim Import ist ein Fehler aufgetreten: Die als Ziel einer Relation angegebene Ressource mit dem Bezeichner '[0]' konnte nicht gefunden werden.</target>
+        <target state="translated">Une erreur s'est produite lors de l'importation : la ressource spécifiée comme destination d'une relation et portant l'identifiant « [0] » est introuvable.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/messages/m.ts</context>
           <context context-type="linenumber">1</context>
@@ -6613,7 +6613,7 @@
       </trans-unit>
       <trans-unit id="messages.import.error.noOperationAssignable" datatype="html">
         <source>Beim Import ist ein Fehler aufgetreten: Eine Ressource konnte keiner Maßnahme mit dem Bezeichner '[0]' zugeordnet werden.</source>
-        <target state="needs-translation">Beim Import ist ein Fehler aufgetreten: Eine Ressource konnte keiner Maßnahme mit dem Bezeichner '[0]' zugeordnet werden.</target>
+        <target state="translated">Une erreur s'est produite lors de l'importation : une ressource n'a pas pu être affectée à une mesure portant l'identifiant « [0] ».</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/messages/m.ts</context>
           <context context-type="linenumber">1</context>
@@ -6621,7 +6621,7 @@
       </trans-unit>
       <trans-unit id="messages.import.error.noFeatureAssignable" datatype="html">
         <source>Beim Import ist ein Fehler aufgetreten: Eine Ressource konnte keiner stratigraphischen Einheit zugeordnet werden. Ziel-Bezeichner oder Fehler: '[0]'</source>
-        <target state="needs-translation">Beim Import ist ein Fehler aufgetreten: Eine Ressource konnte keiner stratigraphischen Einheit zugeordnet werden. Ziel-Bezeichner oder Fehler: '[0]'</target>
+        <target state="translated">Une erreur s'est produite lors de l'importation : une ressource n'a pu être attribuée à aucune unité stratigraphique. Identifiant de destination ou erreur : « [0] »</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/messages/m.ts</context>
           <context context-type="linenumber">1</context>
@@ -6629,7 +6629,7 @@
       </trans-unit>
       <trans-unit id="messages.import.error.shapefile.readError" datatype="html">
         <source>Beim Import ist ein Fehler aufgetreten: Die Datei konnte nicht gelesen werden. Bitte wählen Sie ein gültiges Shapefile (.shp) aus.</source>
-        <target state="needs-translation">Beim Import ist ein Fehler aufgetreten: Die Datei konnte nicht gelesen werden. Bitte wählen Sie ein gültiges Shapefile (.shp) aus.</target>
+        <target state="translated">Une erreur s'est produite lors de l'importation : le fichier n'a pas pu être lu. Veuillez sélectionner un fichier Shapefile (.shp) valide.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/messages/m.ts</context>
           <context context-type="linenumber">1</context>
@@ -6637,7 +6637,7 @@
       </trans-unit>
       <trans-unit id="messages.import.error.catalog.generic" datatype="html">
         <source>Beim Import ist ein Fehler aufgetreten: Der Katalog konnte nicht importiert werden.</source>
-        <target state="needs-translation">Beim Import ist ein Fehler aufgetreten: Der Katalog konnte nicht importiert werden.</target>
+        <target state="translated">Une erreur s'est produite lors de l'importation : le catalogue n'a pas pu être importé.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/messages/m.ts</context>
           <context context-type="linenumber">1</context>
@@ -10441,7 +10441,7 @@
       </trans-unit>
       <trans-unit id="messages.import.error.generic" datatype="html">
         <source>Import fehlgeschlagen.</source>
-        <target state="needs-translation">Import fehlgeschlagen.</target>
+        <target state="translated">Échec de l'importation.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/messages/m.ts</context>
           <context context-type="linenumber">600</context>

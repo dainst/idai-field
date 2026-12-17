@@ -6645,15 +6645,15 @@
       </trans-unit>
       <trans-unit id="messages.import.validation.error.invalidCategory" datatype="html">
         <source>Ungültige Kategoriedefinition: '[0]'</source>
-        <target state="needs-translation">Ungültige Kategoriedefinition: '[0]'</target>
+        <target state="translated">Définition de catégorie non valide : « [0] »</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/messages/m.ts</context>
           <context context-type="linenumber">1</context>
         </context-group>
       </trans-unit>
       <trans-unit id="messages.import.validation.error.mustHaveLiesWithin" datatype="html">
-        <source>Ressourcen der Kategorie '[0]' müssen innerhalb von anderen Ressourcen angelegt werden. Betroffen ist: '[1]'.</source>
-        <target state="needs-translation">Ressourcen der Kategorie '[0]' müssen innerhalb von anderen Ressourcen angelegt werden. Betroffen ist: '[1]'.</target>
+        <source>Ressourcen der Kategorie '[0]' müssen innerhalb von anderen Ressourcen angelegt werden. Betroffene Ressource: '[1]'.</source>
+        <target state="translated">Les ressources de la catégorie « [0] » doivent être créées au sein d'autres ressources. Cela concerne : « [1] ».</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/messages/m.ts</context>
           <context context-type="linenumber">1</context>
@@ -6661,7 +6661,7 @@
       </trans-unit>
       <trans-unit id="messages.import.validation.error.targetCategoryRangeMismatch" datatype="html">
         <source>Eine Ressource der Kategorie '[2]' darf nicht mittels '[1]' mit '[0]' verknüpft werden.</source>
-        <target state="needs-translation">Eine Ressource der Kategorie '[2]' darf nicht mittels '[1]' mit '[0]' verknüpft werden.</target>
+        <target state="translated">Une ressource de la catégorie « [2] » ne doit pas être liée à « [0] » via « [1] ».</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/messages/m.ts</context>
           <context context-type="linenumber">1</context>
@@ -6669,7 +6669,7 @@
       </trans-unit>
       <trans-unit id="messages.import.validation.error.invalidField" datatype="html">
         <source>Fehlende Felddefinition für das Feld '[1]' einer Ressource der Kategorie '[0]'.</source>
-        <target state="needs-translation">Fehlende Felddefinition für das Feld '[1]' einer Ressource der Kategorie '[0]'.</target>
+        <target state="translated">Définition manquante pour le champ « [1] » d'une ressource de la catégorie « [0] ».</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/messages/m.ts</context>
           <context context-type="linenumber">1</context>
@@ -6677,7 +6677,7 @@
       </trans-unit>
       <trans-unit id="messages.import.validation.error.invalidFields" datatype="html">
         <source>Fehlende Felddefinitionen für die Felder '[1]' einer Ressource der Kategorie '[0]'.</source>
-        <target state="needs-translation">Fehlende Felddefinitionen für die Felder '[1]' einer Ressource der Kategorie '[0]'.</target>
+        <target state="translated">Définitions manquantes pour les champs « [1] » d'une ressource de la catégorie « [0] ».</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/messages/m.ts</context>
           <context context-type="linenumber">1</context>
@@ -6685,7 +6685,7 @@
       </trans-unit>
       <trans-unit id="messages.import.validation.error.invalidRelationField" datatype="html">
         <source>Fehlende Definition für die Relation '[1]' einer Ressource der Kategorie '[0]'.</source>
-        <target state="needs-translation">Fehlende Definition für die Relation '[1]' einer Ressource der Kategorie '[0]'.</target>
+        <target state="translated">Définition manquante pour la relation « [1] » d'une ressource de la catégorie « [0] ».</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/messages/m.ts</context>
           <context context-type="linenumber">1</context>
@@ -6693,7 +6693,7 @@
       </trans-unit>
       <trans-unit id="messages.import.validation.error.invalidRelationFields" datatype="html">
         <source>Fehlende Definitionen für die Relationen '[1]' einer Ressource der Kategorie '[0]'.</source>
-        <target state="needs-translation">Fehlende Definitionen für die Relationen '[1]' einer Ressource der Kategorie '[0]'.</target>
+        <target state="translated">Définitions manquantes pour les relations « [1] » d'une ressource de la catégorie « [0] ».</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/messages/m.ts</context>
           <context context-type="linenumber">1</context>
@@ -6701,7 +6701,7 @@
       </trans-unit>
       <trans-unit id="messages.import.validation.error.invalidNumericValue" datatype="html">
         <source>Ungültiger Zahlenwert im Feld '[1]' einer Ressource der Kategorie '[0]'.</source>
-        <target state="needs-translation">Ungültiger Zahlenwert im Feld '[1]' einer Ressource der Kategorie '[0]'.</target>
+        <target state="translated">Valeur numérique non valide dans le champ « [1] » d'une ressource de la catégorie « [0] ».</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/messages/m.ts</context>
           <context context-type="linenumber">1</context>
@@ -6709,7 +6709,7 @@
       </trans-unit>
       <trans-unit id="messages.import.validation.error.invalidNumericValues" datatype="html">
         <source>Ungültige Zahlenwerte in den folgenden Feldern einer Ressource der Kategorie '[0]': [1].</source>
-        <target state="needs-translation">Ungültige Zahlenwerte in den folgenden Feldern einer Ressource der Kategorie '[0]': [1].</target>
+        <target state="translated">Valeurs numériques non valides dans les champs suivants d'une ressource de la catégorie « [0] » : [1].</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/messages/m.ts</context>
           <context context-type="linenumber">1</context>
@@ -6717,7 +6717,7 @@
       </trans-unit>
       <trans-unit id="messages.import.validation.error.invalidUrl" datatype="html">
         <source>Ungültige URL im Feld '[1]' einer Ressource der Kategorie '[0]'.</source>
-        <target state="needs-translation">Ungültige URL im Feld '[1]' einer Ressource der Kategorie '[0]'.</target>
+        <target state="translated">URL non valide dans le champ « [1] » d'une ressource de la catégorie « [0] ».</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/messages/m.ts</context>
           <context context-type="linenumber">1</context>
@@ -6725,23 +6725,23 @@
       </trans-unit>
       <trans-unit id="messages.import.validation.error.invalidUrls" datatype="html">
         <source>Ungültige URLs in den folgenden Feldern einer Ressource der Kategorie '[0]': [1].</source>
-        <target state="needs-translation">Ungültige URLs in den folgenden Feldern einer Ressource der Kategorie '[0]': [1].</target>
+        <target state="translated">URL non valides dans les champs suivants d'une ressource de la catégorie « [0] » : [1].</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/messages/m.ts</context>
           <context context-type="linenumber">1</context>
         </context-group>
       </trans-unit>
       <trans-unit id="messages.import.validation.error.invalidDate" datatype="html">
-        <source>Ungültige Datumsangabe im Feld '[1]' einer Ressource der Kategorie '[0]'. Format für Datumsangaben: "Tag.Monat.Jahr", z. B.: 01.01.2010</source>
-        <target state="needs-translation">Ungültige Datumsangabe im Feld '[1]' einer Ressource der Kategorie '[0]'. Format für Datumsangaben: "Tag.Monat.Jahr", z. B.: 01.01.2010</target>
+        <source>Ungültige Datumsangabe im Feld '[1]' einer Ressource der Kategorie '[0]'.</source>
+        <target state="translated">Date non valide dans le champ « [1] » d'une ressource de la catégorie « [0] ».</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/messages/m.ts</context>
           <context context-type="linenumber">1</context>
         </context-group>
       </trans-unit>
       <trans-unit id="messages.import.validation.error.invalidDates" datatype="html">
-        <source>Ungültige Datumsangaben in den folgenden Feldern einer Ressource der Kategorie '[0]': [1]. Format für Datumsangaben: "Tag.Monat.Jahr", z. B.: 01.01.2010</source>
-        <target state="needs-translation">Ungültige Datumsangaben in den folgenden Feldern einer Ressource der Kategorie '[0]': [1]. Format für Datumsangaben: "Tag.Monat.Jahr", z. B.: 01.01.2010</target>
+        <source>Ungültige Datumsangaben in den folgenden Feldern einer Ressource der Kategorie '[0]': [1].</source>
+        <target state="translated">Dates non valides dans les champs suivants d'une ressource de la catégorie « [0] » : [1].</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/messages/m.ts</context>
           <context context-type="linenumber">1</context>
@@ -6749,7 +6749,7 @@
       </trans-unit>
       <trans-unit id="messages.import.validation.error.invalidDatingValue" datatype="html">
         <source>Ungültige Datierung im Feld '[1]' einer Ressource der Kategorie '[0]'.</source>
-        <target state="needs-translation">Ungültige Datierung im Feld '[1]' einer Ressource der Kategorie '[0]'.</target>
+        <target state="translated">Date non valide dans le champ « [1] » d'une ressource de la catégorie « [0] ».</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/messages/m.ts</context>
           <context context-type="linenumber">1</context>
@@ -6757,7 +6757,7 @@
       </trans-unit>
       <trans-unit id="messages.import.validation.error.invalidDatingValues" datatype="html">
         <source>Ungültige Datierungen in den folgenden Feldern einer Ressource der Kategorie '[0]': [1].</source>
-        <target state="needs-translation">Ungültige Datierungen in den folgenden Feldern einer Ressource der Kategorie '[0]': [1].</target>
+        <target state="translated">Dates non valides dans les champs suivants d'une ressource de la catégorie « [0] » : [1].</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/messages/m.ts</context>
           <context context-type="linenumber">1</context>
@@ -6765,7 +6765,7 @@
       </trans-unit>
       <trans-unit id="messages.import.validation.error.invalidDimensionValue" datatype="html">
         <source>Ungültige Maßangabe im Feld '[1]' einer Ressource der Kategorie '[0]'.</source>
-        <target state="needs-translation">Ungültige Maßangabe im Feld '[1]' einer Ressource der Kategorie '[0]'.</target>
+        <target state="translated">Valeur de mesure non valide dans le champ « [1] » d'une ressource de la catégorie « [0] ».</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/messages/m.ts</context>
           <context context-type="linenumber">1</context>
@@ -6773,7 +6773,7 @@
       </trans-unit>
       <trans-unit id="messages.import.validation.error.invalidDimensionValues" datatype="html">
         <source>Ungültige Maßangaben in den folgenden Feldern einer Ressource der Kategorie '[0]': [1].</source>
-        <target state="needs-translation">Ungültige Maßangaben in den folgenden Feldern einer Ressource der Kategorie '[0]': [1].</target>
+        <target state="translated">Données de dimensions non valides dans les champs suivants d'une ressource de la catégorie « [0] » : [1].</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/messages/m.ts</context>
           <context context-type="linenumber">1</context>
@@ -6781,7 +6781,7 @@
       </trans-unit>
       <trans-unit id="messages.import.validation.error.invalidLiteratureValue" datatype="html">
         <source>Ungültiger Literaturverweis im Feld '[1]' einer Ressource der Kategorie '[0]'.</source>
-        <target state="needs-translation">Ungültiger Literaturverweis im Feld '[1]' einer Ressource der Kategorie '[0]'.</target>
+        <target state="translated">Référence bibliographique non valide dans le champ « [1] » d'une ressource de la catégorie « [0] ».</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/messages/m.ts</context>
           <context context-type="linenumber">1</context>
@@ -6789,7 +6789,7 @@
       </trans-unit>
       <trans-unit id="messages.import.validation.error.invalidLiteratureValues" datatype="html">
         <source>Ungültige Literaturverweise in den folgenden Feldern einer Ressource der Kategorie '[0]': [1].</source>
-        <target state="needs-translation">Ungültige Literaturverweise in den folgenden Feldern einer Ressource der Kategorie '[0]': [1].</target>
+        <target state="translated">Références bibliographiques non valides dans les champs suivants d'une ressource de la catégorie « [0] » : [1].</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/messages/m.ts</context>
           <context context-type="linenumber">1</context>
@@ -6797,7 +6797,7 @@
       </trans-unit>
       <trans-unit id="messages.import.validation.error.invalidCompositeValue" datatype="html">
         <source>Ungültiger Kompositfeld-Eintrag im Feld '[1]' einer Ressource der Kategorie '[0]'.</source>
-        <target state="needs-translation">Ungültiger Kompositfeld-Eintrag im Feld '[1]' einer Ressource der Kategorie '[0]'.</target>
+        <target state="translated">Entrée non valide dans le champ composite « [1] » d'une ressource de la catégorie « [0] ».</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/messages/m.ts</context>
           <context context-type="linenumber">1</context>
@@ -6805,7 +6805,7 @@
       </trans-unit>
       <trans-unit id="messages.import.validation.error.invalidCompositeValues" datatype="html">
         <source>Ungültige Kompositfeld-Einträge in den folgenden Feldern einer Ressource der Kategorie '[0]': [1].</source>
-        <target state="needs-translation">Ungültige Kompositfeld-Einträge in den folgenden Feldern einer Ressource der Kategorie '[0]': [1].</target>
+        <target state="translated">Entrées non valides dans les champs composites suivants d'une ressource de la catégorie « [0] » : [1].</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/messages/m.ts</context>
           <context context-type="linenumber">1</context>
@@ -6813,7 +6813,7 @@
       </trans-unit>
       <trans-unit id="messages.import.validation.error.invalidDropdownValues" datatype="html">
         <source>Ungültiger Bereich im Feld '[1]' einer Ressource der Kategorie '[0]'.</source>
-        <target state="needs-translation">Ungültiger Bereich im Feld '[1]' einer Ressource der Kategorie '[0]'.</target>
+        <target state="translated">Plage non valide dans le champ « [1] » d'une ressource de la catégorie « [0] ».</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/messages/m.ts</context>
           <context context-type="linenumber">1</context>
@@ -6821,23 +6821,23 @@
       </trans-unit>
       <trans-unit id="messages.import.validation.error.invalidMapLayerRelationTargets" datatype="html">
         <source>Die Relation 'hasDefaultMapLayer' einer Ressource der Kategorie '[0]' verweist auf eine oder mehrere Ressourcen, auf die nicht in der Relation 'hasMapLayer' verwiesen wird.</source>
-        <target state="needs-translation">Die Relation 'hasDefaultMapLayer' einer Ressource der Kategorie '[0]' verweist auf eine oder mehrere Ressourcen, auf die nicht in der Relation 'hasMapLayer' verwiesen wird.</target>
+        <target state="translated">La relation « hasDefaultMapLayer » d'une ressource de la catégorie « [0] » fait référence à une ou plusieurs ressources qui ne sont pas mentionnées dans la relation « hasMapLayer ».</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/messages/m.ts</context>
           <context context-type="linenumber">1</context>
         </context-group>
       </trans-unit>
       <trans-unit id="messages.import.validation.error.endDateBeforeBeginningDate" datatype="html">
-        <source>Das Enddatum einer Ressource der Kategorie '[0]' liegt vor dem Startdatum.</source>
-        <target state="needs-translation">Das Enddatum einer Ressource der Kategorie '[0]' liegt vor dem Startdatum.</target>
+        <source>Ungültige Datumsangabe im Feld '[1]' einer Ressource der Kategorie '[0]': Das Enddatum des Datumsbereichs liegt zeitlich vor dem Startdatum.</source>
+        <target state="translated">Date non valide dans le champ « [1] » d'une ressource de la catégorie « [0] » : la date de fin de la plage de dates est antérieure à la date de début.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/messages/m.ts</context>
           <context context-type="linenumber">1</context>
         </context-group>
       </trans-unit>
       <trans-unit id="messages.import.validation.error.missingProperty" datatype="html">
-        <source>Eigenschaft(en) einer Ressource der Kategorie '[0]' müssen vorhanden sein: '[1]'.</source>
-        <target state="needs-translation">Eigenschaft(en) einer Ressource der Kategorie '[0]' müssen vorhanden sein: '[1]'.</target>
+        <source>Folgende Felder einer Ressource der Kategorie '[0]' müssen vorhanden sein: '[1]'.</source>
+        <target state="translated">Une ou plusieurs propriétés d'une ressource de la catégorie « [0] » doivent être présentes : « [1] ».</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/messages/m.ts</context>
           <context context-type="linenumber">1</context>
@@ -6845,7 +6845,7 @@
       </trans-unit>
       <trans-unit id="messages.import.validation.error.maxCharactersExceeded" datatype="html">
         <source>Im Feld '[1]' der Kategorie '[0]' dürfen maximal [2] Zeichen eingetragen werden.</source>
-        <target state="needs-translation">Im Feld '[1]' der Kategorie '[0]' dürfen maximal [2] Zeichen eingetragen werden.</target>
+        <target state="translated">Le champ « [1] » de la catégorie « [0] » peut contenir au maximum [2] caractères.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/messages/m.ts</context>
           <context context-type="linenumber">1</context>
@@ -6853,7 +6853,7 @@
       </trans-unit>
       <trans-unit id="messages.import.validation.error.resourceLimitExceeded" datatype="html">
         <source>In diesem Projekt dürfen maximal [1] Ressourcen der Kategorie '[0]' angelegt werden.</source>
-        <target state="needs-translation">In diesem Projekt dürfen maximal [1] Ressourcen der Kategorie '[0]' angelegt werden.</target>
+        <target state="translated">Dans ce projet, il est possible de créer au maximum [1] ressource de la catégorie « [0] ».</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/messages/m.ts</context>
           <context context-type="linenumber">1</context>
@@ -6861,7 +6861,7 @@
       </trans-unit>
       <trans-unit id="messages.import.error.categoryNotAllowed" datatype="html">
         <source>Ressourcen der folgenden Kategorie sind beim Import nicht erlaubt: '[0]'</source>
-        <target state="needs-translation">Ressourcen der folgenden Kategorie sind beim Import nicht erlaubt: '[0]'</target>
+        <target state="translated">Les ressources de la catégorie suivante ne sont pas autorisées lors de l'importation : « [0] »</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/messages/m.ts</context>
           <context context-type="linenumber">1</context>
@@ -6869,31 +6869,31 @@
       </trans-unit>
       <trans-unit id="messages.import.error.categoryOnlyAllowedOnUpdate" datatype="html">
         <source>Ressourcen der folgenden Kategorie sind beim Import nur im Ergänzungsmodus erlaubt: '[0]'</source>
-        <target state="needs-translation">Ressourcen der folgenden Kategorie sind beim Import nur im Ergänzungsmodus erlaubt: '[0]'</target>
+        <target state="translated">Les ressources de la catégorie suivante ne sont autorisées qu'en mode « Complément » lors de l'importation : « [0] »</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/messages/m.ts</context>
           <context context-type="linenumber">1</context>
         </context-group>
       </trans-unit>
       <trans-unit id="messages.import.error.categoryCannotBeChanged" datatype="html">
-        <source>Die Kategorie kann beim Import nicht geändert werden. Betroffen ist: '[0]'</source>
-        <target state="needs-translation">Die Kategorie kann beim Import nicht geändert werden. Betroffen ist: '[0]'</target>
+        <source>Die Kategorie kann beim Import nicht geändert werden. Betroffene Ressource: '[0]'</source>
+        <target state="translated">La catégorie ne peut pas être modifiée lors de l'importation. Ressource concernée : « [0] »</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/messages/m.ts</context>
           <context context-type="linenumber">1</context>
         </context-group>
       </trans-unit>
       <trans-unit id="messages.import.error.emptySlotsInArraysForbidden" datatype="html">
-        <source>Leere Array-Felder sind nicht erlaubt. Betroffen ist: '[0]'</source>
-        <target state="needs-translation">Leere Array-Felder sind nicht erlaubt. Betroffen ist: '[0]'</target>
+        <source>Leere Listeneinträge sind nur am Ende der Liste erlaubt. Betroffene Ressource: '[0]'</source>
+        <target state="translated">Les entrées vides ne sont autorisées qu'à la fin de la liste. Ressource concernée : « [0] »</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/messages/m.ts</context>
           <context context-type="linenumber">1</context>
         </context-group>
       </trans-unit>
       <trans-unit id="messages.import.error.arrayOfHeterogeneousTypes" datatype="html">
-        <source>Arrays müssen konsistent Felder vom gleichen Typ beinhalten. Betroffen ist: '[0]'</source>
-        <target state="needs-translation">Arrays müssen konsistent Felder vom gleichen Typ beinhalten. Betroffen ist: '[0]'</target>
+        <source>Listenfelder müssen konsistent Einträge des gleichen Typs beinhalten. Betroffene Ressource: '[0]'</source>
+        <target state="translated">Les listes déroulantes doivent contenir uniquement des éléments du même type. Ressource concernée : « [0] »</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/messages/m.ts</context>
           <context context-type="linenumber">1</context>
@@ -6901,7 +6901,7 @@
       </trans-unit>
       <trans-unit id="messages.import.error.mustNotBeEmptyString" datatype="html">
         <source>Leere Strings sind nicht als Werte in Importdatensätzen erlaubt.</source>
-        <target state="needs-translation">Leere Strings sind nicht als Werte in Importdatensätzen erlaubt.</target>
+        <target state="translated">Les chaînes vides ne sont pas autorisées comme valeurs dans les enregistrements d'importation.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/messages/m.ts</context>
           <context context-type="linenumber">1</context>
@@ -6909,7 +6909,7 @@
       </trans-unit>
       <trans-unit id="messages.import.error.invalidFileFormat" datatype="html">
         <source>Die ausgewählte Datei kann nicht importiert werden. Gültige Dateiendungen sind: [0]</source>
-        <target state="needs-translation">Die ausgewählte Datei kann nicht importiert werden. Gültige Dateiendungen sind: [0]</target>
+        <target state="translated">Le fichier sélectionné ne peut pas être importé. Les extensions de fichier valides sont : [0]</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/messages/m.ts</context>
           <context context-type="linenumber">1</context>
@@ -6917,7 +6917,7 @@
       </trans-unit>
       <trans-unit id="messages.import.error.emptyObjectInResource" datatype="html">
         <source>Leere Objekte sind in Importdatensätzen nicht erlaubt (Ausnahme: Feld "relations").</source>
-        <target state="needs-translation">Leere Objekte sind in Importdatensätzen nicht erlaubt (Ausnahme: Feld "relations").</target>
+        <target state="translated">Les objets vides ne sont pas autorisés dans les enregistrements d'importation (exception : le champ « relations »).</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/messages/m.ts</context>
           <context context-type="linenumber">1</context>
@@ -6925,7 +6925,7 @@
       </trans-unit>
       <trans-unit id="messages.import.catalog.error.connected_type_deleted" datatype="html">
         <source>Update eines bestehenden Katalogs abgebrochen. Die bestehende Version enthält mit Funden verknüpfte Typen, die in der Import-Datei nicht mehr vorhanden sind. Bitte entfernen Sie die Verknüpfungen und starten den Import anschließend erneut. Betroffene Typen: [0]</source>
-        <target state="needs-translation">Update eines bestehenden Katalogs abgebrochen. Die bestehende Version enthält mit Funden verknüpfte Typen, die in der Import-Datei nicht mehr vorhanden sind. Bitte entfernen Sie die Verknüpfungen und starten den Import anschließend erneut. Betroffene Typen: [0]</target>
+        <target state="translated">Mise à jour d'un catalogue existant interrompue. La version actuelle contient des types associés à des découvertes qui ne figurent plus dans le fichier d'importation. Veuillez supprimer ces associations, puis relancer l'importation. Types concernés : [0]</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/messages/m.ts</context>
           <context context-type="linenumber">1</context>
@@ -6933,7 +6933,7 @@
       </trans-unit>
       <trans-unit id="messages.import.catalog.error.identifier_clash" datatype="html">
         <source>Katalogimport abgebrochen. Identifier-Konflikte mit Dokumenten der Datenbank. Identifier: [0]</source>
-        <target state="needs-translation">Katalogimport abgebrochen. Identifier-Konflikte mit Dokumenten der Datenbank. Identifier: [0]</target>
+        <target state="translated">Importation du catalogue interrompue. Conflits d'identifiants avec des documents de la base de données. Identifiant : [0]</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/messages/m.ts</context>
           <context context-type="linenumber">1</context>
@@ -6941,7 +6941,7 @@
       </trans-unit>
       <trans-unit id="messages.import.catalog.error.owner_must_not_reimport_catalog" datatype="html">
         <source>Katalogimport abgebrochen. Löschen Sie den Katalog '[0]', bevor Sie ihn erneut importieren.</source>
-        <target state="needs-translation">Katalogimport abgebrochen. Löschen Sie den Katalog '[0]', bevor Sie ihn erneut importieren.</target>
+        <target state="translated">Importation du catalogue interrompue. Supprimez le catalogue « [0] » avant de le réimporter.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/messages/m.ts</context>
           <context context-type="linenumber">1</context>
@@ -6949,7 +6949,7 @@
       </trans-unit>
       <trans-unit id="messages.import.catalog.error.owner_must_not_overwrite_existing_images" datatype="html">
         <source>Katalogimport abgebrochen. Importdatei beinhaltet Bilder, die bereits in der Datenbank vorhanden sind.</source>
-        <target state="needs-translation">Katalogimport abgebrochen. Importdatei beinhaltet Bilder, die bereits in der Datenbank vorhanden sind.</target>
+        <target state="translated">Importation du catalogue interrompue. Le fichier d'importation contient des images qui existent déjà dans la base de données.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/messages/m.ts</context>
           <context context-type="linenumber">1</context>
@@ -9305,7 +9305,7 @@
       </trans-unit>
       <trans-unit id="messages.import.validation.error.invalidDate.singleNotAllowed" datatype="html">
         <source>Ungültige Datumsangabe im Feld '[1]' einer Ressource der Kategorie '[0]': Die Angabe eines Einzeldatums ist für dieses Feld nicht erlaubt.</source>
-        <target state="needs-translation">Ungültige Datumsangabe im Feld '[1]' einer Ressource der Kategorie '[0]': Die Angabe eines Einzeldatums ist für dieses Feld nicht erlaubt.</target>
+        <target state="translated">Date non valide dans le champ « [1] » d'une ressource de la catégorie « [0] » : la saisie d'une date unique n'est pas autorisée dans ce champ.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/messages/m.ts</context>
           <context context-type="linenumber">630</context>
@@ -9313,7 +9313,7 @@
       </trans-unit>
       <trans-unit id="messages.import.validation.error.invalidDate.timeNotAllowed" datatype="html">
         <source>Ungültige Datumsangabe im Feld '[1]' einer Ressource der Kategorie '[0]': Die Angabe einer Uhrzeit ist für dieses Feld nicht erlaubt.</source>
-        <target state="needs-translation">Ungültige Datumsangabe im Feld '[1]' einer Ressource der Kategorie '[0]': Die Angabe einer Uhrzeit ist für dieses Feld nicht erlaubt.</target>
+        <target state="translated">Date non valide dans le champ « [1] » d'une ressource de la catégorie « [0] » : la saisie d'une heure n'est pas autorisée dans ce champ.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/messages/m.ts</context>
           <context context-type="linenumber">634</context>
@@ -9417,7 +9417,7 @@
       </trans-unit>
       <trans-unit id="messages.import.validation.error.invalidDate.rangeNotAllowed" datatype="html">
         <source>Ungültige Datumsangabe im Feld '[1]' einer Ressource der Kategorie '[0]': Die Angabe eines Datumsbereichs ist für dieses Feld nicht erlaubt.</source>
-        <target state="needs-translation">Ungültige Datumsangabe im Feld '[1]' einer Ressource der Kategorie '[0]': Die Angabe eines Datumsbereichs ist für dieses Feld nicht erlaubt.</target>
+        <target state="translated">Date non valide dans le champ « [1] » d'une ressource de la catégorie « [0] » : la saisie d'une plage de dates n'est pas autorisée pour ce champ.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/messages/m.ts</context>
           <context context-type="linenumber">626</context>
@@ -9425,7 +9425,7 @@
       </trans-unit>
       <trans-unit id="messages.import.validation.error.invalidDate.timeNotSet" datatype="html">
         <source>Ungültige Datumsangabe im Feld '[1]' einer Ressource der Kategorie '[0]': Die Angabe einer Uhrzeit ist für dieses Feld erforderlich.</source>
-        <target state="needs-translation">Ungültige Datumsangabe im Feld '[1]' einer Ressource der Kategorie '[0]': Die Angabe einer Uhrzeit ist für dieses Feld erforderlich.</target>
+        <target state="translated">Date non valide dans le champ « [1] » d'une ressource de la catégorie « [0] » : il est obligatoire d'indiquer une heure dans ce champ.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/messages/m.ts</context>
           <context context-type="linenumber">638</context>
@@ -10065,7 +10065,7 @@
       </trans-unit>
       <trans-unit id="messages.import.validation.error.invalidWorkflowRelationTargets" datatype="html">
         <source>Es dürfen nicht die selben Ressourcen sowohl als Ziele der Relation 'isCarriedOutOn' als auch der Relation 'resultsIn' angegeben werden.</source>
-        <target state="needs-translation">Es dürfen nicht die selben Ressourcen sowohl als Ziele der Relation 'isCarriedOutOn' als auch der Relation 'resultsIn' angegeben werden.</target>
+        <target state="translated">Les mêmes ressources ne doivent pas être spécifiées à la fois comme cibles de la relation « isCarriedOutOn » et de la relation « resultsIn ».</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/messages/m.ts</context>
           <context context-type="linenumber">703</context>
@@ -10137,7 +10137,7 @@
       </trans-unit>
       <trans-unit id="messages.import.validation.error.invalidWeightValues" datatype="html">
         <source>Ungültige Gewichtsangaben in den folgenden Feldern einer Ressource der Kategorie '[0]': [1].</source>
-        <target state="needs-translation">Ungültige Gewichtsangaben in den folgenden Feldern einer Ressource der Kategorie '[0]': [1].</target>
+        <target state="translated">Valeurs de poids non valides dans les champs suivants d'une ressource de la catégorie « [0] » : [1].</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/messages/m.ts</context>
           <context context-type="linenumber">691</context>
@@ -10145,7 +10145,7 @@
       </trans-unit>
       <trans-unit id="messages.import.validation.error.invalidVolumeValue" datatype="html">
         <source>Ungültige Volumenangabe im Feld '[1]' einer Ressource der Kategorie '[0]'.</source>
-        <target state="needs-translation">Ungültige Volumenangabe im Feld '[1]' einer Ressource der Kategorie '[0]'.</target>
+        <target state="translated">Valeur de volume non valide dans le champ « [1] » d'une ressource de la catégorie « [0] ».</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/messages/m.ts</context>
           <context context-type="linenumber">695</context>
@@ -10177,7 +10177,7 @@
       </trans-unit>
       <trans-unit id="messages.import.validation.error.invalidWeightValue" datatype="html">
         <source>Ungültige Gewichtsangabe im Feld '[1]' einer Ressource der Kategorie '[0]'.</source>
-        <target state="needs-translation">Ungültige Gewichtsangabe im Feld '[1]' einer Ressource der Kategorie '[0]'.</target>
+        <target state="translated">Valeur de poids non valide dans le champ « [1] » d'une ressource de la catégorie « [0] ».</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/messages/m.ts</context>
           <context context-type="linenumber">687</context>
@@ -10185,7 +10185,7 @@
       </trans-unit>
       <trans-unit id="messages.import.validation.error.invalidVolumeValues" datatype="html">
         <source>Ungültige Volumenangaben in den folgenden Feldern einer Ressource der Kategorie '[0]': [1].</source>
-        <target state="needs-translation">Ungültige Volumenangaben in den folgenden Feldern einer Ressource der Kategorie '[0]': [1].</target>
+        <target state="translated">Valeurs de volume non valides dans les champs suivants d'une ressource de la catégorie « [0] » : [1].</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/messages/m.ts</context>
           <context context-type="linenumber">699</context>
@@ -10341,7 +10341,7 @@
       </trans-unit>
       <trans-unit id="messages.import.validation.error.duplicateQrCodeInImportFile" datatype="html">
         <source>Der QR-Code '[0]' ist in mehr als einem Importdatensatz eingetragen.</source>
-        <target state="needs-translation">Der QR-Code '[0]' ist in mehr als einem Importdatensatz eingetragen.</target>
+        <target state="translated">Le code QR « [0] » figure dans plusieurs enregistrements d'importation.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/messages/m.ts</context>
           <context context-type="linenumber">745</context>
@@ -10349,7 +10349,7 @@
       </trans-unit>
       <trans-unit id="messages.import.validation.error.duplicateQrCodeInProject" datatype="html">
         <source>Der QR-Code '[0]' ist bereits der Ressource '[1]' zugeordnet.</source>
-        <target state="needs-translation">Der QR-Code '[0]' ist bereits der Ressource '[1]' zugeordnet.</target>
+        <target state="translated">Le code QR « [0] » est déjà associé à la ressource « [1] ».</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/messages/m.ts</context>
           <context context-type="linenumber">749</context>

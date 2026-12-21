@@ -149,7 +149,7 @@
       </trans-unit>
       <trans-unit id="ngb.progressbar.value" datatype="html" xml:space="preserve">
         <source><x id="INTERPOLATION" equiv-text="eturn this._max"/></source>
-        <target state="needs-translation"><x id="INTERPOLATION" equiv-text="eturn this._max"/>%</target>
+        <target state="translated"><x id="INTERPOLATION" equiv-text="barConfig);  pu"/></target>
         <context-group purpose="location">
           <context context-type="sourcefile">node_modules/@ng-bootstrap/src/progressbar/progressbar.ts</context>
           <context context-type="linenumber">28</context>
@@ -9211,7 +9211,7 @@
       </trans-unit>
       <trans-unit id="configuration.deleteField.body.notAllowed.conditionalField" datatype="html" xml:space="preserve">
         <source>Das Feld <x id="START_TAG_CODE" ctype="x-code" equiv-text="&lt;code&gt;"/><x id="INTERPOLATION" equiv-text="&lt;/cod"/><x id="CLOSE_TAG_CODE" ctype="x-code" equiv-text="konfiguriert"/> kann nicht gelöscht werden, solange es als Bedingungsfeld für das Feld <x id="START_TAG_CODE" ctype="x-code" equiv-text="&lt;code&gt;"/><x id="INTERPOLATION_1" equiv-text="ame}}"/><x id="CLOSE_TAG_CODE" ctype="x-code" equiv-text="konfiguriert"/> konfiguriert ist. </source>
-        <target state="needs-translation">Alan <x id="START_TAG_CODE" ctype="x-code" equiv-text="&lt;code&gt;"/><x id="INTERPOLATION" equiv-text="&lt;/cod"/><x id="CLOSE_TAG_CODE" ctype="x-code" equiv-text="konfiguriert"/>, <x id="START_TAG_CODE" ctype="x-code" equiv-text="&lt;code&gt;"/><x id="INTERPOLATION_1" equiv-text="ldName()}}"/><x id="CLOSE_TAG_CODE" ctype="x-code" equiv-text="konfiguriert"/> alan için bir koşul alanı olarak yapılandırıldığı sürece silinemez. </target>
+        <target state="translated"><x id="START_TAG_CODE" ctype="x-code" equiv-text="&lt;code&gt;"/><x id="INTERPOLATION" equiv-text="&lt;/cod"/><x id="CLOSE_TAG_CODE" ctype="x-code" equiv-text="konfiguriert"/> alanı, <x id="START_TAG_CODE" ctype="x-code" equiv-text="&lt;code&gt;"/><x id="INTERPOLATION_1" equiv-text="ame}}"/><x id="CLOSE_TAG_CODE" ctype="x-code" equiv-text="konfiguriert"/> alanı için bir koşul alanı olarak yapılandırıldığı sürece silinemez. </target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/configuration/delete/delete-field-modal.html</context>
           <context context-type="linenumber">14,17</context>
@@ -10499,7 +10499,7 @@
       </trans-unit>
       <trans-unit id="resources.gridList.useTypeManagement" datatype="html" xml:space="preserve">
         <source>Fügen Sie die Kategorien "Typ" und "Typenkatalog" zur Projektkonfiguration hinzu, um die Typenverwaltung zu verwenden.</source>
-        <target state="needs-translation" state-qualifier="leveraged-mt">Fügen Sie die Kategorien "Typ" und "Typenkatalog" zur Projektkonfiguration hinzu, um die Typenverwaltung zu verwenden.</target>
+        <target state="translated">Tür yönetimini kullanabilmek için proje yapılandırmasına "Tür" ve "Tür kataloğu" kategorilerini ekleyin.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/resources/grid-list/grid-list.html</context>
           <context context-type="linenumber">21,24</context>
@@ -10507,7 +10507,7 @@
       </trans-unit>
       <trans-unit id="resources.gridList.useInventoryManagement" datatype="html" xml:space="preserve">
         <source>Fügen Sie die Kategorie "Aufbewahrungsort" zur Projektkonfiguration hinzu, um die Inventarisierung zu verwenden.</source>
-        <target state="needs-translation" state-qualifier="leveraged-mt">Fügen Sie die Kategorie "Aufbewahrungsort" zur Projektkonfiguration hinzu, um die Inventarisierung zu verwenden.</target>
+        <target state="translated">Envanter tutma özelliğini kullanabilmek için proje yapılandırmasına "Depolama yeri" kategorisini ekleyin.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/resources/grid-list/grid-list.html</context>
           <context context-type="linenumber">25,28</context>
@@ -10651,7 +10651,7 @@
       </trans-unit>
       <trans-unit id="condition.filledIn" datatype="html" xml:space="preserve">
         <source>Feld ausgefüllt</source>
-        <target state="needs-translation" state-qualifier="leveraged-mt">Feld ausgefüllt</target>
+        <target state="translated">Alan dolgusu</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/app.component.ts</context>
           <context context-type="linenumber">248</context>
@@ -10659,7 +10659,7 @@
       </trans-unit>
       <trans-unit id="widgets.categoryPicker.showOrHideCategory" datatype="html" xml:space="preserve">
         <source>Geometrien dieser Kategorie ein-/ausblenden</source>
-        <target state="needs-translation" state-qualifier="leveraged-mt">Geometrien dieser Kategorie ein-/ausblenden</target>
+        <target state="translated">Bu kategorideki geometrileri göster/gizle</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/widgets/category-picker.html</context>
           <context context-type="linenumber">54</context>
@@ -10671,7 +10671,7 @@
       </trans-unit>
       <trans-unit id="widgets.categoryPicker.focusCategory" datatype="html" xml:space="preserve">
         <source>Geometrien dieser Kategorie fokussieren</source>
-        <target state="needs-translation" state-qualifier="leveraged-mt">Geometrien dieser Kategorie fokussieren</target>
+        <target state="translated">Bu kategorideki odak geometrileri</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/widgets/category-picker.html</context>
           <context context-type="linenumber">68</context>
@@ -10683,7 +10683,7 @@
       </trans-unit>
       <trans-unit id="configuration.field.subfields" datatype="html" xml:space="preserve">
         <source>Unterfelder</source>
-        <target state="needs-translation" state-qualifier="leveraged-mt">Unterfelder</target>
+        <target state="translated">Alt alanlar</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/configuration/browse/configuration-field.html</context>
           <context context-type="linenumber">43</context>
@@ -10691,7 +10691,7 @@
       </trans-unit>
       <trans-unit id="configuration.field.subfield.valuelistFromProjectField" datatype="html" xml:space="preserve">
         <source>Die Werteliste für dieses Unterfeld entspricht den Einträgen im Feld <x id="START_TAG_CODE" ctype="x-code" equiv-text="&lt;code&gt;"/><x id="INTERPOLATION" equiv-text="tFromProjectField}}"/><x id="CLOSE_TAG_CODE" ctype="x-code" equiv-text="der Projek"/> der Projekteinstellungen. </source>
-        <target state="needs-translation" state-qualifier="leveraged-mt">Die Werteliste für dieses Unterfeld entspricht den Einträgen im Feld <x id="START_TAG_CODE" ctype="x-code" equiv-text="&lt;code&gt;"/><x id="INTERPOLATION" equiv-text="tFromProjectField}}"/><x id="CLOSE_TAG_CODE" ctype="x-code" equiv-text="der Projek"/> der Projekteinstellungen. </target>
+        <target state="translated">Bu alt alan için değer listesi, proje ayarlarındaki <x id="START_TAG_CODE" ctype="x-code" equiv-text="&lt;code&gt;"/><x id="INTERPOLATION" equiv-text="tFromProjectField}}"/><x id="CLOSE_TAG_CODE" ctype="x-code" equiv-text="der Projek"/> alanında yer alan girdilere karşılık gelir. </target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/configuration/browse/configuration-field.html</context>
           <context context-type="linenumber">62,65</context>
@@ -10699,7 +10699,7 @@
       </trans-unit>
       <trans-unit id="configuration.existsCondition" datatype="html" xml:space="preserve">
         <source>Feld beliebig ausgefüllt</source>
-        <target state="needs-translation" state-qualifier="leveraged-mt">Feld beliebig ausgefüllt</target>
+        <target state="translated">Herhangi bir değerle doldurulmuş alan</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/configuration/editor/field/widgets/condition-section.html</context>
           <context context-type="linenumber">27</context>
@@ -10707,7 +10707,7 @@
       </trans-unit>
       <trans-unit id="configuration.editableOnMap" datatype="html" xml:space="preserve">
         <source>Bearbeitung auf der Karte erlauben</source>
-        <target state="needs-translation" state-qualifier="leveraged-mt">Bearbeitung auf der Karte erlauben</target>
+        <target state="translated">Harita üzerinde düzenlemeye izin ver</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/configuration/editor/field/field-editor-modal.html</context>
           <context context-type="linenumber">94</context>
@@ -10715,7 +10715,7 @@
       </trans-unit>
       <trans-unit id="navbar.taskbar.overwriteFields.header" datatype="html" xml:space="preserve">
         <source>Feld <x id="START_BOLD_TEXT" ctype="x-b" equiv-text="&lt;b&gt;"/><x id="INTERPOLATION" equiv-text="{{fieldLabel}}"/><x id="CLOSE_BOLD_TEXT" ctype="x-b" equiv-text="&lt;/b&gt;"/> überschreiben? </source>
-        <target state="needs-translation" state-qualifier="leveraged-mt">Feld <x id="START_BOLD_TEXT" ctype="x-b" equiv-text="&lt;b&gt;"/><x id="INTERPOLATION" equiv-text="{{fieldLabel}}"/><x id="CLOSE_BOLD_TEXT" ctype="x-b" equiv-text="&lt;/b&gt;"/> überschreiben? </target>
+        <target state="translated"><x id="START_BOLD_TEXT" ctype="x-b" equiv-text="&lt;b&gt;"/><x id="INTERPOLATION" equiv-text="{{fieldLabel}}"/><x id="CLOSE_BOLD_TEXT" ctype="x-b" equiv-text="&lt;/b&gt;"/> alanının üzerine yazılsın mı? </target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/navbar/warnings/modals/confirm-overwriting-field-modal.html</context>
           <context context-type="linenumber">2,4</context>
@@ -10723,7 +10723,7 @@
       </trans-unit>
       <trans-unit id="navbar.taskbar.overwriteFields.warning" datatype="html" xml:space="preserve">
         <source>Bitte beachten Sie: Das ausgewählte Feld enthält bereits Daten, die beim Überschreiben des Feldes verloren gehen.</source>
-        <target state="needs-translation" state-qualifier="leveraged-mt">Bitte beachten Sie: Das ausgewählte Feld enthält bereits Daten, die beim Überschreiben des Feldes verloren gehen.</target>
+        <target state="translated">Lütfen dikkat: Seçili alan halihazırda veriler içermektedir; alanın üzerine yazılması durumunda bu veriler kaybolacaktır.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/navbar/warnings/modals/confirm-overwriting-field-modal.html</context>
           <context context-type="linenumber">9,12</context>
@@ -10731,7 +10731,7 @@
       </trans-unit>
       <trans-unit id="navbar.taskbar.overwriteField" datatype="html" xml:space="preserve">
         <source>Feld überschreiben</source>
-        <target state="needs-translation" state-qualifier="leveraged-mt">Feld überschreiben</target>
+        <target state="translated">Alanın üzerine yaz</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/navbar/warnings/modals/confirm-overwriting-field-modal.html</context>
           <context context-type="linenumber">17</context>
@@ -10739,7 +10739,7 @@
       </trans-unit>
       <trans-unit id="configuration.deleteField.body.notAllowed.conditionalField.subcategory" datatype="html" xml:space="preserve">
         <source>Das Feld <x id="START_TAG_CODE" ctype="x-code" equiv-text="&lt;code&gt;"/><x id="INTERPOLATION" equiv-text="&lt;/cod"/><x id="CLOSE_TAG_CODE" ctype="x-code" equiv-text="der Unterkat"/> kann nicht gelöscht werden, solange es als Bedingungsfeld für das Feld <x id="START_TAG_CODE" ctype="x-code" equiv-text="&lt;code&gt;"/><x id="INTERPOLATION_1" equiv-text="ame}}"/><x id="CLOSE_TAG_CODE" ctype="x-code" equiv-text="der Unterkat"/> der Unterkategorie "<x id="INTERPOLATION_2" equiv-text="{{getCategoryLabel(conditionalFieldSubcategory)}}"/>" konfiguriert ist. </source>
-        <target state="needs-translation" state-qualifier="leveraged-mt">Das Feld <x id="START_TAG_CODE" ctype="x-code" equiv-text="&lt;code&gt;"/><x id="INTERPOLATION" equiv-text="&lt;/cod"/><x id="CLOSE_TAG_CODE" ctype="x-code" equiv-text="der Unterkat"/> kann nicht gelöscht werden, solange es als Bedingungsfeld für das Feld <x id="START_TAG_CODE" ctype="x-code" equiv-text="&lt;code&gt;"/><x id="INTERPOLATION_1" equiv-text="ame}}"/><x id="CLOSE_TAG_CODE" ctype="x-code" equiv-text="der Unterkat"/> der Unterkategorie "<x id="INTERPOLATION_2" equiv-text="{{getCategoryLabel(conditionalFieldSubcategory)}}"/>" konfiguriert ist. </target>
+        <target state="translated"><x id="START_TAG_CODE" ctype="x-code" equiv-text="&lt;code&gt;"/><x id="INTERPOLATION" equiv-text="&lt;/cod"/><x id="CLOSE_TAG_CODE" ctype="x-code" equiv-text="der Unterkat"/> alanı, <x id="START_TAG_CODE" ctype="x-code" equiv-text="&lt;code&gt;"/><x id="INTERPOLATION_1" equiv-text="ame}}"/><x id="CLOSE_TAG_CODE" ctype="x-code" equiv-text="der Unterkat"/> alt kategorisindeki "<x id="INTERPOLATION_2" equiv-text="{{getCategoryLabel(conditionalFieldSubcategory)}}"/>" alanı için bir koşul alanı olarak yapılandırıldığı sürece silinemez. </target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/configuration/delete/delete-field-modal.html</context>
           <context context-type="linenumber">19,23</context>
@@ -10747,7 +10747,7 @@
       </trans-unit>
       <trans-unit id="navbar.taskbar.warnings.sectionTitle.invalidGeometry" datatype="html">
         <source>Ungültige <x id="START_BOLD_TEXT" ctype="x-b" equiv-text="&lt;b&gt;"/>Geometrie<x id="CLOSE_BOLD_TEXT" ctype="x-b" equiv-text="&lt;/b&gt;"/></source>
-        <target state="needs-translation" state-qualifier="leveraged-mt">Ungültige <x id="START_BOLD_TEXT" ctype="x-b" equiv-text="&lt;b&gt;"/>Geometrie<x id="CLOSE_BOLD_TEXT" ctype="x-b" equiv-text="&lt;/b&gt;"/></target>
+        <target state="translated">Geçersiz <x id="START_BOLD_TEXT" ctype="x-b" equiv-text="&lt;b&gt;"/>geometri<x id="CLOSE_BOLD_TEXT" ctype="x-b" equiv-text="&lt;/b&gt;"/></target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/navbar/warnings/warnings-modal.html</context>
           <context context-type="linenumber">132,134</context>
@@ -10755,7 +10755,7 @@
       </trans-unit>
       <trans-unit id="navbar.taskbar.warnings.info.invalidGeometry" datatype="html">
         <source>Die eingetragene Geometrie enthält keine gültigen Koordinaten des Typs <x id="START_ITALIC_TEXT" ctype="x-i" equiv-text="&lt;i&gt;"/><x id="INTERPOLATION" equiv-text="Label}}"/><x id="CLOSE_ITALIC_TEXT" ctype="x-i" equiv-text="."/>. </source>
-        <target state="needs-translation" state-qualifier="leveraged-mt">Die eingetragene Geometrie enthält keine gültigen Koordinaten des Typs <x id="START_ITALIC_TEXT" ctype="x-i" equiv-text="&lt;i&gt;"/><x id="INTERPOLATION" equiv-text="Label}}"/><x id="CLOSE_ITALIC_TEXT" ctype="x-i" equiv-text="."/>. </target>
+        <target state="translated">Girilen geometri, <x id="START_ITALIC_TEXT" ctype="x-i" equiv-text="&lt;i&gt;"/><x id="INTERPOLATION" equiv-text="Label}}"/><x id="CLOSE_ITALIC_TEXT" ctype="x-i" equiv-text="."/> türünde geçerli koordinatlar içermiyor. </target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/navbar/warnings/warnings-modal.html</context>
           <context context-type="linenumber">271,273</context>

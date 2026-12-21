@@ -134,6 +134,12 @@
     },
     "isCarriedOutOn": {
       "label": "Buna ilişkin uygulandı"
+    },
+    "usedAsSpatialReferenceBy": {
+      "label": "Bunun konumsal referansı olarak kullanılır:"
+    },
+    "usedSpatialReference": {
+      "label": "Konumsal yer belirleme için kullanılan referans"
     }
   }
 }

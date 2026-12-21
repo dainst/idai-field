@@ -411,7 +411,7 @@
         },
         "publicationDatingFinds": {
           "label": "Tarihlendirme (buluntu)",
-          "description": "Örn: bkz. bozulmuş mezar kalıntıları: mezar eşyaları (MS 2./3. yüzyıl)"
+          "description": "Örn.: bkz. tahrip edilmiş mezar kalıntıları: mezar eşyaları (MS 2./3. yüzyıl)"
         },
         "publicationDatingStratigraphy": {
           "label": "Tarihlendirme (stratigrafik)",
@@ -613,7 +613,7 @@
         },
         "publicationDatingFinds": {
           "label": "Tarihlendirme (buluntular)",
-          "description": "Örn: bkz. ortaya çıkarılmış mezar kalıntıları: mezar hediyeleri (MS 2./3. yüzyıl)"
+          "description": "Örn.: bkz. tahrip edilmiş mezar kalıntıları: mezar hediyeleri (MS 2./3. yüzyıl)"
         },
         "publicationDatingScientific": {
           "label": "Tarihlendirme (bilimsel)",
@@ -1081,7 +1081,7 @@
         },
         "publicationDatingFinds": {
           "label": "Tarihlendirme (buluntu)",
-          "description": "Örn: bkz. bozulmuş mezar kalıntıları: mezar hediyeleri (MS 2./3. yüzyıl)"
+          "description": "Örn.: bkz. tahrip edilmiş mezar kalıntıları: mezar hediyeleri (MS 2./3. yüzyıl)"
         },
         "publicationDatingScientific": {
           "label": "Tarihlendirme (bilimsel)",
@@ -1842,6 +1842,19 @@
           "description": "Eleme sırasında malzemeyi ayırmak için kullanılan elek gözü boyutları"
         }
       }
+    },
+    "SpatialReferenceElement": {
+      "label": "Konumsal referans ögesi",
+      "fields": {
+        "spatialReferenceElementType": {
+          "label": "Konumsal referans ögesinin türü",
+          "description": "Konumsal referans ögeleri; diğer girdilerin geometrik olarak konumlandırılması, ölçümü ve/veya yönlendirilmesi amacıyla kullanılan; kalıcı ya da geçici, tek seferlik veya tekrarlı nitelikteki referans noktaları veya işaretler olabilir. Bu alan, burada tanımlanan girdinin ne tür bir referans noktası ya da işaret olduğunu belirtir."
+        },
+        "hasUncertainGeometry": {
+          "label": "Belirsiz geometri",
+          "description": "Konumsal mevki/yönelim, geometrik olarak net bir şekilde veya yeterli doğrulukla belirlenebiliyor mu?"
+        }
+      }
     }
   },
   "forms": {
@@ -1902,6 +1915,65 @@
         },
         "archaeoDox:isArchaeologicallyIrrelevant": {
           "label": "Arkeolojik ilgisi olmayan"
+        },
+        "archaeoDox:coloration": {
+          "label": "Renklendirme"
+        },
+        "archaeoDox:humusAmount": {
+          "label": "Humus içeriği"
+        },
+        "archaeoDox:organicAmount": {
+          "label": "Organik içerik (Humuslaşmamış)"
+        },
+        "archaeoDox:color": {
+          "label": "Renk",
+          "subfields": {
+            "intensity": {
+              "label": "Yoğunluğu"
+            },
+            "tendency": {
+              "label": "Eğilimi"
+            },
+            "baseColor": {
+              "label": "Temel renk"
+            }
+          }
+        },
+        "archaeoDox:inclusions": {
+          "label": "Katkı maddeleri"
+        },
+        "archaeoDox:inclusionsDescription": {
+          "label": "Katkı maddeleri (açıklama)"
+        },
+        "archaeoDox:inclusionsPercentBricks": {
+          "label": "Tuğlaların kapladığı alan yüzdesi"
+        },
+        "archaeoDox:inclusionsPercentMortar": {
+          "label": "Harcın kapladığı alan yüzdesi"
+        },
+        "archaeoDox:inclusionsPercentWood": {
+          "label": "Ahşabın kapladığı alan yüzdesi"
+        },
+        "archaeoDox:inclusionsPercentCharcoal": {
+          "label": "Kömürün kapladığı alan yüzdesi"
+        },
+        "archaeoDox:inclusionsPercentBones": {
+          "label": "Kemiklerin kapladığı alan yüzdesi"
+        },
+        "archaeoDox:inclusionsPercentCeramics": {
+          "label": "Pişmiş toprak kapladığı alan yüzdesi"
+        },
+        "archaeoDox:inclusionsPercentMetal": {
+          "label": "Metal kapladığı alan yüzdesi"
+        },
+        "archaeoDox:inclusionsPercentStone": {
+          "label": "Taş kapladığı alan yüzdesi"
+        },
+        "archaeoDox:inclusionsPercentGravel": {
+          "label": "Çakıl kapladığı alan yüzdesi"
+        },
+        "archaeoDox:inclusionsPercentLeather": {
+          "label": "Deri kapladığı alan yüzdesi"
         }
       }
     },
@@ -1919,6 +1991,25 @@
         },
         "archaeoDox:soilProperties": {
           "label": "Toprak özellikleri"
+        }
+      }
+    },
+    "SpatialReferenceElement:archaeoDox": {
+      "fields": {
+        "archaeoDox:spatialReferencePointType": {
+          "label": "Konumsal referans noktası türü"
+        },
+        "archaeoDox:spatialReferenceLineType": {
+          "label": "Konumsal referans çizgisi türü"
+        },
+        "archaeoDox:paarView": {
+          "label": "Profil AAR bakış yönü"
+        },
+        "archaeoDox:paarUpts": {
+          "label": "Kullanılan ProfileAAR noktaları"
+        },
+        "archaeoDox:zValue": {
+          "label": "Z"
         }
       }
     }

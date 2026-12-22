@@ -734,11 +734,17 @@ Alan düzenleyicisindeki *Alana özel aramaya izin ver* ayarı, genişletilmiş 
 
 ### Görüntüleme koşulları
 
-"Alanın görüntülenme koşulu" ayarı, alanın görüntülenmesi için bir koşul tanımlamak amacıyla kullanılabilir. Bir koşul ayarlandığı takdirde, alan yalnızca aynı girdinin başka bir alanında belirli bir değer (veya birkaç değerden biri) ayarlandığında veri girişi sırasında kullanılabilir.
+"Alan görüntüleme koşulu" ayarı, bir alanın görüntülenmesi için bir koşul tanımlamak amacıyla kullanılabilir. Bir koşul belirlendiğinde, söz konusu alan yalnızca, aynı girdi içindeki başka bir alanın belirli bir tek değere, birden fazla olası değerden birine veya herhangi bir değere sahip olması durumunda veri girişi sırasında görünür hale gelir.
 
-Bir koşul belirlemek için, önce "Alanın görüntülenme koşulu" açılır menüsünden aynı kategoriden başka bir alan seçin. "Açılır liste", "Açılır liste (aralık)", "Radyo düğmesi", "Evet/Hayır" ve "Onay kutuları" giriş türlerinden birini seçebilirsiniz. Seçilen alan için olası değerler artık görüntülenebilir ve seçilebilir. Geçerli alan, yalnızca koşul olarak kullanılan alanda seçili değerlerden en az biri ayarlanmışsa veri girişi sırasında görüntülenir.
+Bir koşul belirlemek için, öncelikle "Alanı görüntüleme koşulu" açılır menüsünden aynı kategoride yer alan başka bir alan seçin. Seçilen alanın giriş türüne bağlı olarak, artık farklı türde görüntüleme koşulları kullanılabilir hale gelecektir: Geçerli alan, yalnızca koşul olarak kullanılan alanda seçili değerlerden en az biri ayarlanmışsa veri girişi sırasında görüntülenir.
 
-Zorunlu alan olarak yapılandırıldığı sürece bir alan için herhangi bir görüntüleme koşulunun ayarlanamayacağını lütfen unutmayın.
+"Herhangi bir değerle doldurulmuş alan" seçeneği, tüm giriş türleri için mevcuttur. Bu seçenek etkinleştirildiğinde, koşul olarak belirlenen alana herhangi bir değer girildiği anda, ilgili alan her zaman görüntülenir.
+
+"Açılır liste", "Açılır liste (aralık)", "Radyo düğmesi", "Evet/Hayır" veya "Onay kutuları" giriş türlerinden birine sahip bir alan seçildiğinde, söz konusu alan için olası değerler de görüntülenir ve seçilebilir hale gelir. Bir veya daha fazla değer seçildiği takdirde, ilgili alan yalnızca, koşul olarak belirlenen alanda seçilen değerlerden en az biri mevcut olduğunda veri girişi sırasında gösterilir.
+
+"Geometri" giriş türüne sahip bir alan seçildiğinde, görüntüleme koşulu olarak bir veya daha fazla geometri türü seçilebilir.
+
+Bir alan zorunlu alan olarak yapılandırıldığı sürece, bu alan için herhangi bir görüntüleme koşulu belirlenemeyeceğini lütfen unutmayın.
 
 
 ### Değer listesini değiştirme

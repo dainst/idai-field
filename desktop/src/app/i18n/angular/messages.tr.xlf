@@ -12,7 +12,7 @@
       </trans-unit>
       <trans-unit id="ngb.carousel.slide-number" datatype="html">
         <source>Slide <x id="INTERPOLATION" equiv-text="ueryList&lt;NgbSli"/> of <x id="INTERPOLATION_1" equiv-text="EventSource = N"/> </source>
-        <target state="translated"><x id="INTERPOLATION" equiv-text="lse); private"/>sayfasının<x id="INTERPOLATION_1" equiv-text="pauseOnHover$ ="/> </target>
+        <target state="translated"><x id="INTERPOLATION" equiv-text="ueryList&lt;NgbSli"/> adetten <x id="INTERPOLATION_1" equiv-text="EventSource = N"/> </target>
         <context-group purpose="location">
           <context context-type="sourcefile">node_modules/@ng-bootstrap/src/carousel/carousel.ts</context>
           <context context-type="linenumber">109,117</context>
@@ -713,7 +713,7 @@
       </trans-unit>
       <trans-unit id="export.combineHierarchicalRelations.info" datatype="html">
         <source>Ist diese Option aktiviert, werden die hierarchischen Relationen zur vereinfachten Relation <x id="START_ITALIC_TEXT" ctype="x-i" equiv-text="&lt;i&gt;"/>isChildOf<x id="CLOSE_ITALIC_TEXT" ctype="x-i" equiv-text="&lt;/i&gt;"/> zusammengefasst, die jeweils die unmittelbar übergeordnete Ressource angibt. Diese Option sollte im Normalfall aktiviert bleiben. </source>
-        <target state="translated">Bu seçenek etkinleştirilirse hiyerarşik ilişkiler, doğrudan üst kaynağı <x id="START_ITALIC_TEXT" ctype="x-i" equiv-text="&lt;i&gt;"/> "isChildOf" <x id="CLOSE_ITALIC_TEXT" ctype="x-i" equiv-text="&lt;/i&gt;"/> belirten basitleştirilmiş ilişkide birleştirilir. Bu seçenek normalde etkin kalmalıdır. </target>
+        <target state="translated">Bu seçenek etkinleştirildiğinde, hiyerarşik ilişkiler, her biri doğrudan üst girdiyi belirten <x id="START_ITALIC_TEXT" ctype="x-i" equiv-text="&lt;i&gt;"/>isChildOf<x id="CLOSE_ITALIC_TEXT" ctype="x-i" equiv-text="&lt;/i&gt;"/> biçimindeki basitleştirilmiş bir ilişkide birleştirilir. Bu seçenek normal şartlarda etkin bırakılmalıdır. </target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/export/export.component.ts</context>
           <context context-type="linenumber">365</context>
@@ -10515,7 +10515,7 @@
       </trans-unit>
       <trans-unit id="resources.map.geometries" datatype="html" xml:space="preserve">
         <source>Geometrien ein-/ausblenden</source>
-        <target state="needs-translation" state-qualifier="leveraged-mt">Geometrien ein-/ausblenden</target>
+        <target state="translated">Geometrileri göster/gizle</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/resources/map/map/geometries-menu.html</context>
           <context context-type="linenumber">3</context>
@@ -10523,7 +10523,7 @@
       </trans-unit>
       <trans-unit id="resources.map.layers" datatype="html" xml:space="preserve">
         <source>Kartenhintergründe verwalten</source>
-        <target state="needs-translation" state-qualifier="leveraged-mt">Kartenhintergründe verwalten</target>
+        <target state="translated">Harita altlığını yönet</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/resources/map/map/layers/layer-menu.html</context>
           <context context-type="linenumber">6</context>
@@ -10531,7 +10531,7 @@
       </trans-unit>
       <trans-unit id="resources.map.zValuesAlertModal.header" datatype="html" xml:space="preserve">
         <source>Geometrie ohne Höhenwerte speichern?</source>
-        <target state="needs-translation" state-qualifier="leveraged-mt">Geometrie ohne Höhenwerte speichern?</target>
+        <target state="translated">Geometri yükseklik değerleri olmadan kaydedilsin mi?</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/resources/map/map/z-values-alert-modal.html</context>
           <context context-type="linenumber">2</context>
@@ -10539,7 +10539,7 @@
       </trans-unit>
       <trans-unit id="resources.map.zValuesAlertModal.alert.1" datatype="html" xml:space="preserve">
         <source>Bitte beachten Sie, dass sämtliche Höheninformationen (Z-Werte) der Geometrie durch das manuelle Editieren auf der Karte <x id="START_BOLD_TEXT" ctype="x-b" equiv-text="&lt;b&gt;"/>vollständig entfernt<x id="CLOSE_BOLD_TEXT" ctype="x-b" equiv-text="&lt;/b&gt;"/> werden. </source>
-        <target state="needs-translation" state-qualifier="leveraged-mt">Bitte beachten Sie, dass sämtliche Höheninformationen (Z-Werte) der Geometrie durch das manuelle Editieren auf der Karte <x id="START_BOLD_TEXT" ctype="x-b" equiv-text="&lt;b&gt;"/>vollständig entfernt<x id="CLOSE_BOLD_TEXT" ctype="x-b" equiv-text="&lt;/b&gt;"/> werden. </target>
+        <target state="translated">Harita üzerinde yapılan manuel düzenlemeler sonucunda, geometriye ait tüm yükseklik bilgilerinin (Z değerleri) <x id="START_BOLD_TEXT" ctype="x-b" equiv-text="&lt;b&gt;"/>tamamen kaldırılacağını<x id="CLOSE_BOLD_TEXT" ctype="x-b" equiv-text="&lt;/b&gt;"/> lütfen göz önünde bulundurun. </target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/resources/map/map/z-values-alert-modal.html</context>
           <context context-type="linenumber">7,10</context>
@@ -10547,7 +10547,7 @@
       </trans-unit>
       <trans-unit id="resources.map.zValuesAlertModal.alert.2" datatype="html" xml:space="preserve">
         <source>Bearbeiten Sie die Geometrie im Ressourceneditor oder über die Importfunktion, um die Z-Werte beizubehalten.</source>
-        <target state="needs-translation" state-qualifier="leveraged-mt">Bearbeiten Sie die Geometrie im Ressourceneditor oder über die Importfunktion, um die Z-Werte beizubehalten.</target>
+        <target state="translated">Z değerlerini korumak için geometriyi girdi düzenleyicide veya içe aktarma yöntemiyle düzenleyin.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/resources/map/map/z-values-alert-modal.html</context>
           <context context-type="linenumber">11,13</context>
@@ -10555,7 +10555,7 @@
       </trans-unit>
       <trans-unit id="resources.map.zValuesAlertModal.question" datatype="html" xml:space="preserve">
         <source>Möchten Sie die Geometrie trotzdem speichern?</source>
-        <target state="needs-translation" state-qualifier="leveraged-mt">Möchten Sie die Geometrie trotzdem speichern?</target>
+        <target state="translated">Yine de geometriyi kaydetmek istiyor musunuz?</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/resources/map/map/z-values-alert-modal.html</context>
           <context context-type="linenumber">15</context>
@@ -10563,7 +10563,7 @@
       </trans-unit>
       <trans-unit id="resources.map.zValuesAlertModal.saveGeometry" datatype="html" xml:space="preserve">
         <source>Geometrie speichern</source>
-        <target state="needs-translation" state-qualifier="leveraged-mt">Geometrie speichern</target>
+        <target state="translated">Geometriyi kaydet</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/resources/map/map/z-values-alert-modal.html</context>
           <context context-type="linenumber">23</context>
@@ -10571,7 +10571,7 @@
       </trans-unit>
       <trans-unit id="widgets.categoryPicker.showOrHideAllCategories" datatype="html" xml:space="preserve">
         <source>Geometrien aller Kategorien ein-/ausblenden</source>
-        <target state="needs-translation" state-qualifier="leveraged-mt">Geometrien aller Kategorien ein-/ausblenden</target>
+        <target state="translated">Tüm kategorilerdeki geometrileri göster/gizle</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/widgets/category-picker.html</context>
           <context context-type="linenumber">13</context>
@@ -10579,7 +10579,7 @@
       </trans-unit>
       <trans-unit id="widgets.categoryPicker.focusAllCategories" datatype="html" xml:space="preserve">
         <source>Geometrien aller Kategorien fokussieren</source>
-        <target state="needs-translation" state-qualifier="leveraged-mt">Geometrien aller Kategorien fokussieren</target>
+        <target state="translated">Tüm kategorilerdeki geometrilere odaklan</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/widgets/category-picker.html</context>
           <context context-type="linenumber">27</context>
@@ -10587,7 +10587,7 @@
       </trans-unit>
       <trans-unit id="docedit.conditionalFieldInfo.tooltip.exists" datatype="html" xml:space="preserve">
         <source>Dieses Feld wird angezeigt, weil das Feld "<x id="PH" equiv-text="fieldLabel"/>" ausgefüllt ist.</source>
-        <target state="needs-translation" state-qualifier="leveraged-mt">Dieses Feld wird angezeigt, weil das Feld "<x id="PH" equiv-text="fieldLabel"/>" ausgefüllt ist.</target>
+        <target state="translated">Bu alan, "<x id="PH" equiv-text="fieldLabel"/>" alanı dolu olduğu için görüntülenmektedir.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/docedit/core/edit-form-group.component.ts</context>
           <context context-type="linenumber">173</context>
@@ -10595,7 +10595,7 @@
       </trans-unit>
       <trans-unit id="docedit.conditionalFieldInfo.tooltip.geometryType.multiple" datatype="html" xml:space="preserve">
         <source>Dieses Feld wird angezeigt, weil die Ressource eine Geometrie eines der folgenden Typen besitzt: <x id="PH" equiv-text="conditionLabel"/></source>
-        <target state="needs-translation" state-qualifier="leveraged-mt">Dieses Feld wird angezeigt, weil die Ressource eine Geometrie eines der folgenden Typen besitzt: <x id="PH" equiv-text="conditionLabel"/></target>
+        <target state="translated">Bu alan, girdinin aşağıdaki türlerden birine ait bir geometriye sahip olması nedeniyle görüntülenir: <x id="PH" equiv-text="conditionLabel"/></target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/docedit/core/edit-form-group.component.ts</context>
           <context context-type="linenumber">176</context>
@@ -10603,7 +10603,7 @@
       </trans-unit>
       <trans-unit id="docedit.conditionalFieldInfo.tooltip.geometryType.single" datatype="html" xml:space="preserve">
         <source>Dieses Feld wird angezeigt, weil die Ressource eine Geometrie des Typs "<x id="PH" equiv-text="conditionLabel"/>" besitzt.</source>
-        <target state="needs-translation" state-qualifier="leveraged-mt">Dieses Feld wird angezeigt, weil die Ressource eine Geometrie des Typs "<x id="PH" equiv-text="conditionLabel"/>" besitzt.</target>
+        <target state="translated">Bu alan, girdinin "<x id="PH" equiv-text="conditionLabel"/>" türünde bir geometriye sahip olduğu için görüntülenir.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/docedit/core/edit-form-group.component.ts</context>
           <context context-type="linenumber">178</context>
@@ -10611,7 +10611,7 @@
       </trans-unit>
       <trans-unit id="messages.configuration.error.fieldConditionViolation.valuelists.childCategory" datatype="html" xml:space="preserve">
         <source>Die Werteliste dieses Feldes kann nicht entfernt oder ausgetauscht werden, da es als Bedingungsfeld für das Feld "[0]" der Unterkategorie "[1]" konfiguriert wurde.</source>
-        <target state="needs-translation" state-qualifier="leveraged-mt">Die Werteliste dieses Feldes kann nicht entfernt oder ausgetauscht werden, da es als Bedingungsfeld für das Feld "[0]" der Unterkategorie "[1]" konfiguriert wurde.</target>
+        <target state="translated">Bu alanın değer listesi kaldırılamaz veya değiştirilemez; çünkü bu alan, "[1]" alt kategorisindeki "[0]" alanı için bir koşul alanı olarak yapılandırılmıştır.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/messages/m.ts</context>
           <context context-type="linenumber">1275</context>
@@ -10619,7 +10619,7 @@
       </trans-unit>
       <trans-unit id="messages.configuration.error.fieldConditionViolation.geometryTypes" datatype="html" xml:space="preserve">
         <source>Die erlaubten Geometrietypen dieses Feldes können nicht verändert werden, da es als Bedingungsfeld für das Feld "[0]" konfiguriert wurde.</source>
-        <target state="needs-translation" state-qualifier="leveraged-mt">Die erlaubten Geometrietypen dieses Feldes können nicht verändert werden, da es als Bedingungsfeld für das Feld "[0]" konfiguriert wurde.</target>
+        <target state="translated">Bu alanın izin verilen geometri türleri değiştirilemez; çünkü bu alan, "[0]" alanı için bir koşul alanı olarak yapılandırılmıştır.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/messages/m.ts</context>
           <context context-type="linenumber">1279</context>
@@ -10627,7 +10627,7 @@
       </trans-unit>
       <trans-unit id="messages.configuration.error.fieldConditionViolation.geometryTypes.childCategory" datatype="html" xml:space="preserve">
         <source>Die erlaubten Geometrietypen dieses Feldes können nicht verändert werden, da es als Bedingungsfeld für das Feld "[0]" der Unterkategorie "[1]" konfiguriert wurde.</source>
-        <target state="needs-translation" state-qualifier="leveraged-mt">Die erlaubten Geometrietypen dieses Feldes können nicht verändert werden, da es als Bedingungsfeld für das Feld "[0]" der Unterkategorie "[1]" konfiguriert wurde.</target>
+        <target state="translated">Bu alanın izin verilen geometri türleri değiştirilemez; çünkü bu alan, "[1]" alt kategorisindeki "[0]" alanı için bir koşul alanı olarak yapılandırılmıştır.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/messages/m.ts</context>
           <context context-type="linenumber">1283</context>
@@ -10635,7 +10635,7 @@
       </trans-unit>
       <trans-unit id="messages.configuration.error.fieldConditionViolation.inputType.childCategory" datatype="html" xml:space="preserve">
         <source>Der Eingabetyp dieses Feldes kann nicht geändert werden, da es als Bedingungsfeld für das Feld "[0]" der Unterkategorie "[1]" konfiguriert wurde.</source>
-        <target state="needs-translation" state-qualifier="leveraged-mt">Der Eingabetyp dieses Feldes kann nicht geändert werden, da es als Bedingungsfeld für das Feld "[0]" der Unterkategorie "[1]" konfiguriert wurde.</target>
+        <target state="translated">Bu alanın giriş türü değiştirilemez; çünkü "[1]" alt kategorisindeki "[0]" alanı için bir koşul alanı olarak yapılandırılmıştır.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/messages/m.ts</context>
           <context context-type="linenumber">1291</context>
@@ -10643,7 +10643,7 @@
       </trans-unit>
       <trans-unit id="image.adjustBackgroundColor" datatype="html" xml:space="preserve">
         <source>Hintergrundfarbe anpassen</source>
-        <target state="needs-translation" state-qualifier="leveraged-mt">Hintergrundfarbe anpassen</target>
+        <target state="translated">Arka plan rengini ayarla</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/image/viewer/brightness-slider.html</context>
           <context context-type="linenumber">4</context>
@@ -10763,7 +10763,7 @@
       </trans-unit>
       <trans-unit id="util.warnings.unallowedGeometryType" datatype="html">
         <source>Nicht erlaubter Geometrietyp</source>
-        <target state="needs-translation" state-qualifier="leveraged-mt">Nicht erlaubter Geometrietyp</target>
+        <target state="translated">İzin verilmeyen geometri türü</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/app.component.ts</context>
           <context context-type="linenumber">315</context>
@@ -10771,7 +10771,7 @@
       </trans-unit>
       <trans-unit id="util.warnings.invalidGeometry" datatype="html">
         <source>Ungültige Geometrie</source>
-        <target state="needs-translation" state-qualifier="leveraged-mt">Ungültige Geometrie</target>
+        <target state="translated">Geçersiz geometri</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/app.component.ts</context>
           <context context-type="linenumber">319</context>
@@ -10779,7 +10779,7 @@
       </trans-unit>
       <trans-unit id="messages.export.csv.warning.invalidGeometriesWarning.single" datatype="html">
         <source>Die Geometrie der Ressource "[0]" enthält ungültige Koordinaten und konnte daher nicht exportiert werden.</source>
-        <target state="needs-translation" state-qualifier="leveraged-mt">Die Geometrie der Ressource "[0]" enthält ungültige Koordinaten und konnte daher nicht exportiert werden.</target>
+        <target state="translated">"[0]" girdinin geometrisi geçersiz koordinatlar içerdiği için dışa aktarılamadı.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/messages/m.ts</context>
           <context context-type="linenumber">874</context>
@@ -10787,7 +10787,7 @@
       </trans-unit>
       <trans-unit id="messages.export.csv.warning.invalidGeometriesWarning.multiple" datatype="html">
         <source>Die Geometrien von [0] Ressourcen enthalten ungültige Koordinaten und konnten daher nicht exportiert werden. Bitte prüfen Sie das Menü "Warnungen", um die betroffenen Ressourcen einzusehen.</source>
-        <target state="needs-translation" state-qualifier="leveraged-mt">Die Geometrien von [0] Ressourcen enthalten ungültige Koordinaten und konnten daher nicht exportiert werden. Bitte prüfen Sie das Menü "Warnungen", um die betroffenen Ressourcen einzusehen.</target>
+        <target state="translated">[0] adet girdinin geometrileri geçersiz koordinatlar içerdiğinden dışa aktarılamadı. İlgili girdileri görmek için lütfen "Uyarılar" menüsünü kontrol edin.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/components/messages/m.ts</context>
           <context context-type="linenumber">878</context>

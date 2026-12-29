@@ -3033,18 +3033,17 @@
           }
         ], 
         "references": [ 
-          "https://www.termdat.bk.admin.ch/search/entry/95143?s=nivellement&sl=2,6,7,8,3&tl=2,6,7,8,3"
+          "https://www.termdat.bk.admin.ch/entry/95143",
+          "https://en.wikipedia.org/wiki/Levelling"
         ]
         },
       "Hauptmesspunkt": {
         "references": [
-          "https://www.iso.org/standard/75610.html", 
-          "https://www.iso.org/standard/87647.html"
+          "https://www.iso.org/obp/ui/en/#iso:std:iso:9849:ed-4:v1:en:term:3.1.23.1"
         ]
       },
       "Zeichnungsreferenzpunkt": {
         "references": [
-          "https://historicengland.org.uk/research/methods/archaeology/archaeological-archives/adapt-tookit/",
           "https://doi.org/10.1080/15420353.2024.2399714"
         ]
       },
@@ -3056,8 +3055,8 @@
           }
         ],
         "references": [
-          "https://www.iso.org/standard/66847.html",
-          "https://historicengland.org.uk/images-books/publications/photogrammetric-applications-for-cultural-heritage/"
+          "https://epodreczniki.open.agh.edu.pl/handbook/4795/module/4808/reader",
+          "https://www.iso.org/obp/ui/#iso:std:iso:19130:-1:ed-1:v1:en:term:3.42"
         ]
       }
     }

@@ -734,11 +734,17 @@ Alan düzenleyicisindeki *Alana özel aramaya izin ver* ayarı, genişletilmiş 
 
 ### Görüntüleme koşulları
 
-"Alanın görüntülenme koşulu" ayarı, alanın görüntülenmesi için bir koşul tanımlamak amacıyla kullanılabilir. Bir koşul ayarlandığı takdirde, alan yalnızca aynı girdinin başka bir alanında belirli bir değer (veya birkaç değerden biri) ayarlandığında veri girişi sırasında kullanılabilir.
+"Alan görüntüleme koşulu" ayarı, bir alanın görüntülenmesi için bir koşul tanımlamak amacıyla kullanılabilir. Bir koşul belirlendiğinde, söz konusu alan yalnızca, aynı girdi içindeki başka bir alanın belirli bir tek değere, birden fazla olası değerden birine veya herhangi bir değere sahip olması durumunda veri girişi sırasında görünür hale gelir.
 
-Bir koşul belirlemek için, önce "Alanın görüntülenme koşulu" açılır menüsünden aynı kategoriden başka bir alan seçin. "Açılır liste", "Açılır liste (aralık)", "Radyo düğmesi", "Evet/Hayır" ve "Onay kutuları" giriş türlerinden birini seçebilirsiniz. Seçilen alan için olası değerler artık görüntülenebilir ve seçilebilir. Geçerli alan, yalnızca koşul olarak kullanılan alanda seçili değerlerden en az biri ayarlanmışsa veri girişi sırasında görüntülenir.
+Bir koşul ayarlamak için öncelikle "Alanı görüntüleme koşulu" açılır alanında aynı kategoriden başka bir alan seçin. Seçilen alanın giriş türüne bağlı olarak artık farklı türde görüntüleme koşulları mevcuttur:
 
-Zorunlu alan olarak yapılandırıldığı sürece bir alan için herhangi bir görüntüleme koşulunun ayarlanamayacağını lütfen unutmayın.
+"Herhangi bir değerle doldurulmuş alan" seçeneği, tüm giriş türleri için mevcuttur. Bu seçenek etkinleştirildiğinde, koşul olarak belirlenen alana herhangi bir değer girildiği anda, ilgili alan her zaman görüntülenir.
+
+"Açılır liste", "Açılır liste (aralık)", "Radyo düğmesi", "Evet/Hayır" veya "Onay kutuları" giriş türlerinden birine sahip bir alan seçildiğinde, söz konusu alan için olası değerler de görüntülenir ve seçilebilir hale gelir. Bir veya daha fazla değer seçildiği takdirde, ilgili alan yalnızca, koşul olarak belirlenen alanda seçilen değerlerden en az biri mevcut olduğunda veri girişi sırasında gösterilir.
+
+"Geometri" giriş türüne sahip bir alan seçildiğinde, görüntüleme koşulu olarak bir veya daha fazla geometri türü seçilebilir.
+
+Bir alan zorunlu alan olarak yapılandırıldığı sürece, bu alan için herhangi bir görüntüleme koşulu belirlenemeyeceğini lütfen unutmayın.
 
 
 ### Değer listesini değiştirme
@@ -770,8 +776,20 @@ Burada alana tekil bir tarih mi yoksa bir tarih aralığı mı girileceğini bel
 * *Tekil tarih*: Yalnızca tek bir tarih girilebilir.
 * *Tarih aralığı*: Yalnızca bir tarih aralığı girilebilir.
 
+
 ### Geometri alanlarının yapılandırılması
-Geometri oluşturulabilen her kategoriye ait formda her zaman "Geometri" giriş türünde bir alan bulunur. Alan düzenleyicisinde, bu alan için izin verilen geometri tiplerini seçebilirsiniz. İlgili kategoriye ait girdiler için geometri oluştururken, yalnızca seçilen geometri tipleri seçilebilir durumdadır. Varsayılan olarak, tüm geometri tiplerine izin verilir.
+
+Geometrilerin oluşturulabildiği her kategori biçimi, her zaman "Geometri" giriş türünde bir alan içerir. Alan düzenleyicide, bu alan için harita üzerindeki düzenlemeyi kısıtlamaya ve izin verilen geometri türlerini seçmeye yarayan ek seçenekler mevcuttur.
+
+
+### Harita üzerinde düzenlemeye izin ver
+
+Bu seçenek, geometrinin harita üzerinde manuel olarak oluşturulup düzenlenebileceğini belirlemenizi sağlar. Seçenek varsayılan olarak etkindir. Devre dışı bırakıldığında, geometri verileri yalnızca girdi düzenleyici aracılığıyla veya içe aktarma yoluyla eklenebilir ya da düzenlenebilir.
+
+
+### İzin verilen geometri türleri
+
+Burada bir veya daha fazla geometri türü seçebilirsiniz. İlgili kategoriye ait girdiler için geometriler oluştururken, yalnızca seçilmiş olan geometri türleri tercih edilebilir. Varsayılan olarak tüm geometri türlerine izin verilir.
 
 Field Desktop aşağıdaki geometri tipini destekler:
 
@@ -2350,6 +2368,15 @@ Girdinin geometrisi, ilgili kategori için izin verilen bir geometri tipine uymu
 #### Olası çözümler
 * *Düzenle* Butonu: Geometriyi ayarlamak ve izin verilen bir geometri tipi seçmek için kaynak düzenleyiciyi açın.
 * Yapılandırma düzenleyicisinde ilgili kategorinin *Geometri* alanını düzenleyin ve girdinin geometri tipini izin verilen bir geometri tipi olarak seçin.
+
+### Geçersiz geometri
+Girdi geometrisi için, seçilen geometri türüyle uyumsuz koordinatlar belirlenmiştir.
+
+#### Olası nedenler
+* Geçersiz geometri, Field Desktop'ın eski bir sürümü kullanılarak bir GeoJSON dosyasından veya Shapefile'dan içe aktarılmış olabilir.
+
+#### Olası çözümler
+* *Düzenle* butonu: Geometrinin koordinatlarını ayarlamak için girdi düzenleyiciyi açar.
 
 ### Girdi sınırı aşıldı
 Bu kategori için yapılandırılmış girdi sınırının izin verdiğinden daha fazla girdi var.
